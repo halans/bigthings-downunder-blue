@@ -40,7 +40,7 @@ this repository are derived from it.
 | `dimsM` | number[] | Every quoted dimension, in metres. |
 | `sizeRaw` | string \| null | The rendered size text. |
 | `category` | enum | Nine playful categories. See below. |
-| `status` | enum | `standing` · `demolished` · `removed` · `relocated` · `replaced` |
+| `status` | enum | `standing` · `demolished` · `removed` · `relocated` · `replaced` · `unverified` (present location or condition not established) |
 | `statusEvidence` | string \| null | The sentence that justified a non-standing status. |
 | `notes` | string \| null | The source's Notes prose, cleaned. |
 | `blurb` | string \| null | Wikivoyage's travel-guide voice, where it wrote one. |
