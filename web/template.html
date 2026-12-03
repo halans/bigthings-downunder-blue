@@ -390,7 +390,7 @@ const CATS = {
 };
 const STATES = ['ACT','NSW','NT','QLD','SA','TAS','VIC','WA'];
 const ERAS = ['pioneer (pre-1970)','boom (1970s–early 80s)','late century (1985–1999)','revival (2000s–2014)','modern (2015+)','unknown'];
-const STATUS_LABEL = { standing:'Still standing', replaced:'Rebuilt or replaced', relocated:'Moved', removed:'Gone from its spot', demolished:'Demolished' };
+const STATUS_LABEL = { standing:'Still standing', unverified:'Unverified', replaced:'Rebuilt or replaced', relocated:'Moved', removed:'Gone from its spot', demolished:'Demolished' };
 const cat = (c) => CATS[c] || CATS.oddity;
 const isGone = (t) => t.status === 'demolished' || t.status === 'removed';
 const isFuzzy = (t) => t.precision === 'town';
