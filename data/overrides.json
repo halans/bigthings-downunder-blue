@@ -1311,6 +1311,16 @@
    "why": null,
    "source": null,
    "silent": true
+  },
+  {
+   "match": {
+    "id": "a7d06dfbc5"
+   },
+   "set": {
+    "image": "custom:the-big-chairlift-b124c9.jpg"
+   },
+   "why": "Photo updated, replacing whatever (if anything) was there.",
+   "source": null
   }
  ],
  "additions": [

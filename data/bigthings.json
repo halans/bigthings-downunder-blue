@@ -4086,7 +4086,7 @@
    "statusEvidence": null,
    "notes": "The Big Chairlift is on the river walkway overlooking the Snowy River.",
    "blurb": null,
-   "image": "Big Chairlift.jpg",
+   "image": "custom:the-big-chairlift-b124c9.jpg",
    "wikipediaArticle": null,
    "wikidata": null,
    "osmId": null,
@@ -4096,7 +4096,11 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "correction": {
+    "why": "Photo updated, replacing whatever (if anything) was there.",
+    "source": null
+   }
   },
   {
    "id": "97c5332ec8",

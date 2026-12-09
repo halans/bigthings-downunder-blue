@@ -1,6 +1,6 @@
 # Photo credits
 
-300 photographs: 278 vendored from Wikimedia Commons at 480px wide on 2026-09-09, and 22 added by hand (`data/custom-photos.json`).
+300 photographs: 277 vendored from Wikimedia Commons at 480px wide on 2026-09-09, and 23 added by hand (`data/custom-photos.json`).
 
 Every one is reproduced under a free licence. Most require attribution, so the
 photographer and licence are named here, on each photo in the app, on the site's
@@ -11,8 +11,8 @@ under the licence its author chose; the dataset itself is CC BY-SA 4.0.
 
 ## Licences used
 
-- CC BY-SA 4.0 — 150 photos
-- CC BY-SA 3.0 — 65 photos
+- CC BY-SA 4.0 — 149 photos
+- CC BY-SA 3.0 — 66 photos
 - Public domain — 31 photos
 - CC BY 3.0 — 16 photos
 - CC0 — 11 photos
@@ -169,7 +169,7 @@ under the licence its author chose; the dataset itself is CC BY-SA 4.0.
 | The Big Cane Toad (QLD) | BrisbanePom | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Big CaneToad.jpg](https://commons.wikimedia.org/wiki/File:Big_CaneToad.jpg) |
 | The Big Captain Cook (QLD) | User:Fosnez | Public domain | [Captain Cook statue, Cairns.jpg](https://commons.wikimedia.org/wiki/File:Captain_Cook_statue,_Cairns.jpg) |
 | The Big Cassowary (QLD) | SimonTFL | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Giant Cassowary at Wongaling Beach.jpg](https://commons.wikimedia.org/wiki/File:Giant_Cassowary_at_Wongaling_Beach.jpg) |
-| The Big Chairlift (NSW) | SteveEBear | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Big Chairlift.jpg](https://commons.wikimedia.org/wiki/File:Big_Chairlift.jpg) |
+| The Big Chairlift (NSW) | Halans Photography | CC BY-SA 3.0 | [the-big-chairlift-b124c9.jpg](halansphotography.com) |
 | The Big Cherries (SA) | Whoop90 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Big Cherries Pages Flat.jpg](https://commons.wikimedia.org/wiki/File:Big_Cherries_Pages_Flat.jpg) |
 | The Big Cherry (TAS) | C76mb | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Big cherry latrobe.jpg](https://commons.wikimedia.org/wiki/File:Big_cherry_latrobe.jpg) |
 | The Big Chess Piece (VIC) | SteveEBear | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [The Big King Chess Piece.jpg](https://commons.wikimedia.org/wiki/File:The_Big_King_Chess_Piece.jpg) |
