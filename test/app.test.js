@@ -37,8 +37,16 @@ test('the app page links back to the app\'s own page', () => {
 });
 
 test('the app page is "coming soon" until a store URL is configured', () => {
-  if (site.app.storeUrl) ok(html.includes(site.app.storeUrl), 'store button points at storeUrl');
-  else ok(html.includes('class="status"') && !/Download on the App Store/.test(html), 'no download button without a store URL');
+  if (site.app.storeUrl) {
+    ok(html.includes(site.app.storeUrl), 'store button points at storeUrl');
+    // Apple's badge: black on the light hero, white on the dark footer, both linking to the store.
+    for (const colour of ['black', 'white']) {
+      const m = html.match(new RegExp(`<a class="store-badge" href="([^"]+)"[^>]*><img src="img/app-store-badge-${colour}-[0-9a-f]{6}\\.svg" alt="Download on the App Store"`));
+      ok(m, `${colour} App Store badge is on the page`);
+      if (m) eq(m[1], site.app.storeUrl);
+    }
+    ok(!html.includes('class="status"'), 'no "coming soon" label once the app is on the store');
+  } else ok(html.includes('class="status"') && !/Download on the App Store/.test(html), 'no download button without a store URL');
 });
 
 test('the app page loads only local images, fonts and scripts', () => {

@@ -27,12 +27,23 @@ const SCREENS = [
 
 const esc = SEO.escAttr;
 
-/** Content-hashed screenshot, e.g. web/img/app-map-ac21fb.jpg → 'img/app-map-ac21fb.jpg'. */
-function screenshotPath(prefix) {
-  const re = new RegExp(`^${prefix}-[0-9a-f]{6}\\.jpe?g$`);
+/**
+ * Content-hashed image in web/img, e.g. ('app-map', 'jpe?g') → 'img/app-map-ac21fb.jpg'.
+ * /img/* is served immutable for a year, so a changed image must get a new hash in its name.
+ */
+function hashedImage(prefix, ext, why) {
+  const re = new RegExp(`^${prefix}-[0-9a-f]{6}\\.(?:${ext})$`);
   const hit = fs.readdirSync(IMG).filter((f) => re.test(f)).sort();
-  if (!hit.length) throw new Error(`no ${prefix}-<hash>.jpg in web/img — the /app page needs its screenshots`);
+  if (!hit.length) throw new Error(`no ${prefix}-<hash> image in web/img — ${why}`);
   return `img/${hit[hit.length - 1]}`;
+}
+const screenshotPath = (prefix) => hashedImage(prefix, 'jpe?g', 'the /app page needs its screenshots');
+
+/** Apple's "Download on the App Store" badge, linked to the store. Black on light, white on dark. */
+function storeBadge(storeUrl, colour) {
+  const src = hashedImage(`app-store-badge-${colour}`, 'svg', 'the /app page needs the App Store badges');
+  return `<a class="store-badge" href="${esc(storeUrl)}" target="_blank" rel="noopener noreferrer">` +
+    `<img src="${esc(src)}" alt="Download on the App Store" width="150" height="50"></a>`;
 }
 
 function generate() {
@@ -52,8 +63,9 @@ function generate() {
   ].map(([n, l]) => `<div class="fig"><b>${n.toLocaleString()}</b><span>${l}</span></div>`).join('');
 
   const appButton = app.storeUrl
-    ? `<a class="btn hot big" href="${esc(app.storeUrl)}" target="_blank" rel="noopener noreferrer">Download on the App Store</a>`
+    ? storeBadge(app.storeUrl, 'black')
     : `<span class="status">${esc(app.comingSoon || 'Coming soon to the App Store')}</span>`;
+  const footerBadge = app.storeUrl ? `<p class="footer-badge">${storeBadge(app.storeUrl, 'white')}</p>` : '';
 
   const screens = SCREENS.map(([prefix, alt, caption]) => `<figure>
       <img src="${esc(screenshotPath(prefix))}" alt="${esc(alt)}" loading="lazy">
@@ -75,6 +87,7 @@ function generate() {
     .replace('__DESCRIPTION__', esc(DESCRIPTION))
     .replace('__SEO_META__', seoMeta)
     .replace(/__APP_BUTTON__/g, appButton)
+    .replace(/__FOOTER_BADGE__/g, footerBadge)
     .replace(/__APP_PAGE_URL__/g, esc(app.pageUrl))
     .replace(/__FINE_PRINT__/g, esc(app.fineprint || ''))
     .replace(/__REQUIRES__/g, esc(app.requires || ''))

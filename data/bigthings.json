@@ -60,9 +60,10 @@
     "machinery-and-transport": 20
    },
    "byStatus": {
-    "standing": 440,
+    "standing": 439,
     "demolished": 11,
     "relocated": 13,
+    "unverified": 1,
     "replaced": 2,
     "removed": 15
    },
@@ -2447,7 +2448,7 @@
    "name": "Big Saddle",
    "state": "NSW",
    "stateName": "New South Wales",
-   "location": "Picton, at Saddleworld, 20/15 Henry Street",
+   "location": "Picton (historical listing: 20/15 Henry Street)",
    "town": "Picton",
    "lat": -34.183333,
    "lng": 150.6,
@@ -2464,9 +2465,9 @@
    "dimsM": [],
    "sizeRaw": null,
    "category": "oddity",
-   "status": "standing",
-   "statusEvidence": null,
-   "notes": null,
+   "status": "unverified",
+   "statusEvidence": "Wikivoyage lists Saddleworld at 20/15 Henry Street. Combined Concrete Constructions lists the same unit as its address; the saddle’s current whereabouts could not be confirmed.",
+   "notes": "Unverified at the listed site. The pin marks Picton town centre, not the saddle. Removal or relocation has not been confirmed.",
    "blurb": null,
    "image": null,
    "wikipediaArticle": null,
@@ -2478,7 +2479,11 @@
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
     }
-   ]
+   ],
+   "correction": {
+    "why": "The historical address is listed by a different business today. There is not enough evidence to mark the saddle as standing, removed or relocated.",
+    "source": "https://www.combinedcc.com.au/industrial.php"
+   }
   },
   {
    "id": "1fada7b582",

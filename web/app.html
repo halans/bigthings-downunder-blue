@@ -58,6 +58,10 @@ img{max-width:100%;display:block}
 .btn:active{transform:translateY(2px);box-shadow:none}
 .btn.hot{background:var(--sun)}
 .btn.big{font-size:16px;padding:12px 20px;border-radius:13px}
+/* Apple's badge artwork, unaltered: no border or shadow, and kept above its 40px minimum height. */
+.store-badge{display:inline-block;line-height:0}
+.store-badge img{height:50px;width:auto}
+.footer-badge{margin:0 0 16px}
 /* Not a button: there is nothing to press until the app is on the store. */
 .status{
   display:inline-block;border:2px dashed var(--ink);border-radius:13px;padding:11px 18px;
@@ -128,7 +132,7 @@ footer .wrap > p{max-width:70ch}
     detail page keep working in the middle of nowhere. If you have signal, the site does the same job.
   </p>
   <div class="cta">
-    <a class="btn hot big" href="https://apps.apple.com/app/big-things/id6838912478" target="_blank" rel="noopener noreferrer">Download on the App Store</a>
+    <a class="store-badge" href="https://apps.apple.com/app/big-things/id6838912478" target="_blank" rel="noopener noreferrer"><img src="img/app-store-badge-black-a26fc5.svg" alt="Download on the App Store" width="150" height="50"></a>
     <a class="btn big" href="https://halans.github.io/bigthings/" target="_blank" rel="noopener noreferrer">Full details and screenshots →</a>
   </div>
   <p class="fine">Free. No account, no ads, no tracking.</p>
@@ -173,6 +177,7 @@ footer .wrap > p{max-width:70ch}
 </div></section>
 
 <footer><div class="wrap">
+  <p class="footer-badge"><a class="store-badge" href="https://apps.apple.com/app/big-things/id6838912478" target="_blank" rel="noopener noreferrer"><img src="img/app-store-badge-white-056de2.svg" alt="Download on the App Store" width="150" height="50"></a></p>
   <p>
     Dataset generated 2026-12-09 and published under
     <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>.
