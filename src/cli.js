@@ -27,7 +27,7 @@ OPTIONS
                           machinery-and-transport tools-and-industry
                           sport-and-leisure people-and-culture oddity
                           sculpture
-      --status <S>        standing demolished removed relocated replaced
+      --status <S>        standing demolished removed relocated replaced unverified
       --era <E>           pioneer boom late-century revival modern unknown
       --exact-only        only pins located to the sculpture, not the town
       --gone              only the demolished / removed ones

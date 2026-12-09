@@ -44,7 +44,7 @@ const META = {
     'fruit-and-veg', 'fauna', 'seafood', 'food-and-drink', 'machinery-and-transport',
     'tools-and-industry', 'sport-and-leisure', 'people-and-culture', 'oddity', 'sculpture',
   ],
-  statuses: ['standing', 'demolished', 'removed', 'relocated', 'replaced'],
+  statuses: ['standing', 'demolished', 'removed', 'relocated', 'replaced', 'unverified'],
   precisions: ['exact-article', 'exact-wikivoyage', 'exact-osm', 'exact-verified', 'exact-inline', 'town', 'none'],
   editableFields: [
     'name', 'state', 'stateName', 'location', 'town', 'lat', 'lng', 'precision', 'coordSource',
