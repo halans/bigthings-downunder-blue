@@ -28,10 +28,10 @@
   "stats": {
    "total": 481,
    "mapped": 481,
-   "exact": 321,
+   "exact": 322,
    "byPrecision": {
-    "exact-verified": 189,
-    "town": 160,
+    "exact-verified": 190,
+    "town": 159,
     "exact-osm": 80,
     "exact-article": 21,
     "exact-wikivoyage": 26,
@@ -4067,10 +4067,10 @@
    "stateName": "New South Wales",
    "location": "Jindabyne",
    "town": "Jindabyne",
-   "lat": -36.4,
-   "lng": 148.616667,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Jindabyne",
+   "lat": -36.4154964,
+   "lng": 148.6259252,
+   "precision": "exact-verified",
+   "coordSource": "https://maps.app.goo.gl/ABVcRhvS9DCeiSYD7",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -4096,11 +4096,7 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ],
-   "correction": {
-    "why": "Photo updated, replacing whatever (if anything) was there.",
-    "source": null
-   }
+   ]
   },
   {
    "id": "97c5332ec8",

@@ -1317,10 +1317,23 @@
     "id": "a7d06dfbc5"
    },
    "set": {
-    "image": "custom:the-big-chairlift-b124c9.jpg"
+    "image": "custom:the-big-chairlift-b124c9.jpg",
+    "name": "The Big Chairlift",
+    "state": "NSW",
+    "location": "Jindabyne",
+    "town": "Jindabyne",
+    "lat": -36.4154964,
+    "lng": 148.6259252,
+    "precision": "exact-verified",
+    "coordSource": "https://maps.app.goo.gl/ABVcRhvS9DCeiSYD7",
+    "category": "oddity",
+    "status": "standing",
+    "notes": "The Big Chairlift is on the river walkway overlooking the Snowy River.",
+    "stateName": "New South Wales"
    },
-   "why": "Photo updated, replacing whatever (if anything) was there.",
-   "source": null
+   "why": "Photo updated, location updated.",
+   "source": null,
+   "silent": true
   }
  ],
  "additions": [
