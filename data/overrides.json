@@ -1551,6 +1551,25 @@
    "category": "tools-and-industry",
    "status": "standing",
    "notes": "An 8-metre painted metal fly swat, with a fly on it whose eyes are red kitchen strainers, cemented in place between the main street and the railway line in Kingoonya, a town of about 13 people. Dreamed up on the porch of the Kingoonya Bush Hotel by Leesa Carty of the Kingoonya and Area Progress Association and former publican Johnny Brett, and funded by a $30,000 Outback Communities Authority grant. Officially opened in November 2026; locals say it is the world's biggest fly swat."
+  },
+  {
+   "name": "The Big Sultana",
+   "state": "VIC",
+   "why": "Sunbeam places the sculpture at Ornamental Lakes Park on the Mildura riverfront; ABC identifies Nowingi Place. The pin is the council’s Nowingi Place arrival point, not a verified sculpture coordinate.",
+   "source": "https://www.sunbeamfoods.com.au/big-sultana/",
+   "location": "Nowingi Place, Mildura",
+   "town": "Mildura",
+   "lat": -34.184341,
+   "lng": 142.170362,
+   "precision": "town",
+   "coordSource": "https://www.mildura.vic.gov.au/Explore/Parks-and-recreation/Nowingi-Place",
+   "builtYear": 2026,
+   "builtRaw": "2026",
+   "heightM": 5.25,
+   "sizeRaw": "5.25 m",
+   "category": "fruit-and-veg",
+   "status": "standing",
+   "notes": "A fibreglass sultana about 5.25 m tall and 1,250 kg, commissioned by the Sunbeam dried-fruit brand to mark a century of dried fruit growing in the Sunraysia region. Took 13 weeks to build and was unveiled in October 2026 at Nowingi Place near Ornamental Lakes Park on Mildura's riverfront. The map pin is approximate. The sculpture was planned to stay on display for at least 12 months before its future is reviewed."
   }
  ],
  "removals": [
