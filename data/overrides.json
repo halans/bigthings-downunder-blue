@@ -208,11 +208,19 @@
    "match": {
     "id": "21c345890a"
    },
+   "allowApproximatePin": true,
    "set": {
-    "image": "custom:big-swoop-cc05d4.jpeg"
+    "image": "custom:big-swoop-cc05d4.jpeg",
+    "location": "Petrie Plaza, Civic",
+    "lat": -35.279391,
+    "lng": 149.13232,
+    "precision": "town",
+    "coordSource": "https://visitcanberra.com.au/attractions/68db373c71c5cbf212c69904/big-swoop",
+    "coordMatch": null,
+    "notes": "Big Swoop depicts an Australian magpie pecking at a chip. Find it by the Monaro Mall entrance in Petrie Plaza. The pin is VisitCanberra’s directions point, not a confirmed sculpture coordinate."
    },
-   "why": "Photo updated, replacing whatever (if anything) was there.",
-   "source": null
+   "why": "ArtsACT lists Big Swoop in Petrie Plaza. The previous pin was the Garema Place plaza centroid, not a verified sculpture location.",
+   "source": "https://www.arts.act.gov.au/public-art/b/big-swoop"
   },
   {
    "match": {

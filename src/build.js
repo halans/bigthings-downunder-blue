@@ -468,9 +468,12 @@ function applyOverrides(rows) {
     const matches = rows.filter((r) => Object.entries(c.match).every(([k, v]) => r[k] === v));
     if (!matches.length) { process.stderr.write(`  override matched nothing: ${JSON.stringify(c.match)}\n`); continue; }
     for (const row of matches) {
-      // Never let an override clobber a coordinate that is already surveyed.
+      // Protect exact pins by default. An ID-scoped correction can explicitly
+      // downgrade a stale pin after a move when only an arrival point is known.
       const set = { ...c.set };
-      if (row.precision.startsWith('exact') && set.precision === 'town') {
+      const allowApproximatePin = c.allowApproximatePin === true
+        && Object.keys(c.match).length === 1 && c.match.id === row.id;
+      if (row.precision.startsWith('exact') && set.precision === 'town' && !allowApproximatePin) {
         delete set.lat; delete set.lng; delete set.precision; delete set.coordSource;
       }
       Object.assign(row, set);
