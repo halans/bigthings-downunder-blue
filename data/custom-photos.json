@@ -175,6 +175,13 @@
    "licence": "CC BY-SA 3.0",
    "licenceUrl": null,
    "filePage": "halansphotography.com"
+  },
+  "custom:big-galahs-71d0db.jpg": {
+   "local": "img/custom/big-galahs-71d0db.jpg",
+   "author": "Halans Photography",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+   "filePage": "https://halansphotography.com"
   }
  }
 }

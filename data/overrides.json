@@ -3835,6 +3835,29 @@
    "why": "Photo updated, location updated.",
    "source": null,
    "silent": true
+  },
+  {
+   "match": {
+    "id": "12b7e16e3e"
+   },
+   "set": {
+    "name": "Big Galahs",
+    "state": "ACT",
+    "location": "Watson",
+    "lat": -35.225901,
+    "lng": 149.165986,
+    "precision": "exact-osm",
+    "coordSource": "https://www.openstreetmap.org/node/9034545019",
+    "builtYear": 2013,
+    "builtRaw": "2013",
+    "category": "fauna",
+    "status": "standing",
+    "notes": "Project of artists Bev Hogg and Elizabeth Patterson, the Galahs mark the entrance to a modern planned community, and represent the concept of new families nesting in the area.",
+    "stateName": "Australian Capital Territory",
+    "image": "custom:big-galahs-71d0db.jpg"
+   },
+   "why": "Photo updated, replacing whatever (if anything) was there.",
+   "source": null
   }
  ],
  "additions": [

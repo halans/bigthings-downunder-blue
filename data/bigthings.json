@@ -26,60 +26,60 @@
    }
   ],
   "stats": {
-   "total": 482,
-   "mapped": 482,
-   "exact": 323,
+   "total": 464,
+   "mapped": 464,
+   "exact": 397,
    "byPrecision": {
-    "exact-verified": 191,
-    "town": 159,
-    "exact-osm": 80,
+    "exact-verified": 285,
+    "exact-osm": 67,
     "exact-article": 21,
-    "exact-wikivoyage": 26,
+    "exact-wikivoyage": 19,
+    "town": 67,
     "exact-inline": 5
    },
    "byState": {
     "ACT": 12,
-    "NSW": 141,
-    "NT": 24,
-    "QLD": 116,
+    "NSW": 136,
+    "NT": 21,
+    "QLD": 113,
     "SA": 43,
     "TAS": 27,
-    "VIC": 87,
-    "WA": 32
+    "VIC": 81,
+    "WA": 31
    },
    "byCategory": {
     "fruit-and-veg": 61,
-    "food-and-drink": 35,
-    "people-and-culture": 51,
-    "fauna": 152,
-    "sport-and-leisure": 23,
+    "food-and-drink": 32,
+    "people-and-culture": 50,
+    "fauna": 147,
+    "sport-and-leisure": 22,
     "sculpture": 7,
-    "oddity": 66,
+    "oddity": 63,
     "seafood": 39,
-    "tools-and-industry": 28,
-    "machinery-and-transport": 20
+    "tools-and-industry": 25,
+    "machinery-and-transport": 18
    },
    "byStatus": {
-    "standing": 440,
-    "demolished": 11,
-    "relocated": 13,
+    "standing": 420,
+    "demolished": 8,
+    "relocated": 12,
     "unverified": 1,
-    "replaced": 2,
-    "removed": 15
+    "replaced": 5,
+    "removed": 18
    },
    "byEra": {
-    "revival (2000s–2014)": 45,
-    "late century (1985–1999)": 46,
-    "unknown": 299,
-    "modern (2015+)": 43,
-    "pioneer (pre-1970)": 10,
-    "boom (1970s–early 80s)": 39
+    "revival (2000s–2014)": 46,
+    "late century (1985–1999)": 48,
+    "unknown": 275,
+    "modern (2015+)": 45,
+    "boom (1970s–early 80s)": 40,
+    "pioneer (pre-1970)": 10
    },
-   "withYear": 183,
+   "withYear": 189,
    "withHeight": 48,
    "withAnySize": 146,
-   "withImage": 300,
-   "withEvCharger": 93
+   "withImage": 301,
+   "withEvCharger": 96
   }
  },
  "things": [
@@ -132,10 +132,10 @@
    "stateName": "Australian Capital Territory",
    "location": "Monash",
    "town": "Monash",
-   "lat": -35.417,
-   "lng": 149.1,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Monash%2C_Australian_Capital_Territory",
+   "lat": -35.42217,
+   "lng": 149.09021,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/241379729",
    "builtYear": 1993,
    "builtCirca": false,
    "builtRaw": "1993",
@@ -161,7 +161,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Venue only: OSM way 241379729 Canberra Islamic Centre (Clive Steele Ave, Monash) centroid; sculpture itself not mapped, catalog note says it is at the CIC entrance courtyard",
+    "osmName": null
+   }
   },
   {
    "id": "079e79e5cc",
@@ -244,7 +250,7 @@
    "statusEvidence": null,
    "notes": "Project of artists Bev Hogg and Elizabeth Patterson, the Galahs mark the entrance to a modern planned community, and represent the concept of new families nesting in the area.",
    "blurb": null,
-   "image": null,
+   "image": "custom:big-galahs-71d0db.jpg",
    "wikipediaArticle": null,
    "wikidata": null,
    "osmId": "node/9034545019",
@@ -259,7 +265,11 @@
      "page": "node/9034545019",
      "url": "https://www.openstreetmap.org/node/9034545019"
     }
-   ]
+   ],
+   "correction": {
+    "why": "Photo updated, replacing whatever (if anything) was there.",
+    "source": null
+   }
   },
   {
    "id": "7f9bb55ddb",
@@ -317,7 +327,7 @@
    "name": "Big Swoop",
    "state": "ACT",
    "stateName": "Australian Capital Territory",
-   "location": "Garema Place",
+   "location": "Petrie Plaza, Civic",
    "town": "Civic",
    "lat": -35.2786,
    "lng": 149.1317,
@@ -339,7 +349,7 @@
    "category": "fauna",
    "status": "standing",
    "statusEvidence": null,
-   "notes": "Big Swoop depicts an Australian magpie pecking at a chip.",
+   "notes": "Big Swoop depicts an Australian magpie pecking at a chip. Find it by the Monaro Mall entrance in Petrie Plaza. The pin is VisitCanberra’s directions point, not a confirmed sculpture coordinate.",
    "blurb": null,
    "image": "custom:big-swoop-cc05d4.jpeg",
    "wikipediaArticle": "Big Swoop",
@@ -357,15 +367,15 @@
      "url": "https://nominatim.openstreetmap.org/search?q=Garema+Place+Civic+ACT+Australia&format=json&limit=3"
     }
    ],
-   "correction": {
-    "why": "Photo updated, replacing whatever (if anything) was there.",
-    "source": null
-   },
    "coordMatch": {
     "kind": "researched",
     "confidence": "medium",
     "why": "Garema Place is a pedestrian plaza in Civic, Canberra; the batch record uses 'Garema Place' as the town field which matches the sculpture's location. Geocoded to the plaza centroid.",
     "osmName": "Nominatim — Garema Place, City, North Canberra ACT"
+   },
+   "correction": {
+    "why": "ArtsACT lists Big Swoop in Petrie Plaza. The previous pin was the Garema Place plaza centroid, not a verified sculpture location.",
+    "source": "https://www.arts.act.gov.au/public-art/b/big-swoop"
    },
    "evChargerNearby": true
   },
@@ -376,10 +386,10 @@
    "stateName": "Australian Capital Territory",
    "location": "Belconnen",
    "town": "Belconnen",
-   "lat": -35.237,
-   "lng": 149.065,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Belconnen%2C_Australian_Capital_Territory",
+   "lat": -35.24574,
+   "lng": 149.06574,
+   "precision": "exact-verified",
+   "coordSource": "https://exploroz.com/places/102931/act+the-giant-mushroom-belconnen",
    "builtYear": 1998,
    "builtCirca": false,
    "builtRaw": "1998",
@@ -408,7 +418,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "ExplorOz place point for The Giant Mushroom at 10 Lathlain St (Belconnen Markets); OSM nodes addressed 10 Lathlain St lie within ~70 m",
+    "osmName": null
+   }
   },
   {
    "id": "4149d124b8",
@@ -688,10 +704,10 @@
    "lng": 151.2175375,
    "precision": "exact-verified",
    "coordSource": "https://www.openstreetmap.org/node/6789548804",
-   "builtYear": 1968,
+   "builtYear": 1991,
    "builtCirca": false,
-   "builtRaw": " 1968, 1991",
-   "era": "pioneer (pre-1970)",
+   "builtRaw": "1991",
+   "era": "late century (1985–1999)",
    "heightM": null,
    "lengthM": null,
    "sizeMaxM": null,
@@ -709,7 +725,7 @@
    "osmId": null,
    "addedManually": true,
    "correction": {
-    "why": "Brett Whiteley's sculpture (two giant matches, one burnt) at the Art Gallery of NSW forecourt: commissioned fine art, not roadside novelty advertising.",
+    "why": "Brett Whiteley's sculpture (two giant matches, one burnt) at the Art Gallery of NSW forecourt: commissioned fine art, not roadside novelty advertising. Built year corrected from 1968 to 1991. AGNSW dates work '1968, 1991'. 1968 is the concept; the giant matches were gifted and craned into place in 1991.",
     "source": "https://www.artgallery.nsw.gov.au/art/watch-listen-read/read/once-again/"
    },
    "sources": [
@@ -819,10 +835,10 @@
    "stateName": "New South Wales",
    "location": "Batlow",
    "town": null,
-   "lat": -34.348504,
-   "lng": 150.554299,
-   "precision": "exact-wikivoyage",
-   "coordSource": "https://en.wikivoyage.org/wiki/Australia%27s_big_things",
+   "lat": -35.489835,
+   "lng": 148.154025,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/2381921297",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -858,7 +874,13 @@
      "page": "node/2381921297",
      "url": "https://www.openstreetmap.org/node/2381921297"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "OSM node 2381921297 tourism=attraction 'The Big Apple' on Stewarts Rd, ~3.3 km north of Batlow; matches catalog note (orchard ~3 km north of town, off Batlow-Tumut Rd).",
+    "osmName": null
+   }
   },
   {
    "id": "d2de73671c",
@@ -867,10 +889,10 @@
    "stateName": "New South Wales",
    "location": "Tallong",
    "town": null,
-   "lat": -34.348504,
-   "lng": 150.554299,
-   "precision": "exact-wikivoyage",
-   "coordSource": "https://en.wikivoyage.org/wiki/Australia%27s_big_things",
+   "lat": -34.720209,
+   "lng": 150.085745,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/13852862421",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -889,7 +911,7 @@
    "image": "Tallong Big Apple.jpg",
    "wikipediaArticle": null,
    "wikidata": null,
-   "osmId": "node/2381921297",
+   "osmId": "node/13852862421",
    "sources": [
     {
      "source": "wikipedia",
@@ -903,10 +925,16 @@
     },
     {
      "source": "openstreetmap",
-     "page": "node/2381921297",
-     "url": "https://www.openstreetmap.org/node/2381921297"
+     "page": "node/13852862421",
+     "url": "https://www.openstreetmap.org/node/13852862421"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "OSM node 13852862421 historic=memorial 'The Big Apple' on Caoura Road, Tallong; matches catalog note (Jim Watling Park, Caoura Rd).",
+    "osmName": null
+   }
   },
   {
    "id": "ecd020febe",
@@ -937,7 +965,7 @@
    "image": "The Big Apple Yerrinbool.jpg",
    "wikipediaArticle": null,
    "wikidata": null,
-   "osmId": "node/2381921297",
+   "osmId": null,
    "sources": [
     {
      "source": "wikipedia",
@@ -948,11 +976,6 @@
      "source": "wikivoyage",
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
-    },
-    {
-     "source": "openstreetmap",
-     "page": "node/2381921297",
-     "url": "https://www.openstreetmap.org/node/2381921297"
     }
    ]
   },
@@ -1006,10 +1029,10 @@
    "stateName": "New South Wales",
    "location": "North Arm Cove",
    "town": "North Arm Cove",
-   "lat": -32.625278,
-   "lng": 152.044167,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/North_Arm_Cove",
+   "lat": -32.61532,
+   "lng": 152.08004,
+   "precision": "exact-verified",
+   "coordSource": "https://en.wikipedia.org/wiki/Leyland_Brothers_World",
    "builtYear": 1990,
    "builtCirca": false,
    "builtRaw": "1990",
@@ -1035,7 +1058,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "high",
+    "why": "Wikipedia coordinates for Leyland Brothers World / The Rock; Waymarking point (S32 36.920 E152 04.810) agrees within ~15 m",
+    "osmName": null
+   }
   },
   {
    "id": "d0577fb8cf",
@@ -1154,14 +1183,14 @@
    "stateName": "New South Wales",
    "location": "Scone",
    "town": "Scone",
-   "lat": -32.083333,
-   "lng": 150.85,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Scone,_New_South_Wales",
-   "builtYear": null,
+   "lat": -32.0356,
+   "lng": 150.83278,
+   "precision": "exact-verified",
+   "coordSource": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/big-blue",
+   "builtYear": 2016,
    "builtCirca": false,
-   "builtRaw": null,
-   "era": "unknown",
+   "builtRaw": "2016",
+   "era": "modern (2015+)",
    "heightM": null,
    "lengthM": null,
    "sizeMaxM": null,
@@ -1179,8 +1208,8 @@
    "osmId": null,
    "addedManually": true,
    "correction": {
-    "why": "Named in Destination NSW's attraction listings; absent from both wiki lists.",
-    "source": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/big-blue"
+    "why": "Wikipedia leaves the Built cell empty. Nick Adams blue-string draught horse, 2.2 m; arrived Scone March 2016, council bought it 2016 (local news).",
+    "source": "https://scone.com.au/?p=21911"
    },
    "sources": [
     {
@@ -1188,7 +1217,13 @@
      "page": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/big-blue",
      "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/big-blue"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Hunter Warbirds Museum, Walter Pye Ave Scone: NSW Gov attraction map marker; matches OSM Walter Pye Avenue (way 86867313) and Reflections Holidays page address",
+    "osmName": null
+   }
   },
   {
    "id": "9004823580",
@@ -1345,10 +1380,10 @@
    "lng": 150.0493,
    "precision": "exact-verified",
    "coordSource": "https://nominatim.openstreetmap.org/search?q=Bodalla+Cheese+Factory+Princes+Highway+NSW&format=json",
-   "builtYear": null,
+   "builtYear": 1984,
    "builtCirca": false,
-   "builtRaw": null,
-   "era": "unknown",
+   "builtRaw": "1984",
+   "era": "boom (1970s–early 80s)",
    "heightM": null,
    "lengthM": null,
    "sizeMaxM": null,
@@ -1381,6 +1416,10 @@
      "url": "https://nominatim.openstreetmap.org/search?q=Bodalla+Cheese+Factory+Princes+Highway+NSW&format=json"
     }
    ],
+   "correction": {
+    "why": "Wikipedia leaves the Built cell empty. Council heritage study: Big Cheese building opened 1984 as visitor centre. SIDE: no longer operates as attraction.",
+    "source": "https://www.esc.nsw.gov.au/__data/assets/pdf_file/0017/135341/Eurobodalla-Dairy-Industry-Heritage-Scoping-Study.pdf"
+   },
    "coordMatch": {
     "kind": "researched",
     "confidence": "high",
@@ -1439,54 +1478,16 @@
    "evChargerNearby": true
   },
   {
-   "id": "b324a3e8ee",
-   "name": "Big Chicken",
-   "state": "NSW",
-   "stateName": "New South Wales",
-   "location": "Moonbi",
-   "town": "Moonbi",
-   "lat": -31.016667,
-   "lng": 151.066667,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Moonbi",
-   "builtYear": null,
-   "builtCirca": false,
-   "builtRaw": null,
-   "era": "unknown",
-   "heightM": null,
-   "lengthM": null,
-   "sizeMaxM": null,
-   "sizeKind": "unknown",
-   "dimsM": [],
-   "sizeRaw": null,
-   "category": "fauna",
-   "status": "standing",
-   "statusEvidence": null,
-   "notes": null,
-   "blurb": null,
-   "image": null,
-   "wikipediaArticle": null,
-   "wikidata": null,
-   "osmId": null,
-   "sources": [
-    {
-     "source": "wikivoyage",
-     "page": "Australia's big things",
-     "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
-    }
-   ]
-  },
-  {
    "id": "6e44158d36",
    "name": "Big Chook",
    "state": "NSW",
    "stateName": "New South Wales",
    "location": "Moonbi",
-   "town": null,
-   "lat": -33.878045,
-   "lng": 150.805962,
-   "precision": "exact-osm",
-   "coordSource": "https://www.openstreetmap.org/node/10572297999",
+   "town": "Moonbi",
+   "lat": -31.018784,
+   "lng": 151.070003,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/1527677511",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": "1970s",
@@ -1508,19 +1509,20 @@
    "image": "The Big Chook, Moonbi.jpg",
    "wikipediaArticle": null,
    "wikidata": null,
-   "osmId": "node/10572297999",
+   "osmId": null,
    "sources": [
     {
      "source": "wikipedia",
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
-    },
-    {
-     "source": "openstreetmap",
-     "page": "node/10572297999",
-     "url": "https://www.openstreetmap.org/node/10572297999"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Brown Signs places the Big Chook in a small park next to Moonbi Museum (~-31.019,151.0701); point is OSM way 1527677511 'Moonbi Museum', Gill St, Moonbi.",
+    "osmName": null
+   }
   },
   {
    "id": "1e40ea2300",
@@ -1624,10 +1626,10 @@
    "lng": 148.1111,
    "precision": "exact-verified",
    "coordSource": "https://www.aussiebigthings.com.au/explore/big-dog-on-tuckerbox",
-   "builtYear": null,
+   "builtYear": 1932,
    "builtCirca": false,
-   "builtRaw": null,
-   "era": "unknown",
+   "builtRaw": "1932",
+   "era": "pioneer (pre-1970)",
    "heightM": null,
    "lengthM": null,
    "sizeMaxM": null,
@@ -1645,8 +1647,8 @@
    "osmId": null,
    "addedManually": true,
    "correction": {
-    "why": "Catalogued by Aussie Big Things Passport, which publishes a mapped position for it.",
-    "source": "https://www.aussiebigthings.com.au/explore/big-dog-on-tuckerbox"
+    "why": "Wikipedia leaves the Built cell empty. Unveiled 28 Nov 1932 by PM Joseph Lyons; designed by Frank Rusconi.",
+    "source": "https://monumentaustralia.org.au/themes/landscape/settlement/display/21436-dog-on-the-tuckerbox"
    },
    "sources": [
     {
@@ -1702,10 +1704,10 @@
    "stateName": "New South Wales",
    "location": "Nimmitabel",
    "town": "Nimmitabel",
-   "lat": -36.5,
-   "lng": 149.283333,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Nimmitabel",
+   "lat": -36.51316,
+   "lng": 149.28367,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/960998194",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -1731,7 +1733,13 @@
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "high",
+    "why": "Elephant statue George stands beside Nimmitabel Bakery (Wikipedia photo caption; WeekendNotes: 40 Bombala St, full-size elephant beside the bakery); point is OSM node 960998194 Nimmitabel Bakery and Cafe",
+    "osmName": null
+   }
   },
   {
    "id": "beb19cbaac",
@@ -1794,10 +1802,10 @@
    "stateName": "New South Wales",
    "location": "Blue Mountains",
    "town": "Bilpin",
-   "lat": -33.498177,
-   "lng": 150.522031,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Bilpin%2C_New_South_Wales",
+   "lat": -33.50963,
+   "lng": 150.55906,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/761712009",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -1823,7 +1831,13 @@
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Venue: OSM way 761712009 The Bilpin Fruit Bowl (2093 Bells Line of Rd); ExplorOz-network place point -33.509309,150.559031 agrees within ~40 m; sculpture itself not mapped",
+    "osmName": null
+   }
   },
   {
    "id": "88e6300289",
@@ -1876,45 +1890,6 @@
     "why": "Big Funnel Web Spider (2015) is built at Jamberoo Action Park (a steel, fibreglass and concrete structure). Park entrance coords used.",
     "osmName": "OpenStreetMap — Jamberoo Action Park, 1215 Jamberoo Road, Mount Terry NSW 2533"
    }
-  },
-  {
-   "id": "3f2e108d38",
-   "name": "Big Guitar",
-   "state": "NSW",
-   "stateName": "New South Wales",
-   "location": "Narrandera",
-   "town": null,
-   "lat": -34.745283,
-   "lng": 146.550723,
-   "precision": "exact-wikivoyage",
-   "coordSource": "https://en.wikivoyage.org/wiki/Australia%27s_big_things",
-   "builtYear": null,
-   "builtCirca": false,
-   "builtRaw": null,
-   "era": "unknown",
-   "heightM": null,
-   "lengthM": null,
-   "sizeMaxM": null,
-   "sizeKind": "unknown",
-   "dimsM": [],
-   "sizeRaw": null,
-   "category": "people-and-culture",
-   "status": "standing",
-   "statusEvidence": null,
-   "notes": null,
-   "blurb": null,
-   "image": null,
-   "wikipediaArticle": null,
-   "wikidata": null,
-   "osmId": null,
-   "sources": [
-    {
-     "source": "wikivoyage",
-     "page": "Australia's big things",
-     "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
-    }
-   ],
-   "evChargerNearby": true
   },
   {
    "id": "c4a7c2ca7b",
@@ -2053,10 +2028,10 @@
    "stateName": "New South Wales",
    "location": "Knockrow",
    "town": "Knockrow",
-   "lat": -28.76,
-   "lng": 153.54,
+   "lat": -28.75031,
+   "lng": 153.53317,
    "precision": "town",
-   "coordSource": "https://www.aussiebigthings.com.au/explore/big-macadamia",
+   "coordSource": "https://www.openstreetmap.org/way/992138929",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -2086,44 +2061,6 @@
      "source": "Aussie Big Things Passport",
      "page": "https://www.aussiebigthings.com.au/explore/big-macadamia",
      "url": "https://www.aussiebigthings.com.au/explore/big-macadamia"
-    }
-   ]
-  },
-  {
-   "id": "484b8de066",
-   "name": "Big Miners Lantern",
-   "state": "NSW",
-   "stateName": "New South Wales",
-   "location": "Blue Mountains",
-   "town": "Lithgow",
-   "lat": -33.480068,
-   "lng": 150.157987,
-   "precision": "exact-wikivoyage",
-   "coordSource": "https://en.wikivoyage.org/wiki/Australia%27s_big_things",
-   "builtYear": null,
-   "builtCirca": false,
-   "builtRaw": null,
-   "era": "unknown",
-   "heightM": null,
-   "lengthM": null,
-   "sizeMaxM": null,
-   "sizeKind": "unknown",
-   "dimsM": [],
-   "sizeRaw": null,
-   "category": "tools-and-industry",
-   "status": "standing",
-   "statusEvidence": null,
-   "notes": null,
-   "blurb": null,
-   "image": null,
-   "wikipediaArticle": null,
-   "wikidata": null,
-   "osmId": null,
-   "sources": [
-    {
-     "source": "wikivoyage",
-     "page": "Australia's big things",
-     "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
     }
    ],
    "evChargerNearby": true
@@ -2172,57 +2109,19 @@
    ]
   },
   {
-   "id": "312ec70b76",
-   "name": "Big Motorbike",
-   "state": "NSW",
-   "stateName": "New South Wales",
-   "location": "Homebush",
-   "town": "Homebush",
-   "lat": -33.866241,
-   "lng": 151.094184,
-   "precision": "exact-wikivoyage",
-   "coordSource": "https://en.wikivoyage.org/wiki/Australia%27s_big_things",
-   "builtYear": null,
-   "builtCirca": false,
-   "builtRaw": null,
-   "era": "unknown",
-   "heightM": null,
-   "lengthM": null,
-   "sizeMaxM": null,
-   "sizeKind": "unknown",
-   "dimsM": [],
-   "sizeRaw": null,
-   "category": "machinery-and-transport",
-   "status": "relocated",
-   "statusEvidence": "Moved to Mooball, NSW",
-   "notes": "Moved to Mooball, NSW",
-   "blurb": null,
-   "image": null,
-   "wikipediaArticle": null,
-   "wikidata": null,
-   "osmId": null,
-   "sources": [
-    {
-     "source": "wikivoyage",
-     "page": "Australia's big things",
-     "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
-    }
-   ]
-  },
-  {
    "id": "ac494a622e",
    "name": "Big Murray Cod",
    "state": "NSW",
    "stateName": "New South Wales",
    "location": "Tocumwal",
    "town": null,
-   "lat": -35.82028,
-   "lng": 144.907611,
-   "precision": "exact-osm",
-   "coordSource": "https://www.openstreetmap.org/node/5772983588",
-   "builtYear": 1967,
+   "lat": -35.810896,
+   "lng": 145.562035,
+   "precision": "exact-verified",
+   "coordSource": "https://atlasobscura.com/places/big-murray-cod",
+   "builtYear": 1968,
    "builtCirca": false,
-   "builtRaw": "1967",
+   "builtRaw": "1968",
    "era": "pioneer (pre-1970)",
    "heightM": null,
    "lengthM": null,
@@ -2241,7 +2140,7 @@
    "image": "Tocumwal Big Cod.JPG",
    "wikipediaArticle": null,
    "wikidata": null,
-   "osmId": "node/5772983588",
+   "osmId": "node/9813503167",
    "sources": [
     {
      "source": "wikipedia",
@@ -2255,10 +2154,20 @@
     },
     {
      "source": "openstreetmap",
-     "page": "node/5772983588",
-     "url": "https://www.openstreetmap.org/node/5772983588"
+     "page": "node/9813503167",
+     "url": "https://www.openstreetmap.org/node/9813503167"
     }
-   ]
+   ],
+   "correction": {
+    "why": "Built year corrected from 1967 to 1968. NSW Government page: first put up at the old swimming pool in 1968, later moved to the foreshore. Only one strong source.",
+    "source": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/big-murray-cod"
+   },
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "high",
+    "why": "NSW Government attraction page map marker (-35.81099,145.56220) and Atlas Obscura (-35.810896,145.562035) agree: Tocumwal Foreshore Park, Deniliquin Rd.",
+    "osmName": null
+   }
   },
   {
    "id": "d051177bc8",
@@ -2492,10 +2401,10 @@
    "stateName": "New South Wales",
    "location": "Port Macquarie",
    "town": "Port Macquarie",
-   "lat": -31.433333,
-   "lng": 152.9,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Port_Macquarie",
+   "lat": -31.45785,
+   "lng": 152.82017,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/152015504",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": "1990s",
@@ -2521,7 +2430,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Venue: OSM way 152015504 Billabong Zoo Koala & Wildlife Park, 61 Billabong Dr Sancrox, where catalog says the Big Dog remains; dog position inside grounds not mapped",
+    "osmName": null
+   }
   },
   {
    "id": "1427d2e1d7",
@@ -2658,59 +2573,16 @@
    ]
   },
   {
-   "id": "d847c4ec0c",
-   "name": "Big Ute",
-   "state": "NSW",
-   "stateName": "New South Wales",
-   "location": "Deniliquin",
-   "town": "Deniliquin",
-   "lat": -35.53,
-   "lng": 144.96,
-   "precision": "town",
-   "coordSource": "https://www.aussiebigthings.com.au/explore/big-ute",
-   "builtYear": null,
-   "builtCirca": false,
-   "builtRaw": null,
-   "era": "unknown",
-   "heightM": null,
-   "lengthM": null,
-   "sizeMaxM": null,
-   "sizeKind": "unknown",
-   "dimsM": [],
-   "sizeRaw": null,
-   "category": "machinery-and-transport",
-   "status": "standing",
-   "statusEvidence": null,
-   "notes": null,
-   "blurb": null,
-   "image": null,
-   "wikipediaArticle": null,
-   "wikidata": null,
-   "osmId": null,
-   "addedManually": true,
-   "correction": {
-    "why": "Catalogued by Aussie Big Things Passport, which publishes a locality-level position for it.",
-    "source": "https://www.aussiebigthings.com.au/explore/big-ute"
-   },
-   "sources": [
-    {
-     "source": "Aussie Big Things Passport",
-     "page": "https://www.aussiebigthings.com.au/explore/big-ute",
-     "url": "https://www.aussiebigthings.com.au/explore/big-ute"
-    }
-   ]
-  },
-  {
    "id": "6280866825",
    "name": "Big Water Dragon",
    "state": "NSW",
    "stateName": "New South Wales",
    "location": "Port Macquarie",
    "town": "Port Macquarie",
-   "lat": -31.433333,
-   "lng": 152.9,
+   "lat": -31.43499,
+   "lng": 152.90512,
    "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Port_Macquarie",
+   "coordSource": "https://landofthebigs.com/?p=3704",
    "builtYear": 2017,
    "builtCirca": false,
    "builtRaw": "2017",
@@ -3185,10 +3057,10 @@
    "stateName": "New South Wales",
    "location": "Muswellbrook",
    "town": "Muswellbrook",
-   "lat": -32.2848,
-   "lng": 150.905,
-   "precision": "town",
-   "coordSource": "https://www.aussiebigthings.com.au/explore/larry-the-lizard",
+   "lat": -32.28391,
+   "lng": 150.89214,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/435948022",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -3219,7 +3091,13 @@
      "page": "https://www.aussiebigthings.com.au/explore/larry-the-lizard",
      "url": "https://www.aussiebigthings.com.au/explore/larry-the-lizard"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Muswellbrook Council parks page puts Larry the Lizard at Highbrook Park Playground, Ironbark Rd; point is OSM way 435948022 Highbrook Park centroid (sculpture not mapped)",
+    "osmName": null
+   }
   },
   {
    "id": "826b6cc7f4",
@@ -3402,10 +3280,10 @@
    "stateName": "New South Wales",
    "location": "Tweed Heads-Gold Coast",
    "town": "Tweed Heads",
-   "lat": -28.183333,
-   "lng": 153.55,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Tweed_Heads",
+   "lat": -28.16116,
+   "lng": 153.49621,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/4261980264",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -3431,7 +3309,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "OSM node 4261980264 tourism=artwork Border Crossing marker (sculpture, artist Daniel Templeman) on the Pacific Motorway at the QLD/NSW border; Wikipedia Tugun Bypass describes the tall bent-metal Hyphen border marker in the median there",
+    "osmName": null
+   }
   },
   {
    "id": "c9b7949cbd",
@@ -3483,10 +3367,10 @@
    "stateName": "New South Wales",
    "location": "Ballina",
    "town": "Ballina",
-   "lat": -28.863611,
-   "lng": 153.532778,
+   "lat": -28.86401,
+   "lng": 153.53587,
    "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Ballina%2C_New_South_Wales",
+   "coordSource": "https://landofthebigs.com/big-pineapple-ballina-nsw/",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -3945,8 +3829,8 @@
    "dimsM": [],
    "sizeRaw": null,
    "category": "people-and-culture",
-   "status": "standing",
-   "statusEvidence": null,
+   "status": "removed",
+   "statusEvidence": "Removed in late 2018 during renovations at the Murrook Cultural Centre and seen broken in the car park in 2021; no reinstatement has been reported.",
    "notes": null,
    "blurb": null,
    "image": null,
@@ -3955,8 +3839,8 @@
    "osmId": null,
    "addedManually": true,
    "correction": {
-    "why": "Catalogued by Land of the Bigs, which publishes a mapped position for it.",
-    "source": "https://landofthebigs.com/big-boomerang-williamtown-nsw/"
+    "why": "The Big Boomerang was taken down in late 2018 during the Murrook Cultural Centre renovations. The owners called it temporary, but it was seen broken in the car park in 2021 and no return has been reported.",
+    "source": "https://landofthebigs.com/?p=3002"
    },
    "sources": [
     {
@@ -4520,10 +4404,10 @@
    "stateName": "New South Wales",
    "location": "Mudgee",
    "town": "Mudgee High School",
-   "lat": -32.5975,
-   "lng": 149.583333,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Mudgee_High_School",
+   "lat": -32.52865,
+   "lng": 149.62525,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/12958862525",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -4549,7 +4433,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Catalog note says it now stands at Rosby Wines, 122 Strikes Lane Eurunderee; point is OSM node 12958862525 Rosby Wines (craft=winery); hammer itself not mapped",
+    "osmName": null
+   }
   },
   {
    "id": "d9b97be07d",
@@ -4663,10 +4553,10 @@
    "stateName": "New South Wales",
    "location": "Knockrow",
    "town": "Knockrow",
-   "lat": -28.765,
-   "lng": 153.534444,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Knockrow%2C_New_South_Wales",
+   "lat": -28.7496,
+   "lng": 153.5349,
+   "precision": "exact-verified",
+   "coordSource": "https://www.brownsigns.net.au/place/big-things/the-big-knight/",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -4692,7 +4582,14 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Brown Signs point for The Big Knight at Macadamia Castle entrance on Hinterland Way; sits on east edge of OSM way 992138929 (Byron Bay Wildlife Sanctuary, 419 Hinterland Way)",
+    "osmName": null
+   },
+   "evChargerNearby": true
   },
   {
    "id": "6f3b5cdbf4",
@@ -4838,10 +4735,10 @@
    "stateName": "New South Wales",
    "location": "Muswellbrook",
    "town": "Muswellbrook",
-   "lat": -32.265556,
-   "lng": 150.888611,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Muswellbrook",
+   "lat": -32.26646,
+   "lng": 150.88908,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/396508572",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -4867,7 +4764,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Land of the Bigs puts the Big Magpie in Simpson Park; point is OSM way 396508572 Simpson Park centroid (statue not mapped); old pin ~110 m away",
+    "osmName": null
+   }
   },
   {
    "id": "6b8330e7a1",
@@ -5058,10 +4961,10 @@
    "stateName": "New South Wales",
    "location": "Mourquong, NSW near Mildura VIC",
    "town": "Mourquong",
-   "lat": -34.138611,
-   "lng": 142.162778,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Mourquong",
+   "lat": -34.13795,
+   "lng": 142.15927,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/687873517",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -5087,7 +4990,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "high",
+    "why": "OSM way 687873517 building Orange World, 93 Link Rd Mourquong (via Photon); matches catalog address 93 Link Rd; Wikipedia Mourquong confirms Orange World is in Mourquong",
+    "osmName": null
+   }
   },
   {
    "id": "375cce5794",
@@ -5318,9 +5227,9 @@
    "lng": 146.5505,
    "precision": "exact-verified",
    "coordSource": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/narranderas-big-guitar",
-   "builtYear": 1991,
+   "builtYear": 1988,
    "builtCirca": false,
-   "builtRaw": "1991",
+   "builtRaw": "1988",
    "era": "late century (1985–1999)",
    "heightM": null,
    "lengthM": null,
@@ -5352,6 +5261,10 @@
      "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/narranderas-big-guitar"
     }
    ],
+   "correction": {
+    "why": "Built year corrected from 1991 to 1988. Council: created 1988 by Robert Palmer (plywood) to promote country music club.",
+    "source": "https://www.narrandera.nsw.gov.au/see-and-do/big-playable-guitar"
+   },
    "coordMatch": {
     "kind": "researched",
     "confidence": "high",
@@ -5827,10 +5740,10 @@
    "stateName": "New South Wales",
    "location": "Urana",
    "town": "Urana",
-   "lat": -35.316667,
-   "lng": 146.266667,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Urana",
+   "lat": -35.33636,
+   "lng": 146.27101,
+   "precision": "exact-verified",
+   "coordSource": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/not-so-itsy-spider-sculpture",
    "builtYear": 2009,
    "builtCirca": false,
    "builtRaw": "2009",
@@ -5856,7 +5769,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "NSW Gov attraction page Not So Itsy Spider Sculpture map marker; Land of the Bigs map pin -35.3364,146.2688 puts it at end of main street beside a small lake",
+    "osmName": null
+   }
   },
   {
    "id": "d72baea6b5",
@@ -6121,7 +6040,7 @@
    "image": "Oberon Big Trout 002.JPG",
    "wikipediaArticle": null,
    "wikidata": null,
-   "osmId": "node/1541562525",
+   "osmId": null,
    "sources": [
     {
      "source": "wikipedia",
@@ -6132,11 +6051,6 @@
      "source": "wikivoyage",
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
-    },
-    {
-     "source": "openstreetmap",
-     "page": "node/1541562525",
-     "url": "https://www.openstreetmap.org/node/1541562525"
     }
    ],
    "correction": {
@@ -6151,10 +6065,10 @@
    "stateName": "New South Wales",
    "location": "Forster",
    "town": "Forster",
-   "lat": -32.180556,
-   "lng": 152.511667,
+   "lat": -32.17994,
+   "lng": 152.50912,
    "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Forster%2C_New_South_Wales",
+   "coordSource": "https://www.midcoast.nsw.gov.au/Services/Facilities-and-venues/Find-a-Facility/Outdoor-Facilities/Gregory-Reserve-and-Pelican-Boardwalk",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -6286,10 +6200,10 @@
    "stateName": "New South Wales",
    "location": "Hanwood",
    "town": "Hanwood",
-   "lat": -34.333333,
-   "lng": 146.033333,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Hanwood%2C_New_South_Wales",
+   "lat": -34.34769,
+   "lng": 146.04566,
+   "precision": "exact-verified",
+   "coordSource": "https://www.visitnsw.com/destinations/country-nsw/riverina/griffith/food-and-drink/mcwilliams-wines-hanwood-estate",
    "builtYear": 1973,
    "builtCirca": false,
    "builtRaw": "1973",
@@ -6315,7 +6229,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Visit NSW McWilliams Wines Hanwood Estate directions point, Jack McWilliam Rd Hanwood; McWilliams own site confirms the cellar door is the barrel at that road",
+    "osmName": null
+   }
   },
   {
    "id": "422a1c9648",
@@ -6366,10 +6286,10 @@
    "stateName": "New South Wales",
    "location": "Mourquong",
    "town": "Mourquong",
-   "lat": -34.138611,
-   "lng": 142.162778,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Mourquong",
+   "lat": -34.1354,
+   "lng": 142.15757,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/544637168",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -6403,7 +6323,13 @@
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Venue only: OSM way 544637168 craft=winery Stanley Wines, Silver City Hwy Mourquong (via Photon); AGFG gives Stanley Winery at Silver City Hwy Buronga; Pedestrian says the cask was at the BRL Stanley Winery",
+    "osmName": null
+   }
   },
   {
    "id": "5ff16586cd",
@@ -6831,6 +6757,55 @@
    ]
   },
   {
+   "id": "d847c4ec0c",
+   "name": "Ute on the Pole",
+   "state": "NSW",
+   "stateName": "New South Wales",
+   "location": "Charlotte Street, Deniliquin",
+   "town": "Deniliquin",
+   "lat": -35.52679,
+   "lng": 144.96473,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/4374907568",
+   "builtYear": null,
+   "builtCirca": false,
+   "builtRaw": null,
+   "era": "unknown",
+   "heightM": null,
+   "lengthM": null,
+   "sizeMaxM": null,
+   "sizeKind": "unknown",
+   "dimsM": [],
+   "sizeRaw": null,
+   "category": "machinery-and-transport",
+   "status": "standing",
+   "statusEvidence": null,
+   "notes": null,
+   "blurb": null,
+   "image": null,
+   "wikipediaArticle": null,
+   "wikidata": null,
+   "osmId": null,
+   "addedManually": true,
+   "correction": {
+    "why": "No separate fibreglass 'Big Ute' is recorded in Deniliquin. The town's big ute is the 'Ute on the Pole', a real red Holden ute on a 6 m pole on the Charlotte Street riverside, put up in 2000.",
+    "source": "https://www.visitnsw.com/destinations/country-nsw/the-murray/deniliquin/attractions/ute-the-pole"
+   },
+   "sources": [
+    {
+     "source": "Aussie Big Things Passport",
+     "page": "https://www.aussiebigthings.com.au/explore/big-ute",
+     "url": "https://www.aussiebigthings.com.au/explore/big-ute"
+    }
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "OpenStreetMap attraction 'Ute On The Pole', Charlotte Street; Visit NSW's map point agrees within about 15 m.",
+    "osmName": null
+   }
+  },
+  {
    "id": "8996cac859",
    "name": "Wo-Man",
    "state": "NSW",
@@ -6874,55 +6849,6 @@
    ]
   },
   {
-   "id": "892ae0077b",
-   "name": "Worlds Biggest Tennis Racquet",
-   "state": "NSW",
-   "stateName": "New South Wales",
-   "location": "Barellan",
-   "town": "Barellan",
-   "lat": -34.284931,
-   "lng": 146.573704,
-   "precision": "exact-osm",
-   "coordSource": "https://www.openstreetmap.org/node/6696209024",
-   "builtYear": null,
-   "builtCirca": false,
-   "builtRaw": null,
-   "era": "unknown",
-   "heightM": null,
-   "lengthM": null,
-   "sizeMaxM": null,
-   "sizeKind": "unknown",
-   "dimsM": [],
-   "sizeRaw": null,
-   "category": "sport-and-leisure",
-   "status": "standing",
-   "statusEvidence": null,
-   "notes": null,
-   "blurb": null,
-   "image": null,
-   "wikipediaArticle": null,
-   "wikidata": null,
-   "osmId": "node/6696209024",
-   "sources": [
-    {
-     "source": "wikivoyage",
-     "page": "Australia's big things",
-     "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
-    },
-    {
-     "source": "openstreetmap",
-     "page": "node/6696209024",
-     "url": "https://www.openstreetmap.org/node/6696209024"
-    }
-   ],
-   "coordMatch": {
-    "kind": "name-superset",
-    "confidence": "high",
-    "why": "OSM name adds detail (evonne, goolagong), 0.7 km away",
-    "osmName": "Evonne Goolagong Big Tennis Racquet"
-   }
-  },
-  {
    "id": "944b985407",
    "name": "Yininmadyemi",
    "state": "NSW",
@@ -6933,10 +6859,10 @@
    "lng": 151.210048,
    "precision": "exact-verified",
    "coordSource": "https://www.openstreetmap.org/search?lat=-33.875273&lon=151.210048",
-   "builtYear": 2014,
+   "builtYear": 2015,
    "builtCirca": false,
-   "builtRaw": null,
-   "era": "revival (2000s–2014)",
+   "builtRaw": "2015",
+   "era": "modern (2015+)",
    "heightM": null,
    "lengthM": null,
    "sizeMaxM": null,
@@ -6954,8 +6880,8 @@
    "osmId": null,
    "addedManually": true,
    "correction": {
-    "why": "Tony Albert's commissioned war memorial in Hyde Park, Sydney, honouring Aboriginal and Torres Strait Islander service personnel: fine/commemorative art, not roadside novelty advertising.",
-    "source": null
+    "why": "Tony Albert's commissioned war memorial in Hyde Park, Sydney, honouring Aboriginal and Torres Strait Islander service personnel: fine/commemorative art, not roadside novelty advertising. Built year corrected from 2014 to 2015. City of Sydney says installed 2015; SBS reported the unveiling 31 Mar 2015. Artist Tony Albert.",
+    "source": "https://www.cityofsydney.nsw.gov.au/monuments-and-memorials/yininmadyemi-thou-didst-let-fall"
    },
    "sources": [
     {
@@ -7030,10 +6956,10 @@
    "stateName": "Northern Territory",
    "location": "Katherine",
    "town": "Katherine",
-   "lat": -14.461389,
-   "lng": 132.266111,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Katherine%2C_Northern_Territory",
+   "lat": -14.46354,
+   "lng": 132.26511,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/3737820461",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -7064,7 +6990,14 @@
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Photon/OSM venue: Tackle World (node 3737820461) on Giles St, catalog says barramundi sits atop Rod and Rifle Tackleworld",
+    "osmName": null
+   },
+   "evChargerNearby": true
   },
   {
    "id": "364fad36af",
@@ -7073,10 +7006,10 @@
    "stateName": "Northern Territory",
    "location": "Ghan",
    "town": "Ghan",
-   "lat": -25.0669,
-   "lng": 133.945,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Ghan%2C_Northern_Territory",
+   "lat": -25.839589,
+   "lng": 133.299985,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/93973653",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -7107,7 +7040,14 @@
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "OSM way 93973653 'Kulgera Roadhouse' (the pub named in the notes), Kulgera NT; ExplorOz gives -25.839924,133.299164 (~90 m). Venue point, not the can itself.",
+    "osmName": null
+   },
+   "evChargerNearby": true
   },
   {
    "id": "37df310752",
@@ -7120,10 +7060,10 @@
    "lng": 133.883,
    "precision": "exact-verified",
    "coordSource": "https://nominatim.openstreetmap.org/search?q=library+Alice+Springs+NT&format=json",
-   "builtYear": 2018,
+   "builtYear": 2007,
    "builtCirca": false,
-   "builtRaw": "2018",
-   "era": "modern (2015+)",
+   "builtRaw": "2007",
+   "era": "revival (2000s–2014)",
    "heightM": null,
    "lengthM": null,
    "sizeMaxM": null,
@@ -7156,6 +7096,10 @@
      "url": "https://nominatim.openstreetmap.org/search?q=library+Alice+Springs+NT&format=json"
     }
    ],
+   "correction": {
+    "why": "Built year corrected from 2018 to 2007. Council art map: Nevil Shute Giant Books at library entrance installed 2007 (Nevil Shute Foundation design, Chris Scott).",
+    "source": "https://www.alicesprings.nt.gov.au/art-map/nevil-shute-giant-books"
+   },
    "coordMatch": {
     "kind": "researched",
     "confidence": "medium",
@@ -7163,49 +7107,6 @@
     "osmName": "Nominatim – Alice Springs Library, Gregory Terrace, Alice Springs NT (notes: part of 2018 library renovation)"
    },
    "evChargerNearby": true
-  },
-  {
-   "id": "110fdafef9",
-   "name": "Big Boxing Croc",
-   "state": "NT",
-   "stateName": "Northern Territory",
-   "location": "Humpty Doo",
-   "town": null,
-   "lat": -12.572728,
-   "lng": 131.104485,
-   "precision": "exact-osm",
-   "coordSource": "https://www.openstreetmap.org/node/8891523417",
-   "builtYear": null,
-   "builtCirca": false,
-   "builtRaw": null,
-   "era": "unknown",
-   "heightM": null,
-   "lengthM": null,
-   "sizeMaxM": null,
-   "sizeKind": "unknown",
-   "dimsM": [],
-   "sizeRaw": null,
-   "category": "fauna",
-   "status": "standing",
-   "statusEvidence": null,
-   "notes": null,
-   "blurb": null,
-   "image": null,
-   "wikipediaArticle": null,
-   "wikidata": null,
-   "osmId": "node/8891523417",
-   "sources": [
-    {
-     "source": "wikivoyage",
-     "page": "Australia's big things",
-     "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
-    },
-    {
-     "source": "openstreetmap",
-     "page": "node/8891523417",
-     "url": "https://www.openstreetmap.org/node/8891523417"
-    }
-   ]
   },
   {
    "id": "8030c5ac0b",
@@ -7252,10 +7153,10 @@
    "stateName": "Northern Territory",
    "location": "Wanguri",
    "town": "Wanguri",
-   "lat": -12.3725,
-   "lng": 130.887778,
+   "lat": -12.3714,
+   "lng": 130.88715,
    "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Wanguri",
+   "coordSource": "https://www.openstreetmap.org/way/980835447",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -7295,10 +7196,10 @@
    "stateName": "Northern Territory",
    "location": "Darwin",
    "town": "Darwin",
-   "lat": -12.438056,
-   "lng": 130.841111,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Darwin%2C_Northern_Territory",
+   "lat": -12.45991,
+   "lng": 130.84641,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/372318981",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -7329,7 +7230,13 @@
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Photon/OSM venue: Ramada Suites Zen Quarter Darwin building (way 372318981), Carey St; frogs stand outside per catalog",
+    "osmName": null
+   }
   },
   {
    "id": "44e87aad7a",
@@ -7414,10 +7321,10 @@
    "stateName": "Northern Territory",
    "location": "Darwin",
    "town": "Darwin",
-   "lat": -12.438056,
-   "lng": 130.841111,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Darwin%2C_Northern_Territory",
+   "lat": -12.46675,
+   "lng": 130.84398,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/241739670",
    "builtYear": 2010,
    "builtCirca": false,
    "builtRaw": "2010",
@@ -7448,88 +7355,14 @@
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
     }
-   ]
-  },
-  {
-   "id": "0ebecde376",
-   "name": "Big Pink Buffalo",
-   "state": "NT",
-   "stateName": "Northern Territory",
-   "location": "Darwin",
-   "town": "Darwin",
-   "lat": -12.438056,
-   "lng": 130.841111,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Darwin%2C_Northern_Territory",
-   "builtYear": null,
-   "builtCirca": false,
-   "builtRaw": null,
-   "era": "unknown",
-   "heightM": null,
-   "lengthM": null,
-   "sizeMaxM": null,
-   "sizeKind": "unknown",
-   "dimsM": [],
-   "sizeRaw": null,
-   "category": "fauna",
-   "status": "standing",
-   "statusEvidence": null,
-   "notes": null,
-   "blurb": null,
-   "image": null,
-   "wikipediaArticle": null,
-   "wikidata": null,
-   "osmId": null,
-   "sources": [
-    {
-     "source": "wikivoyage",
-     "page": "Australia's big things",
-     "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
-    }
-   ]
-  },
-  {
-   "id": "e8974486ad",
-   "name": "Big Stubby",
-   "state": "NT",
-   "stateName": "Northern Territory",
-   "location": "Larrimah",
-   "town": "Larrimah",
-   "lat": -14.24,
-   "lng": 133.24,
-   "precision": "town",
-   "coordSource": "https://www.aussiebigthings.com.au/explore/big-stubby",
-   "builtYear": null,
-   "builtCirca": false,
-   "builtRaw": null,
-   "era": "unknown",
-   "heightM": null,
-   "lengthM": null,
-   "sizeMaxM": null,
-   "sizeKind": "unknown",
-   "dimsM": [],
-   "sizeRaw": null,
-   "category": "food-and-drink",
-   "status": "standing",
-   "statusEvidence": null,
-   "notes": null,
-   "blurb": null,
-   "image": null,
-   "wikipediaArticle": null,
-   "wikidata": null,
-   "osmId": null,
-   "addedManually": true,
-   "correction": {
-    "why": "Catalogued by Aussie Big Things Passport, which publishes a locality-level position for it.",
-    "source": "https://www.aussiebigthings.com.au/explore/big-stubby"
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Photon/OSM venue: Supreme Court of the NT (way 241739670), State Square; owl stands outside the court per catalog",
+    "osmName": null
    },
-   "sources": [
-    {
-     "source": "Aussie Big Things Passport",
-     "page": "https://www.aussiebigthings.com.au/explore/big-stubby",
-     "url": "https://www.aussiebigthings.com.au/explore/big-stubby"
-    }
-   ]
+   "evChargerNearby": true
   },
   {
    "id": "00765f6fea",
@@ -7595,10 +7428,10 @@
    "stateName": "Northern Territory",
    "location": "Daly Waters",
    "town": "Daly Waters",
-   "lat": -16.2621,
-   "lng": 133.3793,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Daly_Waters%2C_Northern_Territory",
+   "lat": -16.25373,
+   "lng": 133.36963,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/729055630",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -7624,7 +7457,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Photon/OSM venue: The Daly Waters Pub (way 729055630), Stuart St",
+    "osmName": null
+   }
   },
   {
    "id": "df01d1c551",
@@ -7872,10 +7711,10 @@
    "stateName": "Northern Territory",
    "location": "Larrimah",
    "town": "Larrimah",
-   "lat": -15.5757,
-   "lng": 133.2163,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Larrimah",
+   "lat": -15.574199,
+   "lng": 133.214692,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/2584030146",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -7901,7 +7740,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "high",
+    "why": "OSM node 2584030146 'Larrimah Hotel', 8 Mahony St, Larrimah; Brown Signs places the Big Stubby outside the hotel at -15.5743,133.2151 (~45 m).",
+    "osmName": null
+   }
   },
   {
    "id": "c3135390ce",
@@ -8145,10 +7990,10 @@
    "stateName": "Queensland",
    "location": "Banana",
    "town": "Banana",
-   "lat": -24.4722,
-   "lng": 150.1283,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Banana%2C_Queensland",
+   "lat": -24.47118,
+   "lng": 150.1286,
+   "precision": "exact-verified",
+   "coordSource": "https://monumentaustralia.org.au/themes/culture/animals/display/90471-banana",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -8174,7 +8019,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "high",
+    "why": "Monument Australia GPS for the Banana memorial statue at Leichhardt/Dawson Hwy junction; Atlas Obscura gives -24.471448,150.128306 (~40 m away). Current pin confirmed within 100 m.",
+    "osmName": null
+   }
   },
   {
    "id": "b1a286e38f",
@@ -8182,11 +8033,11 @@
    "state": "QLD",
    "stateName": "Queensland",
    "location": "Acacia Ridge",
-   "town": null,
-   "lat": -28.551356,
-   "lng": 151.950678,
-   "precision": "exact-osm",
-   "coordSource": "https://www.openstreetmap.org/node/12800210301",
+   "town": "Acacia Ridge",
+   "lat": -27.573977,
+   "lng": 153.025463,
+   "precision": "exact-verified",
+   "coordSource": "https://nominatim.openstreetmap.org/search?q=1102+Beaudesert+Road,+Acacia+Ridge&format=jsonv2",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -8205,7 +8056,7 @@
    "image": "BigThingApple (cropped).jpg",
    "wikipediaArticle": null,
    "wikidata": null,
-   "osmId": "node/12800210301",
+   "osmId": null,
    "sources": [
     {
      "source": "wikipedia",
@@ -8216,13 +8067,14 @@
      "source": "wikivoyage",
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
-    },
-    {
-     "source": "openstreetmap",
-     "page": "node/12800210301",
-     "url": "https://www.openstreetmap.org/node/12800210301"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "low",
+    "why": "Nominatim geocode of 1102 Beaudesert Road, Acacia Ridge (commercial building OSM way 1154885245), the address in the catalog notes / Wikipedia row.",
+    "osmName": null
+   }
   },
   {
    "id": "c097727bfb",
@@ -8334,10 +8186,10 @@
    "stateName": "Queensland",
    "location": "Roma",
    "town": "Roma",
-   "lat": -26.5733,
-   "lng": 148.7869,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Roma%2C_Queensland",
+   "lat": -26.58063,
+   "lng": 148.78445,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/13086349005",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -8364,7 +8216,12 @@
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
    ],
-   "evChargerNearby": true
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "OSM node 13086349005 shop=trade \"Banks Bolts\" near Feather St/Raglan St corner; bolt stands in front of this business per Freeway Fasteners blog. Sculpture itself not mapped.",
+    "osmName": null
+   }
   },
   {
    "id": "7a720978d0",
@@ -8454,9 +8311,9 @@
    "lng": 148.8211,
    "precision": "exact-verified",
    "coordSource": "https://nominatim.openstreetmap.org/search?q=Nindigully+Hotel+QLD&format=json",
-   "builtYear": 1989,
+   "builtYear": 1999,
    "builtCirca": false,
-   "builtRaw": "1989",
+   "builtRaw": "1999",
    "era": "late century (1985–1999)",
    "heightM": 3,
    "lengthM": null,
@@ -8487,6 +8344,10 @@
      "url": "https://nominatim.openstreetmap.org/search?q=Nindigully+Hotel+QLD&format=json"
     }
    ],
+   "correction": {
+    "why": "Built year corrected from 1989 to 1999. Council listing: built for 1999 film Paperback Hero (Boomerang Cafe set); restored 2019. Possibly made 1998 during filming.",
+    "source": "https://www.stgeorgeregion.com.au/?p=2267"
+   },
    "coordMatch": {
     "kind": "researched",
     "confidence": "medium",
@@ -9000,10 +8861,10 @@
    "stateName": "Queensland",
    "location": "Mermaid Beach",
    "town": "Mermaid Beach",
-   "lat": -28.0483,
-   "lng": 153.4369,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Mermaid_Beach",
+   "lat": -28.0433,
+   "lng": 153.43375,
+   "precision": "exact-verified",
+   "coordSource": "https://www.waymarking.com/waymarks/WM18DGA_Golf_Ball_Mermaid_Beach_Queensland_Australia",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": "1970s",
@@ -9029,46 +8890,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
-  },
-  {
-   "id": "605dd711df",
-   "name": "Big Gumboot",
-   "state": "QLD",
-   "stateName": "Queensland",
-   "location": "Tully",
-   "town": "Tully",
-   "lat": -17.9311,
-   "lng": 145.9242,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Tully%2C_Queensland",
-   "builtYear": null,
-   "builtCirca": false,
-   "builtRaw": null,
-   "era": "unknown",
-   "heightM": null,
-   "lengthM": null,
-   "sizeMaxM": null,
-   "sizeKind": "unknown",
-   "dimsM": [],
-   "sizeRaw": null,
-   "category": "oddity",
-   "status": "standing",
-   "statusEvidence": null,
-   "notes": null,
-   "blurb": null,
-   "image": null,
-   "wikipediaArticle": null,
-   "wikidata": null,
-   "osmId": null,
-   "sources": [
-    {
-     "source": "wikivoyage",
-     "page": "Australia's big things",
-     "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
-    }
    ],
-   "evChargerNearby": true
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "high",
+    "why": "Waymarking WM18DGA gives the golf ball itself at 2492 Gold Coast Hwy; same address on Queensland.com for Putt Putt Mermaid Beach. Old pin ~560 m off.",
+    "osmName": null
+   }
   },
   {
    "id": "29b2fb66c2",
@@ -9119,49 +8947,6 @@
     "osmName": "Kronosaurus Korner"
    },
    "evChargerNearby": true
-  },
-  {
-   "id": "40e373fa1e",
-   "name": "Big Lawnmower",
-   "state": "QLD",
-   "stateName": "Queensland",
-   "location": "Beerwah",
-   "town": "Beerwah",
-   "lat": -26.8567,
-   "lng": 152.96,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Beerwah,_Queensland",
-   "builtYear": null,
-   "builtCirca": false,
-   "builtRaw": null,
-   "era": "unknown",
-   "heightM": null,
-   "lengthM": null,
-   "sizeMaxM": null,
-   "sizeKind": "unknown",
-   "dimsM": [],
-   "sizeRaw": null,
-   "category": "machinery-and-transport",
-   "status": "standing",
-   "statusEvidence": null,
-   "notes": "A giant lawnmower on the Steve Irwin Way at Beerwah, named by big-things researcher Amy Clarke among Australia's notable examples. Absent from the Wikipedia list.",
-   "blurb": null,
-   "image": null,
-   "wikipediaArticle": null,
-   "wikidata": null,
-   "osmId": null,
-   "addedManually": true,
-   "correction": {
-    "why": "Named in reporting on Amy Clarke's big-things census but missing from both wiki lists.",
-    "source": "https://www.theguardian.com/artanddesign/2023/apr/16/big-things-australia-amy-clarke-research"
-   },
-   "sources": [
-    {
-     "source": "independent reporting",
-     "page": "https://www.theguardian.com/artanddesign/2023/apr/16/big-things-australia-amy-clarke-research",
-     "url": "https://www.theguardian.com/artanddesign/2023/apr/16/big-things-australia-amy-clarke-research"
-    }
-   ]
   },
   {
    "id": "701ba1010b",
@@ -9257,44 +9042,6 @@
      "source": "openstreetmap",
      "page": "node/9433905665",
      "url": "https://www.openstreetmap.org/node/9433905665"
-    }
-   ]
-  },
-  {
-   "id": "c727f0ecfc",
-   "name": "Big Meat Pie",
-   "state": "QLD",
-   "stateName": "Queensland",
-   "location": "Yatala",
-   "town": "Yatala",
-   "lat": -27.7511,
-   "lng": 153.2174,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Yatala%2C_Queensland",
-   "builtYear": null,
-   "builtCirca": false,
-   "builtRaw": null,
-   "era": "unknown",
-   "heightM": null,
-   "lengthM": null,
-   "sizeMaxM": null,
-   "sizeKind": "unknown",
-   "dimsM": [],
-   "sizeRaw": null,
-   "category": "food-and-drink",
-   "status": "standing",
-   "statusEvidence": null,
-   "notes": null,
-   "blurb": null,
-   "image": null,
-   "wikipediaArticle": null,
-   "wikidata": null,
-   "osmId": null,
-   "sources": [
-    {
-     "source": "wikivoyage",
-     "page": "Australia's big things",
-     "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
     }
    ]
   },
@@ -9499,11 +9246,11 @@
    "state": "QLD",
    "stateName": "Queensland",
    "location": "Gympie",
-   "town": null,
-   "lat": -26.6727,
-   "lng": 152.991,
-   "precision": "exact-wikivoyage",
-   "coordSource": "https://en.wikivoyage.org/wiki/Australia%27s_big_things",
+   "town": "Gympie",
+   "lat": -26.19,
+   "lng": 152.6655,
+   "precision": "town",
+   "coordSource": "https://en.wikipedia.org/wiki/Gympie",
    "builtYear": 1971,
    "builtCirca": false,
    "builtRaw": "1971",
@@ -9524,7 +9271,7 @@
    "image": null,
    "wikipediaArticle": null,
    "wikidata": null,
-   "osmId": "way/1352260526",
+   "osmId": null,
    "sources": [
     {
      "source": "wikipedia",
@@ -9535,13 +9282,9 @@
      "source": "wikivoyage",
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
-    },
-    {
-     "source": "openstreetmap",
-     "page": "way/1352260526",
-     "url": "https://www.openstreetmap.org/way/1352260526"
     }
-   ]
+   ],
+   "evChargerNearby": true
   },
   {
    "id": "762f0159b1",
@@ -9550,10 +9293,10 @@
    "stateName": "Queensland",
    "location": "Broken River/Eungella",
    "town": "Broken River/Eungella",
-   "lat": -21.16,
-   "lng": 148.48,
+   "lat": -21.16798,
+   "lng": 148.50628,
    "precision": "town",
-   "coordSource": "https://www.aussiebigthings.com.au/explore/big-platypus",
+   "coordSource": "https://www.komoot.com/highlight/6734221",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -9676,10 +9419,10 @@
    "stateName": "Queensland",
    "location": "Milton, Brisbane",
    "town": "Milton, Brisbane",
-   "lat": -27.47,
-   "lng": 153.01,
-   "precision": "town",
-   "coordSource": "https://www.aussiebigthings.com.au/explore/big-tennis-racquet-qld",
+   "lat": -27.46918,
+   "lng": 153.00004,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/relation/16794693",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -9710,7 +9453,13 @@
      "page": "https://www.aussiebigthings.com.au/explore/big-tennis-racquet-qld",
      "url": "https://www.aussiebigthings.com.au/explore/big-tennis-racquet-qld"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Racquet stands in front of Frew Park, 315 Milton Rd (Big Things of Oz blog; Aussie Big Things says Frew Park); point is OSM Frew Park relation 16794693 centroid, so may be up to ~150 m off the sculpture on the Milton Rd frontage. Old pin ~1 km off.",
+    "osmName": null
+   }
   },
   {
    "id": "04284da723",
@@ -9846,10 +9595,10 @@
    "stateName": "Queensland",
    "location": "Dysart",
    "town": "Dysart",
-   "lat": -22.5855,
-   "lng": 148.3508,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Dysart%2C_Queensland",
+   "lat": -22.57785,
+   "lng": 148.3623,
+   "precision": "exact-verified",
+   "coordSource": "https://monumentaustralia.org.au/themes/technology/industry/display/91327-belly-dump-truck-and-coal-wagon",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -9875,7 +9624,13 @@
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Monument Australia GPS for the belly dump truck and coal wagon monument on Dysart Connection Rd at the northern town entry; Wikipedia Dysart article also puts it at the northern entrance. Old pin ~1.4 km off.",
+    "osmName": null
+   }
   },
   {
    "id": "13bc8dab62",
@@ -9883,11 +9638,11 @@
    "state": "QLD",
    "stateName": "Queensland",
    "location": "Gumlu",
-   "town": null,
-   "lat": -26.740757,
-   "lng": 150.631612,
-   "precision": "exact-osm",
-   "coordSource": "https://www.openstreetmap.org/node/9932786163",
+   "town": "Gumlu",
+   "lat": -19.877758,
+   "lng": 147.682838,
+   "precision": "exact-verified",
+   "coordSource": "https://landofthebigs.com/tag/gumlu/",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -9906,19 +9661,20 @@
    "image": "Thebigwatermelon.jpg",
    "wikipediaArticle": null,
    "wikidata": null,
-   "osmId": "node/9932786163",
+   "osmId": null,
    "sources": [
     {
      "source": "wikipedia",
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
-    },
-    {
-     "source": "openstreetmap",
-     "page": "node/9932786163",
-     "url": "https://www.openstreetmap.org/node/9932786163"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Land of the Bigs Google Maps place pin 'The Big Pumpkin' at the Gumlu roadside fruit stall (watermelon stands a few metres from the pumpkin); point is ~200 m from Gumlu village node beside the Bruce Hwy.",
+    "osmName": null
+   }
   },
   {
    "id": "44b3fe7b1a",
@@ -10100,10 +9856,10 @@
    "stateName": "Queensland",
    "location": "Southport",
    "town": "Southport",
-   "lat": -27.9678,
-   "lng": 153.4136,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Southport%2C_Queensland",
+   "lat": -27.97029,
+   "lng": 153.41757,
+   "precision": "exact-verified",
+   "coordSource": "https://landofthebigs.com/maddie-and-mike-southport-qld/",
    "builtYear": 2010,
    "builtCirca": false,
    "builtRaw": "2010",
@@ -10129,15 +9885,21 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Land of the Bigs post embeds a map pin labelled Maddie and Mike at this point, on a knoll in Broadwater Parklands (matches catalog note). Not in OSM by name.",
+    "osmName": null
+   }
   },
   {
    "id": "6d4a2f0b15",
    "name": "Matilda The Kangaroo",
    "state": "QLD",
    "stateName": "Queensland",
-   "location": "Kybong",
-   "town": "Kybong",
+   "location": "Caltex Traveston, Bruce Highway, Traveston",
+   "town": "Traveston",
    "lat": -26.341461,
    "lng": 152.730363,
    "precision": "exact-osm",
@@ -10173,6 +9935,10 @@
      "url": "https://www.openstreetmap.org/node/10070029871"
     }
    ],
+   "correction": {
+    "why": "Matilda now stands at the Caltex Traveston service centre on the Bruce Highway, about 5 km south of the old Kybong listing. The pin already sat there; only the place name was out of date.",
+    "source": "https://www.racq.com.au/articles/road-trip/hunt-for-big-things"
+   },
    "coordMatch": {
     "kind": "name-exact",
     "confidence": "high",
@@ -10481,10 +10247,10 @@
    "stateName": "Queensland",
    "location": "Deagon",
    "town": "Deagon",
-   "lat": -27.3283,
-   "lng": 153.0599,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Deagon",
+   "lat": -27.33315,
+   "lng": 153.05957,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/6213069360",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": "1960s",
@@ -10510,7 +10276,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "high",
+    "why": "Boot is at The Car Mine car yard (Brown Signs); its address 166 Braun St, Deagon (Birdeye) geocodes to OSM address node 6213069360, ~15 m from the Brown Signs point -27.3332,153.0594. Old pin ~550 m off.",
+    "osmName": null
+   }
   },
   {
    "id": "2b586a6f35",
@@ -11174,8 +10946,8 @@
    ],
    "sizeRaw": "10 × 3 m",
    "category": "people-and-culture",
-   "status": "standing",
-   "statusEvidence": null,
+   "status": "removed",
+   "statusEvidence": "Removed in March 2023, after the Hard Rock Cafe Surfers Paradise closed in 2022, and put into storage; no new site has been named.",
    "notes": "Large guitar that fronts every Hard Rock Cafe. The Surfers Paradise location was established 22 March 1996.",
    "blurb": null,
    "image": "Surfers HardRockGuitar.jpg",
@@ -11194,6 +10966,10 @@
      "url": "https://www.opentable.com.au/r/hard-rock-cafe-surfers-paradise"
     }
    ],
+   "correction": {
+    "why": "The Hard Rock Cafe guitar was taken down in March 2023 after the Surfers Paradise cafe closed, and went into storage.",
+    "source": "https://themusic.com.au/news/end-of-an-era-as-hard-rock-cafe-guitar-removed-from-gold-coast/lsQkiIuKjYw/13-03-23"
+   },
    "coordMatch": {
     "kind": "researched",
     "confidence": "high",
@@ -11721,10 +11497,10 @@
    "stateName": "Queensland",
    "location": "Gayndah",
    "town": null,
-   "lat": -27.544065,
-   "lng": 152.376879,
-   "precision": "exact-osm",
-   "coordSource": "https://www.openstreetmap.org/node/849448552",
+   "lat": -25.629304,
+   "lng": 151.622019,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/12901379807",
    "builtYear": 1977,
    "builtCirca": false,
    "builtRaw": "1977",
@@ -11743,7 +11519,7 @@
    "image": "GayndahBigOrange.JPG",
    "wikipediaArticle": null,
    "wikidata": null,
-   "osmId": "node/849448552",
+   "osmId": "node/12901379807",
    "sources": [
     {
      "source": "wikipedia",
@@ -11757,10 +11533,16 @@
     },
     {
      "source": "openstreetmap",
-     "page": "node/849448552",
-     "url": "https://www.openstreetmap.org/node/849448552"
+     "page": "node/12901379807",
+     "url": "https://www.openstreetmap.org/node/12901379807"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "high",
+    "why": "OSM node 12901379807 tourism=attraction 'Big Orange' on the Burnett Hwy, Gayndah; Brown Signs gives -25.6292,151.6223 (~30 m).",
+    "osmName": null
+   }
   },
   {
    "id": "2d26fe1434",
@@ -11900,11 +11682,11 @@
    "state": "QLD",
    "stateName": "Queensland",
    "location": "Tolga",
-   "town": null,
-   "lat": -26.546242,
-   "lng": 151.838107,
-   "precision": "exact-osm",
-   "coordSource": "https://www.openstreetmap.org/node/10933505907",
+   "town": "Tolga",
+   "lat": -17.2032,
+   "lng": 145.4759,
+   "precision": "exact-verified",
+   "coordSource": "https://www.brownsigns.net.au/big-things/the-big-peanut-tolga/",
    "builtYear": 1977,
    "builtCirca": false,
    "builtRaw": "1977",
@@ -11923,7 +11705,7 @@
    "image": "The Big Peanut, Tolga.JPG",
    "wikipediaArticle": null,
    "wikidata": null,
-   "osmId": "node/10933505907",
+   "osmId": null,
    "sources": [
     {
      "source": "wikipedia",
@@ -11934,13 +11716,14 @@
      "source": "wikivoyage",
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
-    },
-    {
-     "source": "openstreetmap",
-     "page": "node/10933505907",
-     "url": "https://www.openstreetmap.org/node/10933505907"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "low",
+    "why": "Brown Signs pin for the Big Peanut (former Peanut Place) at -17.2032,145.4759 (4-decimal precision), which falls on the Kennedy Hwy in Tolga per Nominatim reverse geocode.",
+    "osmName": null
+   }
   },
   {
    "id": "e970e345fa",
@@ -11998,10 +11781,10 @@
    "stateName": "Queensland",
    "location": "Sapphire",
    "town": "Sapphire",
-   "lat": -23.4667,
-   "lng": 147.7167,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Sapphire,_Queensland",
+   "lat": -23.46641,
+   "lng": 147.72296,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/1346452404",
    "builtYear": 1999,
    "builtCirca": false,
    "builtRaw": "1999",
@@ -12034,6 +11817,12 @@
    "correction": {
     "why": "Sapphire is a gemfields township west of Emerald. The Wikipedia title redirects to 'Sapphire Central, Queensland', which carries no coordinates, so the town point is supplied here.",
     "source": "https://en.wikipedia.org/wiki/Sapphire,_Queensland"
+   },
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Sculpture is in front of the Blue Gem store/van park (catalog note); point is OSM node 1346452404 Blue Gem General Store on Anakie-Sapphire Rd (Blue Gem Tourist Park way 1085232944 adjoins). Sculpture itself not mapped and no second source found. Old pin ~600 m off.",
+    "osmName": null
    }
   },
   {
@@ -12181,11 +11970,11 @@
    "state": "QLD",
    "stateName": "Queensland",
    "location": "Gumlu",
-   "town": null,
-   "lat": -27.9852,
-   "lng": 152.995229,
-   "precision": "exact-osm",
-   "coordSource": "https://www.openstreetmap.org/way/547437022",
+   "town": "Gumlu",
+   "lat": -19.877758,
+   "lng": 147.682838,
+   "precision": "exact-verified",
+   "coordSource": "https://landofthebigs.com/big-pumpkin-gumlu-qld/",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -12204,7 +11993,7 @@
    "image": "Big Pumpkin1.jpg",
    "wikipediaArticle": null,
    "wikidata": null,
-   "osmId": "way/547437022",
+   "osmId": null,
    "sources": [
     {
      "source": "wikipedia",
@@ -12215,13 +12004,14 @@
      "source": "wikivoyage",
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
-    },
-    {
-     "source": "openstreetmap",
-     "page": "way/547437022",
-     "url": "https://www.openstreetmap.org/way/547437022"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Land of the Bigs Google Maps place pin labelled 'The Big Pumpkin', Gumlu, beside the Bruce Hwy at the village fruit and veg stall.",
+    "osmName": null
+   }
   },
   {
    "id": "f4bc2e0f44",
@@ -12273,10 +12063,10 @@
    "stateName": "Queensland",
    "location": "Hatton Vale",
    "town": "Hatton Vale",
-   "lat": -27.5613,
-   "lng": 152.4761,
+   "lat": -27.5663,
+   "lng": 152.4499,
    "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Hatton_Vale",
+   "coordSource": "https://www.brownsigns.net.au/place/big-things/the-big-red-elephant/",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -12509,10 +12299,10 @@
    "stateName": "Queensland",
    "location": "Sapphire",
    "town": "Sapphire",
-   "lat": -23.4667,
-   "lng": 147.7167,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Sapphire,_Queensland",
+   "lat": -23.45763,
+   "lng": 147.72434,
+   "precision": "exact-verified",
+   "coordSource": "https://www.bushtrackerownersgroup.asn.au/places/501936/qld+pats-gems-tourist-fossicking-park",
    "builtYear": 1984,
    "builtCirca": false,
    "builtRaw": "1984",
@@ -12542,6 +12332,12 @@
    "correction": {
     "why": "Sapphire is a gemfields township west of Emerald. The Wikipedia title redirects to 'Sapphire Central, Queensland', which carries no coordinates, so the town point is supplied here.",
     "source": "https://en.wikipedia.org/wiki/Sapphire,_Queensland"
+   },
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Ring stands in front of Pat's Gems (catalog note); Pat's Gems Tourist Fossicking Park is 1056 Rubyvale Rd per Queensland.com, with GPS -23.45763,147.724335 from Bushtracker/ExplorOz place listing. Sculpture itself not mapped. Old pin ~1 km off.",
+    "osmName": null
    }
   },
   {
@@ -12693,8 +12489,8 @@
    ],
    "sizeRaw": "6 × 2 m",
    "category": "seafood",
-   "status": "standing",
-   "statusEvidence": null,
+   "status": "removed",
+   "statusEvidence": "Removed by the new owners during renovations in 2021, after the property was sold in 2020.",
    "notes": "The Big Shell is the entrance to a Hawaiian / tropical lifestyle store. The Shell is now under the third owner.",
    "blurb": null,
    "image": "Tewantin BigShell.JPG",
@@ -12717,7 +12513,11 @@
      "page": "node/472460335",
      "url": "https://www.openstreetmap.org/node/472460335"
     }
-   ]
+   ],
+   "correction": {
+    "why": "The Big Shell was removed by the new owners during renovations in 2021.",
+    "source": "https://landofthebigs.com/category/sunshine-coast/"
+   }
   },
   {
    "id": "3096b295b6",
@@ -13069,10 +12869,10 @@
    "stateName": "Queensland",
    "location": "Kinka Beach",
    "town": "Kinka Beach",
-   "lat": -23.2258,
-   "lng": 150.7913,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Kinka_Beach",
+   "lat": -23.22627,
+   "lng": 150.79264,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/10572004691",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -13098,7 +12898,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Wikipedia (Kinka Beach article) places the Big Whale at 1059 Scenic Hwy (former Coral Life Marine Park); geocoded via Nominatim to OSM address node 10572004691 (1059 Yeppoon-Emu Park Rd). Old pin ~140 m off.",
+    "osmName": null
+   }
   },
   {
    "id": "50bc4ffbf9",
@@ -13150,10 +12956,10 @@
    "stateName": "Queensland",
    "location": "Windorah",
    "town": "Windorah",
-   "lat": -25.4205,
-   "lng": 142.6544,
+   "lat": -25.42088,
+   "lng": 142.65301,
    "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Windorah",
+   "coordSource": "https://www.openstreetmap.org/way/62789576",
    "builtYear": 2026,
    "builtCirca": false,
    "builtRaw": null,
@@ -13428,9 +13234,9 @@
    "lng": 148.869072,
    "precision": "exact-osm",
    "coordSource": "https://www.openstreetmap.org/node/13093169011",
-   "builtYear": 2018,
+   "builtYear": 2017,
    "builtCirca": false,
-   "builtRaw": "2018",
+   "builtRaw": "2017",
    "era": "modern (2015+)",
    "heightM": null,
    "lengthM": null,
@@ -13458,7 +13264,7 @@
     }
    ],
    "correction": {
-    "why": "Location cell only read 'Thallon ()', an empty qualifier with no town field set. Confirmed against an OpenStreetMap node explicitly tagged tourism=artwork, description='Wombat', sitting a few metres from a separately tagged historic=memorial/war_memorial node — matching reporting that places William beside Thallon's ANZAC memorial in the town park. The prior inline coordinate was already within about 15 m of this node.",
+    "why": "Location cell only read 'Thallon ()', an empty qualifier with no town field set. Confirmed against an OpenStreetMap node explicitly tagged tourism=artwork, description='Wombat', sitting a few metres from a separately tagged historic=memorial/war_memorial node — matching reporting that places William beside Thallon's ANZAC memorial in the town park. The prior inline coordinate was already within about 15 m of this node. Built year corrected from 2018 to 2017. Statue by Nature Works arrived Thallon October 2017 (Toowoomba Chronicle, 19-20 Oct 2017).",
     "source": "https://www.openstreetmap.org/node/13093169011"
    }
   },
@@ -13469,10 +13275,10 @@
    "stateName": "South Australia",
    "location": "Meningie",
    "town": "Meningie",
-   "lat": -35.688333,
-   "lng": 139.337778,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Meningie%2C_South_Australia",
+   "lat": -35.68517,
+   "lng": 139.33916,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/1811186650",
    "builtYear": 2015,
    "builtCirca": false,
    "builtRaw": "2015",
@@ -13499,6 +13305,12 @@
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
    ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "OSM venue node (Meningie Lions Jubilee Park, Pelican Path) found via Photon; sculpture itself not mapped",
+    "osmName": null
+   },
    "evChargerNearby": true
   },
   {
@@ -13652,8 +13464,8 @@
    ],
    "sizeRaw": "8 × 2 m",
    "category": "tools-and-industry",
-   "status": "demolished",
-   "statusEvidence": "The statue was destroyed by a fire in 2006, but has since been rebuilt.",
+   "status": "replaced",
+   "statusEvidence": "The original was destroyed by an arson fire on 1 June 2006; a rebuilt Map the Miner was rededicated on 3 June 2007 and still stands at Kapunda's southern entrance.",
    "notes": "Named Map Kernow, the \"son of Cornwall\", Map the Miner represents the Cornish miners who once worked at the town of Kapunda. Standing at the southern end of the town, the work was built by Ben van Zetten and opened on 5 June 1988. The statue was destroyed by a fire in 2006, but has since been rebuilt.",
    "blurb": null,
    "image": "Map the Miner at Kapunda South Australia.jpg",
@@ -13666,7 +13478,11 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "correction": {
+    "why": "Map the Miner was burnt in 2006 but rebuilt and rededicated in June 2007, so it still stands at Kapunda.",
+    "source": "https://en.wikipedia.org/wiki/Map_the_Miner"
+   }
   },
   {
    "id": "65b7e37354",
@@ -13722,9 +13538,9 @@
    "lng": 135.460447,
    "precision": "exact-article",
    "coordSource": "https://en.wikipedia.org/wiki/Australian_Farmer",
-   "builtYear": 2008,
+   "builtYear": 2009,
    "builtCirca": false,
-   "builtRaw": "2008",
+   "builtRaw": "2009",
    "era": "revival (2000s–2014)",
    "heightM": 8,
    "lengthM": null,
@@ -13750,6 +13566,10 @@
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
    ],
+   "correction": {
+    "why": "Built year corrected from 2008 to 2009. Dedicated 17 Apr 2009; Marijan Bekic carved it over about two years starting 2007. 2008 matches neither date.",
+    "source": "https://monumentaustralia.org/themes/landscape/settlement/display/95393-australian-farmer"
+   },
    "evChargerNearby": true
   },
   {
@@ -13857,10 +13677,10 @@
    "stateName": "South Australia",
    "location": "Kingscote",
    "town": "Kingscote",
-   "lat": -35.653056,
-   "lng": 137.634167,
+   "lat": -35.65451,
+   "lng": 137.6224,
    "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Kingscote%2C_South_Australia",
+   "coordSource": "https://www.openstreetmap.org/way/1092405527",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -13886,8 +13706,7 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ],
-   "evChargerNearby": true
+   ]
   },
   {
    "id": "c755dae57d",
@@ -13896,10 +13715,10 @@
    "stateName": "South Australia",
    "location": "Snowtown",
    "town": "Snowtown",
-   "lat": -33.783333,
-   "lng": 138.2,
+   "lat": -33.779,
+   "lng": 138.216,
    "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Snowtown",
+   "coordSource": "https://www.weekendnotes.com/the-big-blade-snowtown/",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -13934,10 +13753,10 @@
    "stateName": "South Australia",
    "location": "Port Lincoln",
    "town": "Port Lincoln",
-   "lat": -34.732222,
-   "lng": 135.858611,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Port_Lincoln",
+   "lat": -34.73649,
+   "lng": 135.86262,
+   "precision": "exact-verified",
+   "coordSource": "https://maps.roadtrippers.com/au/sa/shopping/kuju-aboriginal-arts",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -13963,7 +13782,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Lizard is outside Kuju Aboriginal Arts, 30 Ravendale Rd (catalog note); Roadtrippers listing for Kuju at that address gives -34.736491,135.862623, which sits beside OSM Ravendale Rd (way 172347552). Kuju itself not in OSM. Old pin ~600 m off.",
+    "osmName": null
+   }
   },
   {
    "id": "d0177e4e0f",
@@ -13972,10 +13797,10 @@
    "stateName": "South Australia",
    "location": "Tapleys Hill Road, Royal Park",
    "town": "Royal Park",
-   "lat": -34.872,
-   "lng": 138.508,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Royal_Park%2C_South_Australia",
+   "lat": -34.873545,
+   "lng": 138.512194,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/2504450294",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -14001,7 +13826,14 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Both catalog clues agree: Hahndorf Gourmet is at 100 Tapleys Hill Rd, Royal Park (Cylex: -34.873843,138.512327); point is OSM butcher node 2504450294 on Tapleys Hill Rd, Royal Park, ~35 m away.",
+    "osmName": null
+   },
+   "evChargerNearby": true
   },
   {
    "id": "4075c50ebe",
@@ -14010,10 +13842,10 @@
    "stateName": "South Australia",
    "location": "Pages Flat, near Adelaide",
    "town": "Adelaide",
-   "lat": -34.9275,
-   "lng": 138.6,
+   "lat": -35.316884,
+   "lng": 138.566924,
    "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Adelaide",
+   "coordSource": "https://www.brownsigns.net.au/place/big-things/the-big-cherries/",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -14044,8 +13876,7 @@
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
     }
-   ],
-   "evChargerNearby": true
+   ]
   },
   {
    "id": "8d1bfab99b",
@@ -14221,10 +14052,10 @@
    "stateName": "South Australia",
    "location": "Yalata",
    "town": "Yalata",
-   "lat": -31.384108,
-   "lng": 131.620547,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Yalata%2C_South_Australia",
+   "lat": -31.4958,
+   "lng": 131.81257,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/14295378101",
    "builtYear": 2026,
    "builtCirca": false,
    "builtRaw": "2026",
@@ -14255,7 +14086,14 @@
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "South Australia tourism page puts the Mighty Mulloway sculpture at the Y-Stop Yalata Roadhouse on the Eyre Hwy; point is OSM node 14295378101 Yalata Takeaway and Convenience Store on Eyre Hwy, beside Yalata Caravan Park (way 1118269095) at the community turn-off, taken as the roadhouse. Sculpture itself not mapped. Old pin ~23 km off (near Yalata West rest area).",
+    "osmName": null
+   },
+   "evChargerNearby": true
   },
   {
    "id": "0a2feb3f4d",
@@ -15173,8 +15011,8 @@
    ],
    "sizeRaw": "8 × 5 m",
    "category": "machinery-and-transport",
-   "status": "demolished",
-   "statusEvidence": "Built by Klaus Wirries in the 1970s, the original Big Winch was destroyed in 1986 and rebuilt shortly thereafter.",
+   "status": "replaced",
+   "statusEvidence": "The original was destroyed in 1986; an 8 m replica was built soon after and stands at the Big Winch lookout.",
    "notes": "The Big Winch acknowledges Coober Pedy's opal-mining industry. Built by Klaus Wirries in the 1970s, the original Big Winch was destroyed in 1986 and rebuilt shortly thereafter.",
    "blurb": null,
    "image": "Coober-Pedy2.jpg",
@@ -15198,6 +15036,10 @@
      "url": "https://www.openstreetmap.org/node/1858643686"
     }
    ],
+   "correction": {
+    "why": "The original Big Winch was lost in 1986, but an 8 m replica was built soon after and still stands at the Big Winch lookout.",
+    "source": "https://www.weekendnotes.com/big-winch-lookout/"
+   },
    "evChargerNearby": true
   },
   {
@@ -15207,10 +15049,10 @@
    "stateName": "South Australia",
    "location": "Penong",
    "town": "Penong",
-   "lat": -31.929848,
-   "lng": 133.00955,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Penong",
+   "lat": -31.92602,
+   "lng": 133.00947,
+   "precision": "exact-verified",
+   "coordSource": "https://atlasobscura.com/places/penong-windmill-museum",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -15236,7 +15078,14 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "high",
+    "why": "Big Comet windmill stands at the Penong Windmill Museum, West Terrace; Atlas Obscura gives -31.926022,133.009466 and ExplorOz -31.92614,133.009293 (~20 m apart). Old pin ~420 m off.",
+    "osmName": null
+   },
+   "evChargerNearby": true
   },
   {
    "id": "cbcc30c0e4",
@@ -15245,10 +15094,10 @@
    "stateName": "South Australia",
    "location": "Bookabie",
    "town": "Bookabie",
-   "lat": -31.843288,
-   "lng": 132.675268,
+   "lat": -31.83557,
+   "lng": 132.80136,
    "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Bookabie",
+   "coordSource": "https://maps.roadtrippers.com/au/sa/attractions/scotdesco-aboriginal-community",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -15386,8 +15235,8 @@
    "dimsM": [],
    "sizeRaw": null,
    "category": "fauna",
-   "status": "standing",
-   "statusEvidence": null,
+   "status": "removed",
+   "statusEvidence": "Most of the statues were taken from the Port Wakefield Road paddocks in May 2023 for restoration and re-display near Dublin; as of January 2025 no new site had been secured.",
    "notes": null,
    "blurb": null,
    "image": null,
@@ -15396,8 +15245,8 @@
    "osmId": null,
    "addedManually": true,
    "correction": {
-    "why": "Catalogued by Land of the Bigs under big-animals, big-insects, big-people, which publishes a mapped position for it.",
-    "source": "https://landofthebigs.com/the-protest-statues-lower-light-sa/"
+    "why": "Most of the protest statues (the rat, the UFO, the tin man, the cockroach, Ned Kelly) were removed from the Lower Light paddocks in May 2023 for restoration and are still waiting on a new site.",
+    "source": "https://glamadelaide.com.au/highway-rat-and-iconic-dublin-political-protest-sculptures-hit-the-road/"
    },
    "sources": [
     {
@@ -15414,10 +15263,10 @@
    "stateName": "Tasmania",
    "location": "Spreyton",
    "town": "Spreyton",
-   "lat": -41.216667,
-   "lng": 146.35,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Spreyton%2C_Tasmania",
+   "lat": -41.22002,
+   "lng": 146.3462,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/929947392",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -15448,7 +15297,13 @@
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "high",
+    "why": "OSM way 929947392 shop=bakery Spreyton Bakery (73-77 Mersey Main Rd); apple is on the bakery roof per Land of the Bigs",
+    "osmName": null
+   }
   },
   {
    "id": "e520f2e318",
@@ -15506,10 +15361,10 @@
    "stateName": "Tasmania",
    "location": "Longley",
    "town": "Longley",
-   "lat": -42.967,
-   "lng": 147.2,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Longley%2C_Tasmania",
+   "lat": -42.97225,
+   "lng": 147.1945,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/669074939",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -15540,7 +15395,13 @@
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "OSM way 669074939 amenity=pub Longley International Hotel, 1678 Huon Rd (matches catalog address); axe not mapped separately",
+    "osmName": null
+   }
   },
   {
    "id": "081326f8cd",
@@ -15549,10 +15410,10 @@
    "stateName": "Tasmania",
    "location": "Launceston",
    "town": "Launceston",
-   "lat": -41.441944,
-   "lng": 147.145,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Launceston%2C_Tasmania",
+   "lat": -41.43218,
+   "lng": 147.13849,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/188162802",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -15583,7 +15444,14 @@
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "OSM way 188162802 building=brewery Boags Brewery (block between William St and Shields St); exact spot of the can on the site not found",
+    "osmName": null
+   },
+   "evChargerNearby": true
   },
   {
    "id": "4dc957108c",
@@ -15592,10 +15460,10 @@
    "stateName": "Tasmania",
    "location": "Eaglehawk Neck",
    "town": "Eaglehawk Neck",
-   "lat": -43.016667,
-   "lng": 147.925833,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Eaglehawk_Neck%2C_Tasmania",
+   "lat": -43.01856,
+   "lng": 147.91963,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/4606989589",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -15621,7 +15489,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "OSM node 4606989589 amenity=cafe Blue Seal Cafe on Arthur Hwy, Eaglehawk Neck; seal is on its awning per catalog",
+    "osmName": null
+   }
   },
   {
    "id": "9e0507169a",
@@ -15630,10 +15504,10 @@
    "stateName": "Tasmania",
    "location": "Latrobe",
    "town": "Latrobe",
-   "lat": -41.233333,
-   "lng": 146.75,
+   "lat": -41.23604,
+   "lng": 146.41488,
    "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Latrobe%2C_Tasmania",
+   "coordSource": "https://www.openstreetmap.org/way/37660418",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -15711,10 +15585,10 @@
    "stateName": "Tasmania",
    "location": "Beaconsfield",
    "town": "Beaconsfield",
-   "lat": -41.2,
-   "lng": 146.8,
+   "lat": -41.20129,
+   "lng": 146.81545,
    "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Beaconsfield%2C_Tasmania",
+   "coordSource": "https://www.openstreetmap.org/way/28949919",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -15749,10 +15623,10 @@
    "stateName": "Tasmania",
    "location": "Bicheno",
    "town": "Bicheno",
-   "lat": -41.866667,
-   "lng": 148.283333,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Bicheno%2C_Tasmania",
+   "lat": -41.94344,
+   "lng": 148.21447,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/3224595387",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -15783,7 +15657,13 @@
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "OSM node 3224595387 amenity=cafe The Pondering Frog, Tasman Hwy (Llandaff, ~8 km south of Bicheno town pin); matches catalog venue",
+    "osmName": null
+   }
   },
   {
    "id": "2500dcb97e",
@@ -15792,10 +15672,10 @@
    "stateName": "Tasmania",
    "location": "Hagley",
    "town": "Hagley",
-   "lat": -41.526111,
-   "lng": 146.884444,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Hagley%2C_Tasmania",
+   "lat": -41.54806,
+   "lng": 146.90693,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/470421821",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -15821,7 +15701,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "OSM way 470421821 (service road named Hazelbrae Hazelnut Farm, Hagley) centroid; farm address 127 (Hagley) Station Lane per Great Western Tiers tourism page",
+    "osmName": null
+   }
   },
   {
    "id": "7c3b51c996",
@@ -15830,10 +15716,10 @@
    "stateName": "Tasmania",
    "location": "Huonville",
    "town": "Huonville",
-   "lat": -43.030556,
-   "lng": 147.048611,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Huonville%2C_Tasmania",
+   "lat": -43.00256,
+   "lng": 147.06969,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/7147589785",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -15860,7 +15746,12 @@
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
    ],
-   "evChargerNearby": true
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "OSM node 7147589785 shop=gift The Honey Pot, 2273 Huon Hwy, Huonville (matches catalog address 2273B); bee not mapped separately",
+    "osmName": null
+   }
   },
   {
    "id": "d04e93ca40",
@@ -15908,10 +15799,10 @@
    "stateName": "Tasmania",
    "location": "Launceston",
    "town": "Launceston",
-   "lat": -41.441944,
-   "lng": 147.145,
+   "lat": -41.44021,
+   "lng": 147.14242,
    "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Launceston%2C_Tasmania",
+   "coordSource": "https://www.openstreetmap.org/way/184704509",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -15937,7 +15828,8 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "evChargerNearby": true
   },
   {
    "id": "a02655467e",
@@ -16046,10 +15938,10 @@
    "stateName": "Tasmania",
    "location": "Huntingfield",
    "town": "Huntingfield",
-   "lat": -42.993056,
-   "lng": 147.286389,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Huntingfield%2C_Tasmania",
+   "lat": -42.98882,
+   "lng": 147.28998,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/245426605",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -16075,7 +15967,14 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "OSM way 245426605 shop=doityourself Clennetts Mitre 10, 10 Huntingfield Ave (matches catalog address); pitchfork not mapped separately",
+    "osmName": null
+   },
+   "evChargerNearby": true
   },
   {
    "id": "9539c9a04f",
@@ -16084,10 +15983,10 @@
    "stateName": "Tasmania",
    "location": "Latrobe",
    "town": "Latrobe",
-   "lat": -41.233333,
-   "lng": 146.75,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Latrobe%2C_Tasmania",
+   "lat": -41.23034,
+   "lng": 146.40177,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/101692418",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -16113,7 +16012,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Burnie Council NW Tas Big Things page places it at Bells Parade, Latrobe; OSM way 101692418 Bells Parade (short ~100 m service road) centroid",
+    "osmName": null
+   }
   },
   {
    "id": "fe74d1e262",
@@ -16122,10 +16027,10 @@
    "stateName": "Tasmania",
    "location": "Westerway",
    "town": "Westerway",
-   "lat": -42.683333,
-   "lng": 146.783333,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Westerway%2C_Tasmania",
+   "lat": -42.67408,
+   "lng": 146.79099,
+   "precision": "exact-verified",
+   "coordSource": "https://www.exploroz.com/places/434297/tas+westerway-raspberry-farm",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -16151,7 +16056,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "ExplorOz place 434297 coordinates for Westerway Raspberry Farm, 1488 Gordon River Rd (sits at the end of OSM Gordon River Rd way 317727573); Land of the Bigs says the raspberry is out the front of the farm",
+    "osmName": null
+   }
   },
   {
    "id": "9c2d1b3481",
@@ -16160,10 +16071,10 @@
    "stateName": "Tasmania",
    "location": "Stanley",
    "town": "Stanley",
-   "lat": -40.761111,
-   "lng": 145.294444,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Stanley%2C_Tasmania",
+   "lat": -40.76674,
+   "lng": 145.29863,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/8332920217",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -16189,7 +16100,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "OSM node 8332920217 Hursey Seafoods, 2 Alexander Tce, Stanley; lobster is on its roof per catalog, and Burnie Council lists a Big Rock Lobster in Stanley",
+    "osmName": null
+   }
   },
   {
    "id": "40bff3e4a4",
@@ -16331,10 +16248,10 @@
    "stateName": "Tasmania",
    "location": "Mole Creek",
    "town": "Mole Creek",
-   "lat": -41.557,
-   "lng": 146.4077,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Mole_Creek",
+   "lat": -41.5558,
+   "lng": 146.4006,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/295975559",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -16360,7 +16277,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "high",
+    "why": "OSM way 295975559 amenity=pub Mole Creek Hotel, 90 Pioneer Dr (matches catalog address); Burnie Council Big Things page also places the tiger at the Mole Creek Hotel",
+    "osmName": null
+   }
   },
   {
    "id": "8164aedb7d",
@@ -16468,10 +16391,10 @@
    "stateName": "Tasmania",
    "location": "Westbury",
    "town": "Westbury",
-   "lat": -41.516667,
-   "lng": 146.85,
+   "lat": -41.52835,
+   "lng": 146.83591,
    "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Westbury%2C_Tasmania",
+   "coordSource": "https://www.openstreetmap.org/way/106615895",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -16500,7 +16423,8 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "evChargerNearby": true
   },
   {
    "id": "6e77059021",
@@ -16547,10 +16471,10 @@
    "stateName": "Victoria",
    "location": "Laverton North",
    "town": "Laverton North",
-   "lat": -37.83,
-   "lng": 144.785,
+   "lat": -37.817805,
+   "lng": 144.812091,
    "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Laverton_North",
+   "coordSource": "https://www.openstreetmap.org/way/933797596",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -16584,11 +16508,11 @@
    "state": "VIC",
    "stateName": "Victoria",
    "location": "Bacchus Marsh",
-   "town": null,
-   "lat": -35.489835,
-   "lng": 148.154025,
-   "precision": "exact-osm",
-   "coordSource": "https://www.openstreetmap.org/node/2381921297",
+   "town": "Bacchus Marsh",
+   "lat": -37.680716,
+   "lng": 144.457074,
+   "precision": "exact-verified",
+   "coordSource": "https://nominatim.openstreetmap.org/search?q=432+Bacchus+Marsh+Road,+Bacchus+Marsh&format=jsonv2",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -16600,14 +16524,14 @@
    "dimsM": [],
    "sizeRaw": null,
    "category": "fruit-and-veg",
-   "status": "removed",
-   "statusEvidence": "The Apple was removed from display at the road side when the adjacent fruit shop closed down.",
+   "status": "replaced",
+   "statusEvidence": "The original fibreglass apple was retired; a smaller replacement has stood at the BIG Apple Tourist Orchard since 2012 and was repainted in 2020.",
    "notes": "The Apple was removed from display at the road side when the adjacent fruit shop closed down. It used to sit behind a fence next to a skip, but it was later removed. A replacement concrete version is smaller.",
    "blurb": null,
    "image": "Big Apple.jpg",
    "wikipediaArticle": null,
    "wikidata": null,
-   "osmId": "node/2381921297",
+   "osmId": null,
    "sources": [
     {
      "source": "wikipedia",
@@ -16618,52 +16542,18 @@
      "source": "wikivoyage",
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
-    },
-    {
-     "source": "openstreetmap",
-     "page": "node/2381921297",
-     "url": "https://www.openstreetmap.org/node/2381921297"
-    }
-   ]
-  },
-  {
-   "id": "0badf6a849",
-   "name": "Big Bottle",
-   "state": "VIC",
-   "stateName": "Victoria",
-   "location": "Rutherglen",
-   "town": "Rutherglen",
-   "lat": -36.055556,
-   "lng": 146.4625,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Rutherglen%2C_Victoria",
-   "builtYear": null,
-   "builtCirca": false,
-   "builtRaw": null,
-   "era": "unknown",
-   "heightM": null,
-   "lengthM": null,
-   "sizeMaxM": null,
-   "sizeKind": "unknown",
-   "dimsM": [],
-   "sizeRaw": null,
-   "category": "food-and-drink",
-   "status": "standing",
-   "statusEvidence": null,
-   "notes": null,
-   "blurb": null,
-   "image": null,
-   "wikipediaArticle": null,
-   "wikidata": null,
-   "osmId": null,
-   "sources": [
-    {
-     "source": "wikivoyage",
-     "page": "Australia's big things",
-     "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
     }
    ],
-   "evChargerNearby": true
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Geocode of 432 Bacchus Marsh Road (Avenue of Honour), the BIG Apple Tourist Orchard.",
+    "osmName": null
+   },
+   "correction": {
+    "why": "A smaller replacement apple has stood at the BIG Apple Tourist Orchard on the Avenue of Honour since 2012. The old pin was the Batlow apple in New South Wales, shared through a name match.",
+    "source": "https://australianpublictart.com/2021/07/BIG-Apple-Bacchus-Marsh.html"
+   }
   },
   {
    "id": "b1c27a3b6b",
@@ -16672,10 +16562,10 @@
    "stateName": "Victoria",
    "location": "Belmont",
    "town": "Belmont",
-   "lat": -38.173,
-   "lng": 144.341,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Belmont%2C_Victoria",
+   "lat": -38.187657,
+   "lng": 144.326119,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/31148850",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -16701,7 +16591,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "OSM way 31148850 'Belmont Bowls Club' (Arbour Grove, Belmont) centroid; ball position within club grounds not pinned",
+    "osmName": null
+   }
   },
   {
    "id": "da8606936a",
@@ -16710,10 +16606,10 @@
    "stateName": "Victoria",
    "location": "Wyuna",
    "town": "Wyuna",
-   "lat": -36.1975,
-   "lng": 145.060833,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Wyuna%2C_Victoria",
+   "lat": -36.198907,
+   "lng": 145.06574,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/12415474422",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -16739,7 +16635,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Nominatim geocode of 6448 Murray Valley Hwy, Wyuna (address from Land of the Bigs); OSM address node 12415474422",
+    "osmName": null
+   }
   },
   {
    "id": "c8fb8ef574",
@@ -16748,10 +16650,10 @@
    "stateName": "Victoria",
    "location": "Churchill",
    "town": "Churchill",
-   "lat": -38.316667,
-   "lng": 146.416667,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Churchill%2C_Victoria",
+   "lat": -38.313344,
+   "lng": 146.419851,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/489385568",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -16782,7 +16684,13 @@
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "high",
+    "why": "OSM node 489385568 historic=monument 'Giant Cigar', Monash Way, Churchill; Land of the Bigs map pin ~190 m away at the shops",
+    "osmName": null
+   }
   },
   {
    "id": "ee8c9b38c3",
@@ -16791,10 +16699,10 @@
    "stateName": "Victoria",
    "location": "Rowville",
    "town": "Rowville",
-   "lat": -37.937,
-   "lng": 145.229,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Rowville%2C_Victoria",
+   "lat": -37.929423,
+   "lng": 145.233196,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/1076712594",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -16820,7 +16728,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "OSM way 1076712594 'Quick Stop' shop at 1215 Stud Road, Rowville (fuel station address given in catalog notes)",
+    "osmName": null
+   }
   },
   {
    "id": "51b3486345",
@@ -16881,10 +16795,10 @@
    "stateName": "Victoria",
    "location": "Newhaven",
    "town": "Newhaven",
-   "lat": -38.5125,
-   "lng": 145.358333,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Newhaven%2C_Victoria",
+   "lat": -38.514992,
+   "lng": 145.344963,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/434361659",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -16910,7 +16824,14 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "high",
+    "why": "OSM node 434361659 shop=chocolate 'Phillip Island Chocolate Factory', 930 Phillip Island Rd; matches WeekendNotes address",
+    "osmName": null
+   },
+   "evChargerNearby": true
   },
   {
    "id": "450463a598",
@@ -16954,49 +16875,6 @@
     "source": "https://arena.gov.au/blog/fish-creek-hotel/"
    },
    "evChargerNearby": true
-  },
-  {
-   "id": "b6b39f6986",
-   "name": "Big Easel",
-   "state": "VIC",
-   "stateName": "Victoria",
-   "location": "Emerald",
-   "town": "Emerald",
-   "lat": -37.93,
-   "lng": 145.45,
-   "precision": "town",
-   "coordSource": "https://www.aussiebigthings.com.au/explore/big-easel",
-   "builtYear": null,
-   "builtCirca": false,
-   "builtRaw": null,
-   "era": "unknown",
-   "heightM": null,
-   "lengthM": null,
-   "sizeMaxM": null,
-   "sizeKind": "unknown",
-   "dimsM": [],
-   "sizeRaw": null,
-   "category": "oddity",
-   "status": "standing",
-   "statusEvidence": null,
-   "notes": null,
-   "blurb": null,
-   "image": null,
-   "wikipediaArticle": null,
-   "wikidata": null,
-   "osmId": null,
-   "addedManually": true,
-   "correction": {
-    "why": "Catalogued by Aussie Big Things Passport, which publishes a locality-level position for it.",
-    "source": "https://www.aussiebigthings.com.au/explore/big-easel"
-   },
-   "sources": [
-    {
-     "source": "Aussie Big Things Passport",
-     "page": "https://www.aussiebigthings.com.au/explore/big-easel",
-     "url": "https://www.aussiebigthings.com.au/explore/big-easel"
-    }
-   ]
   },
   {
    "id": "4b2bd427e3",
@@ -17043,10 +16921,10 @@
    "stateName": "Victoria",
    "location": "Shepparton",
    "town": "Shepparton",
-   "lat": -36.383333,
-   "lng": 145.4,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Shepparton",
+   "lat": -36.389404,
+   "lng": 145.437049,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/12415436045",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -17073,7 +16951,12 @@
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
    ],
-   "evChargerNearby": true
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Nominatim geocode of 355 Midland Highway, Shepparton East (Konigs address in catalog notes); OSM address node 12415436045",
+    "osmName": null
+   }
   },
   {
    "id": "dfb36fa94d",
@@ -17124,10 +17007,10 @@
    "stateName": "Victoria",
    "location": "Clayton South",
    "town": "Clayton South",
-   "lat": -37.947,
-   "lng": 145.123,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Clayton_South%2C_Victoria",
+   "lat": -37.947806,
+   "lng": 145.129518,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/12419405688",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -17153,7 +17036,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "high",
+    "why": "Nominatim geocode of 619 Heatherton Rd, Clayton South (Spring Valley Golf Club); address given by WeekendNotes and MelbournePlaygrounds; OSM address node 12419405688",
+    "osmName": null
+   }
   },
   {
    "id": "94e0583ba5",
@@ -17161,11 +17050,11 @@
    "state": "VIC",
    "stateName": "Victoria",
    "location": "Cowes",
-   "town": null,
-   "lat": -35.002474,
-   "lng": 148.110552,
-   "precision": "exact-osm",
-   "coordSource": "https://www.openstreetmap.org/node/11445032635",
+   "town": "Cowes",
+   "lat": -38.486386,
+   "lng": 145.261229,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/1450249108",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -17184,7 +17073,7 @@
    "image": "Big Koala at Cowes.jpg",
    "wikipediaArticle": null,
    "wikidata": null,
-   "osmId": "node/11445032635",
+   "osmId": null,
    "sources": [
     {
      "source": "wikipedia",
@@ -17195,14 +17084,14 @@
      "source": "wikivoyage",
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
-    },
-    {
-     "source": "openstreetmap",
-     "page": "node/11445032635",
-     "url": "https://www.openstreetmap.org/node/11445032635"
     }
    ],
-   "evChargerNearby": true
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "OSM node 1450249108 'Rusty Water Brewery' (pub), Phillip Island Rd, Cowes; venue named in catalog notes; matches Visit Phillip Island map (-38.486428,145.261294) for 1821 Phillip Island Rd.",
+    "osmName": null
+   }
   },
   {
    "id": "485b76471e",
@@ -17262,10 +17151,10 @@
    "stateName": "Victoria",
    "location": "Marysville",
    "town": "Marysville",
-   "lat": -37.5,
-   "lng": 145.733333,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Marysville%2C_Victoria",
+   "lat": -37.510158,
+   "lng": 145.748761,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/729878604",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -17291,7 +17180,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "OSM way 729878604 leisure=playground in Gallipolli Park, Marysville; MelbournePlaygrounds says the lizard is at the Gallipoli Park playground",
+    "osmName": null
+   }
   },
   {
    "id": "2a75b2b522",
@@ -17352,10 +17247,10 @@
    "stateName": "Victoria",
    "location": "Birchip",
    "town": "Birchip",
-   "lat": -35.983333,
-   "lng": 142.933333,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Birchip",
+   "lat": -35.982116,
+   "lng": 142.917622,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/6263370091",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -17381,7 +17276,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "high",
+    "why": "OSM node 6263370091 tourism=attraction 'Birchip Bull', Cumming Avenue; matches WeekendNotes address 26 Cumming Avenue",
+    "osmName": null
+   }
   },
   {
    "id": "5770db3ccb",
@@ -17433,10 +17334,10 @@
    "stateName": "Victoria",
    "location": "Ouyen",
    "town": "Ouyen",
-   "lat": -35.066667,
-   "lng": 142.316667,
+   "lat": -35.073111,
+   "lng": 142.321756,
    "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Ouyen",
+   "coordSource": "https://www.openstreetmap.org/way/560009463",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -17472,10 +17373,10 @@
    "stateName": "Victoria",
    "location": "Warrnambool",
    "town": "Warrnambool",
-   "lat": -38.3825,
-   "lng": 142.481389,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Warrnambool",
+   "lat": -38.395471,
+   "lng": 142.628306,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/3802996194",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -17501,7 +17402,13 @@
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "OSM node 3802996194 'Allansford Cheese World', Great Ocean Rd, Allansford; MelbournePlaygrounds puts the Big Milkshake at the car-park entrance of Cheese World",
+    "osmName": null
+   }
   },
   {
    "id": "691dc12f10",
@@ -17510,10 +17417,10 @@
    "stateName": "Victoria",
    "location": "Tongala",
    "town": "Tongala",
-   "lat": -36.25,
-   "lng": 144.95,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Tongala",
+   "lat": -36.25475,
+   "lng": 144.94817,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/144060779",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -17539,7 +17446,13 @@
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Listed at corner of Henderson and Finlay Streets; point = intersection of OSM Henderson Road (way 144060779, lng 144.94817) and Finlay Road (ways 144060778/144060780, lat -36.25475)",
+    "osmName": null
+   }
   },
   {
    "id": "c71334ba82",
@@ -17702,11 +17615,11 @@
    "state": "VIC",
    "stateName": "Victoria",
    "location": "Warrenheip",
-   "town": null,
-   "lat": -36.464,
-   "lng": 146.2212,
-   "precision": "exact-wikivoyage",
-   "coordSource": "https://en.wikivoyage.org/wiki/Australia%27s_big_things",
+   "town": "Warrenheip",
+   "lat": -37.563913,
+   "lng": 143.936927,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/327347594",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -17737,7 +17650,14 @@
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "OSM way 327347594 'Gold Rush Indoor and Outdoor Mini Golf', Western Highway, Warrenheip (venue named in catalog notes); centroid of the venue, not the statue itself.",
+    "osmName": null
+   },
+   "evChargerNearby": true
   },
   {
    "id": "b6e2ca74c3",
@@ -17746,10 +17666,10 @@
    "stateName": "Victoria",
    "location": "Strathmerton",
    "town": "Strathmerton",
-   "lat": -35.916667,
-   "lng": 145.483333,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Strathmerton",
+   "lat": -35.925132,
+   "lng": 145.478275,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/11464396580",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -17775,46 +17695,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
-  },
-  {
-   "id": "27863e798b",
-   "name": "Big Rolling Pin",
-   "state": "VIC",
-   "stateName": "Victoria",
-   "location": "Wodonga",
-   "town": "Wodonga",
-   "lat": -36.121389,
-   "lng": 146.888056,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Wodonga",
-   "builtYear": null,
-   "builtCirca": false,
-   "builtRaw": null,
-   "era": "unknown",
-   "heightM": null,
-   "lengthM": null,
-   "sizeMaxM": null,
-   "sizeKind": "unknown",
-   "dimsM": [],
-   "sizeRaw": null,
-   "category": "tools-and-industry",
-   "status": "standing",
-   "statusEvidence": null,
-   "notes": null,
-   "blurb": null,
-   "image": null,
-   "wikipediaArticle": null,
-   "wikidata": null,
-   "osmId": null,
-   "sources": [
-    {
-     "source": "wikivoyage",
-     "page": "Australia's big things",
-     "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
-    }
    ],
-   "evChargerNearby": true
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Input note: at the post office and Mail Box Cafe, 1 Maguire St; OSM node 11464396580 Strathmerton Post Office, Maguire Street",
+    "osmName": null
+   }
   },
   {
    "id": "43e4489caf",
@@ -17927,10 +17814,10 @@
    "lng": 145.574573,
    "precision": "exact-osm",
    "coordSource": "https://www.openstreetmap.org/node/11552574057",
-   "builtYear": null,
+   "builtYear": 2005,
    "builtCirca": false,
-   "builtRaw": null,
-   "era": "unknown",
+   "builtRaw": "2005",
+   "era": "revival (2000s–2014)",
    "heightM": null,
    "lengthM": null,
    "sizeMaxM": 4,
@@ -17965,7 +17852,11 @@
      "page": "node/11552574057",
      "url": "https://www.openstreetmap.org/node/11552574057"
     }
-   ]
+   ],
+   "correction": {
+    "why": "Wikipedia leaves the Built cell empty. Business's own page: construction began Sept 2004; Big Strawberry erected February 2005.",
+    "source": "https://www.thebigstrawberry.com.au/about-us/big-strawberry-history"
+   }
   },
   {
    "id": "0e4cbb809f",
@@ -17974,10 +17865,10 @@
    "stateName": "Victoria",
    "location": "Cowes",
    "town": "Cowes",
-   "lat": -38.451111,
-   "lng": 145.241944,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Cowes%2C_Victoria",
+   "lat": -38.487544,
+   "lng": 145.261985,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/1118548708",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -18009,7 +17900,12 @@
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
     }
    ],
-   "evChargerNearby": true
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "high",
+    "why": "OSM way 1118548708 tourism=theme_park 'A Maze'N Things', Cowes (tap is above its entrance); address 1805 Phillip Island Rd per WeekendNotes and MelbournePlaygrounds",
+    "osmName": null
+   }
   },
   {
    "id": "dc68ba7a63",
@@ -18017,7 +17913,7 @@
    "state": "VIC",
    "stateName": "Victoria",
    "location": "Harrietville",
-   "town": null,
+   "town": "Harrietville",
    "lat": -36.852035,
    "lng": 147.079682,
    "precision": "exact-verified",
@@ -18065,10 +17961,10 @@
    "stateName": "Victoria",
    "location": "Shepparton",
    "town": "Shepparton",
-   "lat": -36.383333,
-   "lng": 145.4,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Shepparton",
+   "lat": -36.43571,
+   "lng": 145.388385,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/12420608988",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -18095,7 +17991,12 @@
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
    ],
-   "evChargerNearby": true
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Nominatim geocode of 7723 Goulburn Valley Hwy, Kialla (MOVE museum address in catalog notes); OSM address node 12420608988",
+    "osmName": null
+   }
   },
   {
    "id": "2e186dd7eb",
@@ -18152,10 +18053,10 @@
    "stateName": "Victoria",
    "location": "45 Campbell Street, Rutherglen",
    "town": "Rutherglen",
-   "lat": -36.055556,
-   "lng": 146.4625,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Rutherglen%2C_Victoria",
+   "lat": -36.049724,
+   "lng": 146.468727,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/12420753948",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -18182,7 +18083,12 @@
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
    ],
-   "evChargerNearby": true
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Nominatim geocode of 45 Campbell Street, Rutherglen (catalog address, confirmed by Explore Rutherglen listing); OSM address node 12420753948",
+    "osmName": null
+   }
   },
   {
    "id": "3b88bdae01",
@@ -18227,87 +18133,6 @@
      "source": "wikivoyage",
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
-    }
-   ]
-  },
-  {
-   "id": "b636938cd5",
-   "name": "Big Worm",
-   "state": "VIC",
-   "stateName": "Victoria",
-   "location": "Bass",
-   "town": "Bass",
-   "lat": -38.483333,
-   "lng": 145.45,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Bass%2C_Victoria",
-   "builtYear": null,
-   "builtCirca": false,
-   "builtRaw": null,
-   "era": "unknown",
-   "heightM": null,
-   "lengthM": null,
-   "sizeMaxM": null,
-   "sizeKind": "unknown",
-   "dimsM": [],
-   "sizeRaw": null,
-   "category": "fauna",
-   "status": "standing",
-   "statusEvidence": null,
-   "notes": null,
-   "blurb": null,
-   "image": null,
-   "wikipediaArticle": null,
-   "wikidata": null,
-   "osmId": null,
-   "sources": [
-    {
-     "source": "wikivoyage",
-     "page": "Australia's big things",
-     "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
-    }
-   ]
-  },
-  {
-   "id": "1b9a3d1d14",
-   "name": "Chickaletta",
-   "state": "VIC",
-   "stateName": "Victoria",
-   "location": "Myrtlebank",
-   "town": "Myrtlebank",
-   "lat": -38.059939,
-   "lng": 147.009248,
-   "precision": "exact-verified",
-   "coordSource": "https://landofthebigs.com/chickaletta-myrtlebank-vic/",
-   "builtYear": null,
-   "builtCirca": false,
-   "builtRaw": null,
-   "era": "unknown",
-   "heightM": null,
-   "lengthM": null,
-   "sizeMaxM": null,
-   "sizeKind": "unknown",
-   "dimsM": [],
-   "sizeRaw": null,
-   "category": "fauna",
-   "status": "standing",
-   "statusEvidence": null,
-   "notes": null,
-   "blurb": null,
-   "image": null,
-   "wikipediaArticle": null,
-   "wikidata": null,
-   "osmId": null,
-   "addedManually": true,
-   "correction": {
-    "why": "Catalogued by Land of the Bigs under big-birds, which publishes a mapped position for it.",
-    "source": "https://landofthebigs.com/chickaletta-myrtlebank-vic/"
-   },
-   "sources": [
-    {
-     "source": "Land of the Bigs",
-     "page": "https://landofthebigs.com/chickaletta-myrtlebank-vic/",
-     "url": "https://landofthebigs.com/chickaletta-myrtlebank-vic/"
     }
    ]
   },
@@ -18403,10 +18228,10 @@
    "stateName": "Victoria",
    "location": "Melbourne",
    "town": "Melbourne",
-   "lat": -37.814167,
-   "lng": 144.963056,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Melbourne",
+   "lat": -37.810301,
+   "lng": 144.962947,
+   "precision": "exact-verified",
+   "coordSource": "https://en.wikipedia.org/wiki/Coop%27s_Shot_Tower",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -18433,6 +18258,12 @@
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
    ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Wikipedia coordinates of Coop's Shot Tower; the watch hangs in the Melbourne Central atrium beside the tower (catalog note; MelbournePlaygrounds: Melbourne Central, 211 La Trobe St)",
+    "osmName": null
+   },
    "evChargerNearby": true
   },
   {
@@ -18570,11 +18401,11 @@
    "state": "VIC",
    "stateName": "Victoria",
    "location": "Gladysdale",
-   "town": null,
-   "lat": -35.489835,
-   "lng": 148.154025,
-   "precision": "exact-osm",
-   "coordSource": "https://www.openstreetmap.org/node/2381921297",
+   "town": "Gladysdale",
+   "lat": -37.820568,
+   "lng": 145.650725,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/1135620425",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -18593,7 +18424,7 @@
    "image": "Big Apple Gladysdale.jpg",
    "wikipediaArticle": null,
    "wikidata": null,
-   "osmId": "node/2381921297",
+   "osmId": null,
    "sources": [
     {
      "source": "wikipedia",
@@ -18604,13 +18435,14 @@
      "source": "wikivoyage",
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
-    },
-    {
-     "source": "openstreetmap",
-     "page": "node/2381921297",
-     "url": "https://www.openstreetmap.org/node/2381921297"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "OSM way 1135620425 'Gladysdale Primary School', 550 Yarra Junction-Noojee Rd, Gladysdale (catalog notes: apple hangs from a pole outside the school); school centroid.",
+    "osmName": null
+   }
   },
   {
    "id": "681dbb2be2",
@@ -18706,10 +18538,10 @@
    "stateName": "Victoria",
    "location": "Smiths Gully",
    "town": "Smiths Gully",
-   "lat": -37.619,
-   "lng": 145.256,
+   "lat": -37.64027,
+   "lng": 145.288914,
    "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Smiths_Gully",
+   "coordSource": "https://www.openstreetmap.org/way/370401713",
    "builtYear": 1957,
    "builtCirca": false,
    "builtRaw": "1957–1958",
@@ -18721,8 +18553,8 @@
    "dimsM": [],
    "sizeRaw": null,
    "category": "sport-and-leisure",
-   "status": "demolished",
-   "statusEvidence": "Dismantled in 1987, restored by the MG Car Club Victoria 2007 to 2009, and erected at the Rob Roy Hillclimb in Smiths Gully on 18 November 2009",
+   "status": "standing",
+   "statusEvidence": null,
    "notes": "Built at the PBR factory in East Bentleigh, and first installed at the Templestowe Hillclimb in 1958. Dismantled in 1987, restored by the MG Car Club Victoria 2007 to 2009, and erected at the Rob Roy Hillclimb in Smiths Gully on 18 November 2009",
    "blurb": null,
    "image": "Giant PBR brake shoes and MGA roadster.jpg",
@@ -18735,7 +18567,11 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "correction": {
+    "why": "The Big Brake Shoes were dismantled in 1987 but restored and re-erected at the Rob Roy Hillclimb in 2009. The town-level pin is moved onto the hillclimb course; the exact spot on the course is not confirmed.",
+    "source": "https://en.wikipedia.org/wiki/Australia%27s_big_things"
+   }
   },
   {
    "id": "dd942e7a0d",
@@ -18744,10 +18580,10 @@
    "stateName": "Victoria",
    "location": "Coldstream",
    "town": "Coldstream",
-   "lat": -37.734,
-   "lng": 145.383,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Coldstream%2C_Victoria",
+   "lat": -37.712751,
+   "lng": 145.387079,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/4564648847",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -18773,7 +18609,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "high",
+    "why": "OSM building node 4564648847 at 681 Maroondah Hwy, Coldstream (Adams Farm); address in catalog notes and MelbournePlaygrounds",
+    "osmName": null
+   }
   },
   {
    "id": "f252c494dc",
@@ -18820,10 +18662,10 @@
    "stateName": "Victoria",
    "location": "Kings Park, Upper Ferntree Gully",
    "town": "Kings Park",
-   "lat": -37.734,
-   "lng": 144.772,
+   "lat": -37.895474,
+   "lng": 145.300658,
    "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Kings_Park%2C_Victoria",
+   "coordSource": "https://www.openstreetmap.org/way/28118855",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -18858,10 +18700,10 @@
    "stateName": "Victoria",
    "location": "Myrtlebank",
    "town": "Sale",
-   "lat": -38.1,
-   "lng": 147.066667,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Sale%2C_Victoria",
+   "lat": -38.057523,
+   "lng": 147.026158,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/12418073039",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -18888,7 +18730,12 @@
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
    ],
-   "evChargerNearby": true
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Nominatim geocode of 1030 Maffra-Sale Rd, Myrtlebank (address in catalog notes); OSM address node 12418073039",
+    "osmName": null
+   }
   },
   {
    "id": "c06b08dacb",
@@ -18940,10 +18787,10 @@
    "stateName": "Victoria",
    "location": "Tooradin",
    "town": "Tooradin",
-   "lat": -38.211111,
-   "lng": 145.38,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Tooradin%2C_Victoria",
+   "lat": -38.212474,
+   "lng": 145.377795,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/12420372601",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -18969,7 +18816,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Nominatim geocode of 80-88 South Gippsland Hwy, Tooradin (address in catalog notes); fish is by the footbridge over Sawtells Inlet nearby",
+    "osmName": null
+   }
   },
   {
    "id": "401d511ac9",
@@ -19021,10 +18874,10 @@
    "stateName": "Victoria",
    "location": "Anakie",
    "town": "Anakie",
-   "lat": -37.916667,
-   "lng": 144.25,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Anakie%2C_Victoria",
+   "lat": -37.891702,
+   "lng": 144.259846,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/48947007",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -19050,7 +18903,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Centroid of OSM way 48947007 tourism=theme_park 'Fairy Park', Ballan Rd, Anakie; elf's spot inside the park not pinned",
+    "osmName": null
+   }
   },
   {
    "id": "aa6c65da37",
@@ -19059,10 +18918,10 @@
    "stateName": "Victoria",
    "location": "Strathfieldsaye",
    "town": "Strathfieldsaye",
-   "lat": -36.8,
-   "lng": 144.366667,
+   "lat": -36.80653,
+   "lng": 144.363485,
    "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Strathfieldsaye%2C_Victoria",
+   "coordSource": "https://www.openstreetmap.org/way/415706962",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -19097,10 +18956,10 @@
    "stateName": "Victoria",
    "location": "Edenhope",
    "town": "Edenhope",
-   "lat": -37.036389,
-   "lng": 141.290278,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Edenhope%2C_Victoria",
+   "lat": -37.03621,
+   "lng": 141.293778,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/503902214",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -19126,7 +18985,14 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Centroid of OSM way 503902214 leisure=park 'Lions Park', Edenhope (catalog notes: located at Lions Park)",
+    "osmName": null
+   },
+   "evChargerNearby": true
   },
   {
    "id": "4197497d3d",
@@ -19299,10 +19165,10 @@
    "stateName": "Victoria",
    "location": "Cann River",
    "town": "Cann River",
-   "lat": -37.566111,
-   "lng": 149.151111,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Cann_River%2C_Victoria",
+   "lat": -37.565267,
+   "lng": 149.153083,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/221689365",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -19329,6 +19195,12 @@
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
    ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Input note: Cann River Community and Information Centre, 13 Princes Hwy; OSM building way 221689365 (Information Centre, Princes Hwy) via Photon",
+    "osmName": null
+   },
    "evChargerNearby": true
   },
   {
@@ -19338,10 +19210,10 @@
    "stateName": "Victoria",
    "location": "Euroa",
    "town": "Euroa",
-   "lat": -36.75,
-   "lng": 145.566667,
+   "lat": -36.752638,
+   "lng": 145.573978,
    "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Euroa",
+   "coordSource": "https://www.strathbogie.vic.gov.au/?p=12875",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -19367,50 +19239,8 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
-  },
-  {
-   "id": "f147547cb9",
-   "name": "The Big Miners Spade",
-   "state": "VIC",
-   "stateName": "Victoria",
-   "location": "Chiltern",
-   "town": "Chiltern",
-   "lat": -36.154645,
-   "lng": 146.596055,
-   "precision": "exact-verified",
-   "coordSource": "https://landofthebigs.com/big-miners-spade-chiltern-vic/",
-   "builtYear": null,
-   "builtCirca": false,
-   "builtRaw": null,
-   "era": "unknown",
-   "heightM": null,
-   "lengthM": null,
-   "sizeMaxM": null,
-   "sizeKind": "unknown",
-   "dimsM": [],
-   "sizeRaw": null,
-   "category": "tools-and-industry",
-   "status": "standing",
-   "statusEvidence": null,
-   "notes": null,
-   "blurb": null,
-   "image": null,
-   "wikipediaArticle": null,
-   "wikidata": null,
-   "osmId": null,
-   "addedManually": true,
-   "correction": {
-    "why": "Catalogued by Land of the Bigs under big-tools, which publishes a mapped position for it.",
-    "source": "https://landofthebigs.com/big-miners-spade-chiltern-vic/"
-   },
-   "sources": [
-    {
-     "source": "Land of the Bigs",
-     "page": "https://landofthebigs.com/big-miners-spade-chiltern-vic/",
-     "url": "https://landofthebigs.com/big-miners-spade-chiltern-vic/"
-    }
-   ]
+   ],
+   "evChargerNearby": true
   },
   {
    "id": "b69612d0a4",
@@ -19418,11 +19248,11 @@
    "state": "VIC",
    "stateName": "Victoria",
    "location": "Arcadia",
-   "town": null,
-   "lat": -35.82028,
-   "lng": 144.907611,
-   "precision": "exact-osm",
-   "coordSource": "https://www.openstreetmap.org/node/5772983588",
+   "town": "Arcadia",
+   "lat": -36.526903,
+   "lng": 145.349121,
+   "precision": "exact-verified",
+   "coordSource": "https://nominatim.openstreetmap.org/search?q=200+Ross+Road,+Arcadia,+Victoria&format=jsonv2",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -19441,7 +19271,7 @@
    "image": "Big Cod Shepparton.jpg",
    "wikipediaArticle": null,
    "wikidata": null,
-   "osmId": "node/5772983588",
+   "osmId": null,
    "sources": [
     {
      "source": "wikipedia",
@@ -19452,13 +19282,14 @@
      "source": "wikivoyage",
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
-    },
-    {
-     "source": "openstreetmap",
-     "page": "node/5772983588",
-     "url": "https://www.openstreetmap.org/node/5772983588"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Nominatim geocode of the hatchery address 200 Ross Road, Arcadia VIC 3631 (address confirmed by Victorian Fisheries Authority visitor centre page).",
+    "osmName": null
+   }
   },
   {
    "id": "5c1846585e",
@@ -19774,10 +19605,10 @@
    "stateName": "Victoria",
    "location": "Chiltern",
    "town": "Chiltern",
-   "lat": -36.15,
-   "lng": 146.6,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Chiltern%2C_Victoria",
+   "lat": -36.154645,
+   "lng": 146.596055,
+   "precision": "exact-verified",
+   "coordSource": "https://landofthebigs.com/big-miners-spade-chiltern-vic/",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -19803,7 +19634,17 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Mapped position from Land of the Bigs' page for the same spade, which was a duplicate row.",
+    "osmName": null
+   },
+   "correction": {
+    "why": "The Big Shovel and the 'Big Miners Spade' are the same sculpture at Chiltern's Hume Freeway exit. The duplicate row is removed and its mapped position moves here, replacing the town-level pin.",
+    "source": "https://landofthebigs.com/?p=3138"
+   }
   },
   {
    "id": "e520e0d749",
@@ -19861,10 +19702,10 @@
    "stateName": "Victoria",
    "location": "Dederang",
    "town": "Dederang",
-   "lat": -36.483333,
-   "lng": 147.016667,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Dederang",
+   "lat": -36.466445,
+   "lng": 147.012823,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/564917912",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -19890,7 +19731,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Input note: Dederang Hotel, 4326 Kiewa Valley Hwy; OSM pub way 564917912 Dederang Hotel via Photon",
+    "osmName": null
+   }
   },
   {
    "id": "96071debd9",
@@ -19903,9 +19750,9 @@
    "lng": 145.250055,
    "precision": "exact-osm",
    "coordSource": "https://www.openstreetmap.org/node/13583516183",
-   "builtYear": 2026,
+   "builtYear": 2024,
    "builtCirca": false,
-   "builtRaw": "2026",
+   "builtRaw": "2024",
    "era": "modern (2015+)",
    "heightM": null,
    "lengthM": 2.5,
@@ -19936,6 +19783,10 @@
      "url": "https://www.openstreetmap.org/node/13583516183"
     }
    ],
+   "correction": {
+    "why": "Built year corrected from 2026 to 2024. Artist's agency dates Turtle Guardian (Katie Stackhouse, bronze) 2024; Big Build says installed at Ringwood East Station; exact install date not confirmed.",
+    "source": "https://www.gap.net.au/public-art-projects/katie-stackhouse-(ringwood)"
+   },
    "coordMatch": {
     "kind": "name-exact",
     "confidence": "high",
@@ -20092,10 +19943,10 @@
    "lng": 145.47139,
    "precision": "exact-verified",
    "coordSource": "http://wikimapia.org/33771999/Giant-Earthworm-Museum",
-   "builtYear": null,
+   "builtYear": 1985,
    "builtCirca": false,
-   "builtRaw": null,
-   "era": "unknown",
+   "builtRaw": "1985",
+   "era": "late century (1985–1999)",
    "heightM": null,
    "lengthM": null,
    "sizeMaxM": 250,
@@ -20126,6 +19977,10 @@
      "url": "http://wikimapia.org/33771999/Giant-Earthworm-Museum"
     }
    ],
+   "correction": {
+    "why": "Wikipedia leaves the Built cell empty. Local paper: John Matthews created Giant Earthworm Museum 1985; demolished late 2020. Closed c.2012.",
+    "source": "https://www.pisra.com.au/news/the-demise-of-the-giant-worm"
+   },
    "coordMatch": {
     "kind": "researched",
     "confidence": "high",
@@ -20140,10 +19995,10 @@
    "stateName": "Victoria",
    "location": "Mount Dandenong",
    "town": "Mount Dandenong",
-   "lat": -37.836111,
-   "lng": 145.351111,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Mount_Dandenong",
+   "lat": -37.82719,
+   "lng": 145.352823,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/44486616",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -20169,7 +20024,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Input note: SkyHigh Mount Dandenong, downstairs from restaurant in grassed area; OSM restaurant way 44486616 SkyHigh via Photon",
+    "osmName": null
+   }
   },
   {
    "id": "4e83bd1fb0",
@@ -20489,10 +20350,10 @@
    "stateName": "Western Australia",
    "location": "Perth",
    "town": "Perth",
-   "lat": -32,
-   "lng": 115.9,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Perth",
+   "lat": -31.96427,
+   "lng": 115.83622,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/1274392791",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -20518,7 +20379,13 @@
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "high",
+    "why": "OSM way 1274392791 man_made=tower DNA Tower, Broadwalk, Kings Park; Wikipedia and BGPA confirm it is the DNA Tower in Kings Park on Mount Eliza",
+    "osmName": null
+   }
   },
   {
    "id": "4ffdf2e242",
@@ -20527,10 +20394,10 @@
    "stateName": "Western Australia",
    "location": "Kojonup",
    "town": "Kojonup",
-   "lat": -33.84,
-   "lng": 117.15,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Kojonup%2C_Western_Australia",
+   "lat": -33.83728,
+   "lng": 117.15979,
+   "precision": "exact-verified",
+   "coordSource": "https://monumentaustralia.org.au/themes/government/federal/display/98977-centenary-of-federation",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -20556,7 +20423,14 @@
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "high",
+    "why": "Monument Australia gives -33.83726,117.159789 for the Centenary of Federation wool wagon replica at Albany Hwy and Gordon St; Atlas Obscura Giant Wool Wagon gives -33.837289,117.159788 (132 Albany Hwy)",
+    "osmName": null
+   },
+   "evChargerNearby": true
   },
   {
    "id": "2b8dac9e3f",
@@ -20565,10 +20439,10 @@
    "stateName": "Western Australia",
    "location": "Carnamah",
    "town": "Carnamah",
-   "lat": -29.69,
-   "lng": 115.88,
-   "precision": "town",
-   "coordSource": "https://www.aussiebigthings.com.au/explore/big-grain-man",
+   "lat": -29.68888,
+   "lng": 115.8848,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/29378826",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -20599,46 +20473,13 @@
      "page": "https://www.aussiebigthings.com.au/explore/big-grain-man",
      "url": "https://www.aussiebigthings.com.au/explore/big-grain-man"
     }
-   ]
-  },
-  {
-   "id": "f2c96cbc15",
-   "name": "Big Neptune",
-   "state": "WA",
-   "stateName": "Western Australia",
-   "location": "Yanchep",
-   "town": "Yanchep",
-   "lat": -31.55,
-   "lng": 115.634,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Yanchep",
-   "builtYear": null,
-   "builtCirca": false,
-   "builtRaw": null,
-   "era": "unknown",
-   "heightM": null,
-   "lengthM": null,
-   "sizeMaxM": null,
-   "sizeKind": "unknown",
-   "dimsM": [],
-   "sizeRaw": null,
-   "category": "oddity",
-   "status": "standing",
-   "statusEvidence": null,
-   "notes": null,
-   "blurb": null,
-   "image": null,
-   "wikipediaArticle": null,
-   "wikidata": null,
-   "osmId": null,
-   "sources": [
-    {
-     "source": "wikivoyage",
-     "page": "Australia's big things",
-     "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
-    }
    ],
-   "evChargerNearby": true
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "australianpublictart.com (The Grain Man / BIG Farmer) puts it at the corner of Midlands Rd and Macpherson St; corner taken from OSM where Macpherson St way 29378826 meets the primary road (Yarra St way 28824405)",
+    "osmName": null
+   }
   },
   {
    "id": "2fe3fb5ad2",
@@ -20647,10 +20488,10 @@
    "stateName": "Western Australia",
    "location": "Williams",
    "town": "Williams",
-   "lat": -33.08,
-   "lng": 116.88,
-   "precision": "town",
-   "coordSource": "https://www.aussiebigthings.com.au/explore/big-numbat",
+   "lat": -33.03005,
+   "lng": 116.87837,
+   "precision": "exact-verified",
+   "coordSource": "https://www.exploroz.com/places/434208/wa+williams-lions-park",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -20681,7 +20522,14 @@
      "page": "https://www.aussiebigthings.com.au/explore/big-numbat",
      "url": "https://www.aussiebigthings.com.au/explore/big-numbat"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "ExplorOz place 434208 Williams Lions Park (26-24 Albany Hwy) coordinates; ExplorOz, Narrogin Observer and Aussie Big Things all put the numbat in Lions Park",
+    "osmName": null
+   },
+   "evChargerNearby": true
   },
   {
    "id": "0305d8606c",
@@ -21027,10 +20875,10 @@
    "stateName": "Western Australia",
    "location": "Narrikup",
    "town": "Narrikup",
-   "lat": -34.774,
-   "lng": 117.702,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Narrikup",
+   "lat": -34.77069,
+   "lng": 117.70617,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/252425398",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -21056,7 +20904,13 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "high",
+    "why": "OSM way 252425398 \"Narrikup Cricket Club\" (small building, Hannan Way); Brown Signs gives -34.7706,117.7062 for the bat at the cricket ground; Albany Advertiser confirms bat is at Narrikup Cricket Club",
+    "osmName": null
+   }
   },
   {
    "id": "7444ce3cd8",
@@ -21222,10 +21076,10 @@
    "stateName": "Western Australia",
    "location": "Dongara",
    "town": "Dongara",
-   "lat": -29.251,
-   "lng": 114.934,
+   "lat": -29.25097,
+   "lng": 114.93709,
    "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Dongara",
+   "coordSource": "https://www.openstreetmap.org/way/5135997",
    "builtYear": 2005,
    "builtCirca": false,
    "builtRaw": "2005",
@@ -21266,14 +21120,14 @@
    "stateName": "Western Australia",
    "location": "Ravensthorpe",
    "town": "Ravensthorpe",
-   "lat": -33.581667,
-   "lng": 120.046944,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Ravensthorpe%2C_Western_Australia",
-   "builtYear": null,
+   "lat": -33.58123,
+   "lng": 120.04976,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/1527745431",
+   "builtYear": 2019,
    "builtCirca": false,
-   "builtRaw": null,
-   "era": "unknown",
+   "builtRaw": "2019",
+   "era": "modern (2015+)",
    "heightM": null,
    "lengthM": null,
    "sizeMaxM": null,
@@ -21296,6 +21150,16 @@
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
    ],
+   "correction": {
+    "why": "Wikipedia leaves the Built cell empty. Unveiled Sept 2019 at Yummylicious Candy Shack, for the shop's third anniversary.",
+    "source": "https://ausleisure.com.au/news/big-lollypop-attraction-unveiled-in-western-australias-golden-outback"
+   },
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "OSM way 1527745431 shop=confectionery Yummylicious Candy Shack, Morgans St, Ravensthorpe (matches catalog venue); lollipop not mapped separately",
+    "osmName": null
+   },
    "evChargerNearby": true
   },
   {
@@ -21343,10 +21207,10 @@
    "stateName": "Western Australia",
    "location": "Balingup -33.78859, 115.97637",
    "town": "Balingup",
-   "lat": -33.786944,
-   "lng": 115.981944,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Balingup",
+   "lat": -33.78859,
+   "lng": 115.97637,
+   "precision": "exact-verified",
+   "coordSource": "https://southernforestsandvalleys.com/operator/the-old-cheese-factory/",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -21377,7 +21241,13 @@
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "medium",
+    "why": "Coordinate from the catalog location field; Nominatim reverse puts it at the start of Blackwood River Dr (OSM way 31706367), matching The Old Cheese Factory address 2 Blackwood River Dr per Southern Forests and Valleys tourism",
+    "osmName": null
+   }
   },
   {
    "id": "2fcad7b6dd",
@@ -21437,10 +21307,10 @@
    "stateName": "Western Australia",
    "location": "Bremer Bay",
    "town": "Bremer Bay",
-   "lat": -34.394,
-   "lng": 119.376,
+   "lat": -34.41212,
+   "lng": 119.3798,
    "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Bremer_Bay,_Western_Australia",
+   "coordSource": "https://www.openstreetmap.org/way/977568238",
    "builtYear": 2018,
    "builtCirca": false,
    "builtRaw": null,
