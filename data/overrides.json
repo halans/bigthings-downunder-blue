@@ -3,6 +3,180 @@
  "corrections": [
   {
    "match": {
+    "id": "895d889d70"
+   },
+   "set": {
+    "location": "Bowenfels, Lithgow",
+    "town": "Lithgow",
+    "lat": -33.47803,
+    "lng": 150.13567,
+    "precision": "exact-verified",
+    "coordSource": "https://atlasobscura.com/places/big-miners-lamp",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "high",
+     "why": "Lithgow Visitor Information Centre, Bowenfels; Atlas Obscura and Land of the Bigs agree within about 100 m.",
+     "osmName": null
+    }
+   },
+   "why": "The Big Miner's Lamp is the Lithgow Visitor Information Centre at Bowenfels on the Great Western Highway, in the City of Lithgow rather than the Blue Mountains. The pin now sits on the lamp, not a Blue Mountains town point.",
+   "source": "https://landofthebigs.com/big-miners-lamp-lithgow-nsw/"
+  },
+  {
+   "match": {
+    "id": "d847c4ec0c"
+   },
+   "set": {
+    "name": "Ute on the Pole",
+    "location": "Charlotte Street, Deniliquin",
+    "town": "Deniliquin",
+    "lat": -35.52679,
+    "lng": 144.96473,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/4374907568",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "OpenStreetMap attraction 'Ute On The Pole', Charlotte Street; Visit NSW's map point agrees within about 15 m.",
+     "osmName": null
+    }
+   },
+   "why": "No separate fibreglass 'Big Ute' is recorded in Deniliquin. The town's big ute is the 'Ute on the Pole', a real red Holden ute on a 6 m pole on the Charlotte Street riverside, put up in 2000.",
+   "source": "https://www.visitnsw.com/destinations/country-nsw/the-murray/deniliquin/attractions/ute-the-pole"
+  },
+  {
+   "match": {
+    "id": "fe2b98dc0c"
+   },
+   "set": {
+    "status": "removed",
+    "statusEvidence": "Removed in late 2018 during renovations at the Murrook Cultural Centre and seen broken in the car park in 2021; no reinstatement has been reported."
+   },
+   "why": "The Big Boomerang was taken down in late 2018 during the Murrook Cultural Centre renovations. The owners called it temporary, but it was seen broken in the car park in 2021 and no return has been reported.",
+   "source": "https://landofthebigs.com/?p=3002"
+  },
+  {
+   "match": {
+    "id": "6d4a2f0b15"
+   },
+   "set": {
+    "location": "Caltex Traveston, Bruce Highway, Traveston",
+    "town": "Traveston"
+   },
+   "why": "Matilda now stands at the Caltex Traveston service centre on the Bruce Highway, about 5 km south of the old Kybong listing. The pin already sat there; only the place name was out of date.",
+   "source": "https://www.racq.com.au/articles/road-trip/hunt-for-big-things"
+  },
+  {
+   "match": {
+    "id": "96514ee799"
+   },
+   "set": {
+    "status": "removed",
+    "statusEvidence": "Removed in March 2023, after the Hard Rock Cafe Surfers Paradise closed in 2022, and put into storage; no new site has been named."
+   },
+   "why": "The Hard Rock Cafe guitar was taken down in March 2023 after the Surfers Paradise cafe closed, and went into storage.",
+   "source": "https://themusic.com.au/news/end-of-an-era-as-hard-rock-cafe-guitar-removed-from-gold-coast/lsQkiIuKjYw/13-03-23"
+  },
+  {
+   "match": {
+    "id": "82739089d2"
+   },
+   "set": {
+    "status": "removed",
+    "statusEvidence": "Removed by the new owners during renovations in 2021, after the property was sold in 2020."
+   },
+   "why": "The Big Shell was removed by the new owners during renovations in 2021.",
+   "source": "https://landofthebigs.com/category/sunshine-coast/"
+  },
+  {
+   "match": {
+    "id": "ddaea22b6b"
+   },
+   "set": {
+    "status": "replaced",
+    "statusEvidence": "The original was destroyed by an arson fire on 1 June 2006; a rebuilt Map the Miner was rededicated on 3 June 2007 and still stands at Kapunda's southern entrance."
+   },
+   "why": "Map the Miner was burnt in 2006 but rebuilt and rededicated in June 2007, so it still stands at Kapunda.",
+   "source": "https://en.wikipedia.org/wiki/Map_the_Miner"
+  },
+  {
+   "match": {
+    "id": "17b5b0ad27"
+   },
+   "set": {
+    "status": "replaced",
+    "statusEvidence": "The original was destroyed in 1986; an 8 m replica was built soon after and stands at the Big Winch lookout."
+   },
+   "why": "The original Big Winch was lost in 1986, but an 8 m replica was built soon after and still stands at the Big Winch lookout.",
+   "source": "https://www.weekendnotes.com/big-winch-lookout/"
+  },
+  {
+   "match": {
+    "id": "3d93f70750"
+   },
+   "set": {
+    "status": "removed",
+    "statusEvidence": "Most of the statues were taken from the Port Wakefield Road paddocks in May 2023 for restoration and re-display near Dublin; as of January 2025 no new site had been secured."
+   },
+   "why": "Most of the protest statues (the rat, the UFO, the tin man, the cockroach, Ned Kelly) were removed from the Lower Light paddocks in May 2023 for restoration and are still waiting on a new site.",
+   "source": "https://glamadelaide.com.au/highway-rat-and-iconic-dublin-political-protest-sculptures-hit-the-road/"
+  },
+  {
+   "match": {
+    "id": "903f97df77"
+   },
+   "set": {
+    "status": "replaced",
+    "statusEvidence": "The original fibreglass apple was retired; a smaller replacement has stood at the BIG Apple Tourist Orchard since 2012 and was repainted in 2020.",
+    "lat": -37.680716,
+    "lng": 144.457074,
+    "precision": "exact-verified",
+    "coordSource": "https://nominatim.openstreetmap.org/search?q=432+Bacchus+Marsh+Road,+Bacchus+Marsh&format=jsonv2",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Geocode of 432 Bacchus Marsh Road (Avenue of Honour), the BIG Apple Tourist Orchard.",
+     "osmName": null
+    }
+   },
+   "why": "A smaller replacement apple has stood at the BIG Apple Tourist Orchard on the Avenue of Honour since 2012. The old pin was the Batlow apple in New South Wales, shared through a name match.",
+   "source": "https://australianpublictart.com/2021/07/BIG-Apple-Bacchus-Marsh.html"
+  },
+  {
+   "match": {
+    "id": "c4aa553fae"
+   },
+   "set": {
+    "status": "standing",
+    "statusEvidence": null,
+    "lat": -37.64027,
+    "lng": 145.288914,
+    "coordSource": "https://www.openstreetmap.org/way/370401713"
+   },
+   "why": "The Big Brake Shoes were dismantled in 1987 but restored and re-erected at the Rob Roy Hillclimb in 2009. The town-level pin is moved onto the hillclimb course; the exact spot on the course is not confirmed.",
+   "source": "https://en.wikipedia.org/wiki/Australia%27s_big_things"
+  },
+  {
+   "match": {
+    "id": "792678c51b"
+   },
+   "set": {
+    "lat": -36.154645,
+    "lng": 146.596055,
+    "precision": "exact-verified",
+    "coordSource": "https://landofthebigs.com/big-miners-spade-chiltern-vic/",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Mapped position from Land of the Bigs' page for the same spade, which was a duplicate row.",
+     "osmName": null
+    }
+   },
+   "why": "The Big Shovel and the 'Big Miners Spade' are the same sculpture at Chiltern's Hume Freeway exit. The duplicate row is removed and its mapped position moves here, replacing the town-level pin.",
+   "source": "https://landofthebigs.com/?p=3138"
+  },
+  {
+   "match": {
     "id": "1189fc14d7"
    },
    "set": {
@@ -1267,29 +1441,6 @@
   },
   {
    "match": {
-    "id": "312ec70b76"
-   },
-   "set": {
-    "name": "Big Motorbike",
-    "state": "NSW",
-    "location": "Homebush",
-    "town": "Homebush",
-    "lat": -33.866241,
-    "lng": 151.094184,
-    "precision": "exact-wikivoyage",
-    "coordSource": "https://en.wikivoyage.org/wiki/Australia%27s_big_things",
-    "category": "machinery-and-transport",
-    "status": "relocated",
-    "statusEvidence": "Moved to Mooball, NSW",
-    "notes": "Moved to Mooball, NSW",
-    "stateName": "New South Wales"
-   },
-   "why": "Relocated to Mooball",
-   "source": null,
-   "silent": true
-  },
-  {
-   "match": {
     "id": "462be72b48"
    },
    "set": {
@@ -1610,6 +1761,132 @@
    },
    "why": "Duplicate of 'Big Smoke, also known as the Big Cigarette' (id bec4869e91): both name the same 25 m chimney stack at the old Tobacco Co-operative of Victoria on Myrtleford-Yackandandah Rd. This row is the bare, town-level Wikivoyage entry with no notes; the fuller, address-verified record is kept.",
    "source": null
+  },
+  {
+   "match": {
+    "id": "b324a3e8ee"
+   },
+   "why": "Duplicate of 'Big Chook' (id 6e44158d36), Moonbi: the same giant chook beside the New England Highway. This row is the bare Wikivoyage entry; the Wikipedia record with the photo is kept.",
+   "source": "https://landofthebigs.com/the-big-chook-moonbi-nsw/"
+  },
+  {
+   "match": {
+    "id": "3f2e108d38"
+   },
+   "why": "Duplicate of 'The Big Playable Guitar' (id 871f00ca13), Narrandera: the same guitar under its shorter name. The fuller record with notes and a verified pin is kept.",
+   "source": "https://en.wikipedia.org/wiki/Australia%27s_big_things"
+  },
+  {
+   "match": {
+    "id": "484b8de066"
+   },
+   "why": "Duplicate of 'The Big Miner's Lamp' (id 895d889d70): the Lithgow visitor centre lamp at Bowenfels, listed here as a lantern in the Blue Mountains. The record with the photo is kept and its location corrected.",
+   "source": "https://landofthebigs.com/big-miners-lamp-lithgow-nsw/"
+  },
+  {
+   "match": {
+    "id": "312ec70b76"
+   },
+   "why": "The Homebush Big Motorbike (a Yamaha YZR500 replica) moved to Mooball, where it is already listed as 'The Big Motorcycle' (id b8ab37a34f). The Mooball record with the photo is kept.",
+   "source": "https://landofthebigs.com/the-big-motorcycle-mooball-nsw/"
+  },
+  {
+   "match": {
+    "id": "892ae0077b"
+   },
+   "why": "Duplicate of 'Big Tennis Racquet' (id 9aacd124f0), Barellan: both point at the same OpenStreetMap node. The record with the photo, notes and verified pin is kept.",
+   "source": "https://en.wikipedia.org/wiki/Australia%27s_big_things"
+  },
+  {
+   "match": {
+    "id": "110fdafef9"
+   },
+   "why": "Duplicate of 'The Big Boxing Crocodile' (id 67afb7ae54), Humpty Doo. The fuller Wikipedia record with the photo is kept.",
+   "source": "https://landofthebigs.com/tag/northern-territory"
+  },
+  {
+   "match": {
+    "id": "0ebecde376"
+   },
+   "why": "Duplicate of 'Big Buffalo' (id 8030c5ac0b): 'Lefty', the pink buffalo at Travans Cars & Commercials in Winnellie, Darwin. The record with the photo and notes is kept.",
+   "source": "https://landofthebigs.com/tag/darwin"
+  },
+  {
+   "match": {
+    "id": "e8974486ad"
+   },
+   "why": "Duplicate of 'The Big Stubbie' (id 95cc955ffa), Larrimah, under a different spelling. Its town pin was also about 150 km north of Larrimah. The Wikipedia record with the photo is kept.",
+   "source": "https://www.brownsigns.net.au/place/big-things/the-big-stubby-larrimah/"
+  },
+  {
+   "match": {
+    "id": "605dd711df"
+   },
+   "why": "Duplicate of 'The Big Golden Gumboot' (id eab82b07d7), Tully. The record with its own article, photo and exact pin is kept.",
+   "source": "https://www.racq.com.au/articles/road-trip/hunt-for-big-things"
+  },
+  {
+   "match": {
+    "id": "40e373fa1e"
+   },
+   "why": "Duplicate of 'The Big Mower' (id 5997802ce3), Beerwah. The Wikipedia record with the photo and exact pin is kept.",
+   "source": "https://landofthebigs.com/tag/beerwah/"
+  },
+  {
+   "match": {
+    "id": "c727f0ecfc"
+   },
+   "why": "Duplicate of 'The Big Pie' (id 4d9f4b733f), Yatala. The record with its own article, photo and exact pin is kept.",
+   "source": "https://en.wikipedia.org/wiki/Australia%27s_big_things"
+  },
+  {
+   "match": {
+    "id": "0badf6a849"
+   },
+   "why": "Duplicate of 'Big Wine Bottle' (id a54a70575d), Rutherglen: the same wine-bottle water tower. The record with the photo and notes is kept.",
+   "source": "https://en.wikipedia.org/wiki/Australia%27s_big_things"
+  },
+  {
+   "match": {
+    "id": "b6b39f6986"
+   },
+   "why": "The Big Easel (Van Gogh's Sunflowers) is in Emerald, Queensland, already listed as 'The Big Easel' (id b27344de3b). No big easel is recorded in Emerald, Victoria, so this row is a copy in the wrong state.",
+   "source": "https://en.wikipedia.org/wiki/Big_Easel"
+  },
+  {
+   "match": {
+    "id": "27863e798b"
+   },
+   "why": "Duplicate of 'The World's Largest Rolling Pin' (id cd8e88132c), Wodonga. The record with the photo and verified pin is kept.",
+   "source": "https://en.wikipedia.org/wiki/Australia%27s_big_things"
+  },
+  {
+   "match": {
+    "id": "b636938cd5"
+   },
+   "why": "Duplicate of 'The Giant Worm' (id 0164657158), Bass, which was demolished in December 2020 and is already marked so. This bare Wikivoyage row still read as standing.",
+   "source": "https://en.wikipedia.org/wiki/Australia%27s_big_things"
+  },
+  {
+   "match": {
+    "id": "1b9a3d1d14"
+   },
+   "why": "Duplicate of 'The Big Chook' (id 9b27fe0b91), Myrtlebank: the record's own notes say the chook at Myrtlebank Roaming Farms is called Chickaletta. The Wikipedia record with the photo and notes is kept.",
+   "source": "https://landofthebigs.com/?p=3362"
+  },
+  {
+   "match": {
+    "id": "f147547cb9"
+   },
+   "why": "Duplicate of 'The Big Shovel' (id 792678c51b), Chiltern: the same spade sculpture at the Hume Freeway exit. The record with the photo and notes is kept, and takes this row's mapped position.",
+   "source": "https://landofthebigs.com/?p=3138"
+  },
+  {
+   "match": {
+    "id": "f2c96cbc15"
+   },
+   "why": "Duplicate of 'King Neptune' (id 3b90491a8b), the statue at Two Rocks near Yanchep. The record with the photo and exact pin is kept.",
+   "source": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
   }
  ]
 }
