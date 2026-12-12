@@ -78,7 +78,7 @@
    "withYear": 189,
    "withHeight": 48,
    "withAnySize": 146,
-   "withImage": 301,
+   "withImage": 302,
    "withEvCharger": 96
   }
  },
@@ -549,14 +549,14 @@
    "statusEvidence": null,
    "notes": null,
    "blurb": null,
-   "image": null,
+   "image": "custom:the-big-pears-bcc60a.jpg",
    "wikipediaArticle": null,
    "wikidata": null,
    "osmId": null,
    "addedManually": true,
    "correction": {
-    "why": "Catalogued by Land of the Bigs under big-fruit, which publishes a mapped position for it.",
-    "source": "https://landofthebigs.com/big-pears-parkes-act/"
+    "why": "Photo updated, replacing whatever (if anything) was there.",
+    "source": null
    },
    "sources": [
     {

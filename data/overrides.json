@@ -3868,6 +3868,16 @@
    },
    "why": "Photo updated, replacing whatever (if anything) was there.",
    "source": null
+  },
+  {
+   "match": {
+    "id": "77d84f9a2c"
+   },
+   "set": {
+    "image": "custom:the-big-pears-bcc60a.jpg"
+   },
+   "why": "Photo updated, replacing whatever (if anything) was there.",
+   "source": null
   }
  ],
  "additions": [
