@@ -495,7 +495,7 @@
    "statusEvidence": null,
    "notes": "The Big Bunyip is based on Alexander Bunyip from the 1972 children's book, The Monster That Ate Canberra by Micheal Salmon.",
    "blurb": null,
-   "image": "Alexander Bunyip, Gungahlin.jpg",
+   "image": "custom:the-big-bunyip-75a3ff.jpg",
    "wikipediaArticle": null,
    "wikidata": null,
    "osmId": "node/2291326405",
@@ -511,6 +511,10 @@
      "url": "https://www.openstreetmap.org/node/2291326405"
     }
    ],
+   "correction": {
+    "why": "Photo updated, replacing whatever (if anything) was there.",
+    "source": null
+   },
    "coordMatch": {
     "kind": "name-artwork",
     "confidence": "medium",

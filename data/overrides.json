@@ -3858,6 +3858,16 @@
    },
    "why": "Photo updated, replacing whatever (if anything) was there.",
    "source": null
+  },
+  {
+   "match": {
+    "id": "a832abc46e"
+   },
+   "set": {
+    "image": "custom:the-big-bunyip-75a3ff.jpg"
+   },
+   "why": "Photo updated, replacing whatever (if anything) was there.",
+   "source": null
   }
  ],
  "additions": [
