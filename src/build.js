@@ -91,6 +91,22 @@ function stableId(state, name, location) {
   return crypto.createHash('sha1').update(basis).digest('hex').slice(0, 10);
 }
 
+/**
+ * A name shared by several big things (nine Big Apples, two Big Murray Cods)
+ * can't be placed by name alone. A name-keyed lookup hands every one of them
+ * the same Wikivoyage marker or OSM feature, and the state boxes overlap at
+ * the borders, so a Victorian Big Apple landed on the one in Batlow, NSW.
+ * For a shared name, keep only candidates within NEAR_TOWN_KM of the row's
+ * own town point, and none when the row has no town point. Unique names are
+ * unchanged.
+ */
+const NEAR_TOWN_KM = 12;
+function nearOwnTown(cands, town, shared) {
+  if (!shared) return cands;
+  if (!town) return [];
+  return cands.filter((c) => c.coords && haversineKm(town.lat, town.lng, c.coords.lat, c.coords.lng) <= NEAR_TOWN_KM);
+}
+
 function build() {
   const wp = readJSON(path.join(CACHE, 'stage-wikipedia.json'));
   const wv = readJSON(path.join(CACHE, 'stage-wikivoyage.json'));
@@ -113,6 +129,26 @@ function build() {
     const e = wikiCoords[title.split('#')[0]];
     return e ? e.wikidata : null;
   };
+  // The same town point tier 5 falls back to, looked up early so a name
+  // match for a shared name can be checked against it.
+  const townCoords = (links, place, state) => {
+    for (const link of links || []) {
+      const c = titleCoords(link);
+      if (c && inState(c, state)) return c;
+    }
+    const p = place ? places[`${N.slugPlace(place)}|${state}`] : null;
+    return p && p.coords && inState(p.coords, state) ? p.coords : null;
+  };
+
+  // How many rows share each name, across both lists and every state.
+  // Wikivoyage listings that are the same row as a Wikipedia one (same
+  // state and name) are not counted twice.
+  const nameCount = new Map();
+  const bump = (name) => nameCount.set(N.slugName(name), (nameCount.get(N.slugName(name)) || 0) + 1);
+  const wpRowKeys = new Set(wp.map((r) => `${r.state}|${N.slugName(r.name)}`));
+  for (const r of wp) bump(r.name);
+  for (const v of wv) if (!wpRowKeys.has(`${v.state}|${N.slugName(v.name)}`)) bump(v.name);
+  const isShared = (name) => (nameCount.get(N.slugName(name)) || 0) > 1;
 
   for (const r of wp) {
     const sources = [{ source: 'wikipedia', page: 'Big things (Australia)', url: 'https://en.wikipedia.org/wiki/Big_things_(Australia)' }];
@@ -130,9 +166,12 @@ function build() {
       coordSource = `https://en.wikipedia.org/wiki/${encodeURIComponent(ownArticle.replace(/ /g, '_'))}`;
     }
 
+    const shared = isShared(r.name);
+    const town = shared ? townCoords(r.locationLinks, r.location, r.state) : null;
+
     // Tier 2 — Wikivoyage marker.
     const vmatches = (wvIdx.get(`${r.state}|${N.slugName(r.name)}`) || []).concat(wvIdx.get(N.slugName(r.name)) || []);
-    const vWithCoords = vmatches.find((v) => v.coords && inState(v.coords, r.state));
+    const vWithCoords = nearOwnTown(vmatches.filter((v) => v.coords && inState(v.coords, r.state)), town, shared)[0];
     const vAny = vmatches[0];
     if (vAny) {
       for (const v of vmatches) usedVoyage.add(v);
@@ -144,7 +183,7 @@ function build() {
     }
 
     // Tier 3 — OpenStreetMap name match inside the right state.
-    const osmCands = (osmIdx.get(N.slugName(r.name)) || []).filter((e) => inState(e.coords, r.state));
+    const osmCands = nearOwnTown((osmIdx.get(N.slugName(r.name)) || []).filter((e) => inState(e.coords, r.state)), town, shared);
     const osmPick = osmCands.find((e) => e.isArt) || osmCands[0];
     if (osmPick) {
       osmId = osmPick.osmId;
@@ -230,7 +269,9 @@ function build() {
     let osmId = null;
     let townName = null;
 
-    const osmCands = (osmIdx.get(N.slugName(v.name)) || []).filter((e) => inState(e.coords, v.state));
+    const vShared = isShared(v.name);
+    const vTown = vShared ? townCoords(v.addressLinks, v.address, v.state) : null;
+    const osmCands = nearOwnTown((osmIdx.get(N.slugName(v.name)) || []).filter((e) => inState(e.coords, v.state)), vTown, vShared);
     const osmPick = osmCands.find((e) => e.isArt) || osmCands[0];
     if (osmPick) {
       osmId = osmPick.osmId;
@@ -532,4 +573,4 @@ if (require.main === module) {
   console.log(JSON.stringify(s, null, 2));
 }
 
-module.exports = { build, stats, STATE_BBOX, AU_BBOX, STATE_NAMES, inState, buildOsmIndex, stableId };
+module.exports = { build, stats, STATE_BBOX, AU_BBOX, STATE_NAMES, inState, buildOsmIndex, stableId, nearOwnTown, NEAR_TOWN_KM };

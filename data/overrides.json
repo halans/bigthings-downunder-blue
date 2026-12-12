@@ -1010,6 +1010,2185 @@
   },
   {
    "match": {
+    "id": "4bbdb5d887"
+   },
+   "set": {
+    "lat": -19.877758,
+    "lng": 147.682838,
+    "precision": "exact-verified",
+    "coordSource": "https://landofthebigs.com/big-pumpkin-gumlu-qld/",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Land of the Bigs Google Maps place pin labelled 'The Big Pumpkin', Gumlu, beside the Bruce Hwy at the village fruit and veg stall.",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 1050.4 km (medium confidence). Land of the Bigs Google Maps place pin labelled 'The Big Pumpkin', Gumlu, beside the Bruce Hwy at the village fruit and veg stall.",
+   "source": "https://landofthebigs.com/big-pumpkin-gumlu-qld/",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "13bc8dab62"
+   },
+   "set": {
+    "lat": -19.877758,
+    "lng": 147.682838,
+    "precision": "exact-verified",
+    "coordSource": "https://landofthebigs.com/tag/gumlu/",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Land of the Bigs Google Maps place pin 'The Big Pumpkin' at the Gumlu roadside fruit stall (watermelon stands a few metres from the pumpkin); point is ~200 m from Gumlu village node beside the Bruce Hwy.",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 820.3 km (medium confidence). Land of the Bigs Google Maps place pin 'The Big Pumpkin' at the Gumlu roadside fruit stall (watermelon stands a few metres from the pumpkin); point is ~200 m from Gumlu village node beside the Bruce Hwy.",
+   "source": "https://landofthebigs.com/tag/gumlu/",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "94e0583ba5"
+   },
+   "set": {
+    "lat": -38.486386,
+    "lng": 145.261229,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/1450249108",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "OSM node 1450249108 'Rusty Water Brewery' (pub), Phillip Island Rd, Cowes; venue named in catalog notes; matches Visit Phillip Island map (-38.486428,145.261294) for 1821 Phillip Island Rd.",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 463.1 km (medium confidence). OSM node 1450249108 'Rusty Water Brewery' (pub), Phillip Island Rd, Cowes; venue named in catalog notes; matches Visit Phillip Island map (-38.486428,145.261294) for 1821 Phillip Island Rd.",
+   "source": "https://www.openstreetmap.org/node/1450249108",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "9479432327"
+   },
+   "set": {
+    "lat": -37.820568,
+    "lng": 145.650725,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/1135620425",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "OSM way 1135620425 'Gladysdale Primary School', 550 Yarra Junction-Noojee Rd, Gladysdale (catalog notes: apple hangs from a pole outside the school); school centroid.",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 342.1 km (medium confidence). OSM way 1135620425 'Gladysdale Primary School', 550 Yarra Junction-Noojee Rd, Gladysdale (catalog notes: apple hangs from a pole outside the school); school centroid.",
+   "source": "https://www.openstreetmap.org/way/1135620425",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "6e44158d36"
+   },
+   "set": {
+    "lat": -31.018784,
+    "lng": 151.070003,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/1527677511",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Brown Signs places the Big Chook in a small park next to Moonbi Museum (~-31.019,151.0701); point is OSM way 1527677511 'Moonbi Museum', Gill St, Moonbi.",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 318.9 km (medium confidence). Brown Signs places the Big Chook in a small park next to Moonbi Museum (~-31.019,151.0701); point is OSM way 1527677511 'Moonbi Museum', Gill St, Moonbi.",
+   "source": "https://www.openstreetmap.org/way/1527677511",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "0d23000d3d"
+   },
+   "set": {
+    "lat": -35.489835,
+    "lng": 148.154025,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/2381921297",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "OSM node 2381921297 tourism=attraction 'The Big Apple' on Stewarts Rd, ~3.3 km north of Batlow; matches catalog note (orchard ~3 km north of town, off Batlow-Tumut Rd).",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 253.0 km (medium confidence). OSM node 2381921297 tourism=attraction 'The Big Apple' on Stewarts Rd, ~3.3 km north of Batlow; matches catalog note (orchard ~3 km north of town, off Batlow-Tumut Rd).",
+   "source": "https://www.openstreetmap.org/node/2381921297",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "bd55a12984"
+   },
+   "set": {
+    "lat": -37.563913,
+    "lng": 143.936927,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/327347594",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "OSM way 327347594 'Gold Rush Indoor and Outdoor Mini Golf', Western Highway, Warrenheip (venue named in catalog notes); centroid of the venue, not the statue itself.",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 236.8 km (medium confidence). OSM way 327347594 'Gold Rush Indoor and Outdoor Mini Golf', Western Highway, Warrenheip (venue named in catalog notes); centroid of the venue, not the statue itself.",
+   "source": "https://www.openstreetmap.org/way/327347594",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "3a75ec1319"
+   },
+   "set": {
+    "lat": -25.629304,
+    "lng": 151.622019,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/12901379807",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "high",
+     "why": "OSM node 12901379807 tourism=attraction 'Big Orange' on the Burnett Hwy, Gayndah; Brown Signs gives -25.6292,151.6223 (~30 m).",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 225.8 km (high confidence). OSM node 12901379807 tourism=attraction 'Big Orange' on the Burnett Hwy, Gayndah; Brown Signs gives -25.6292,151.6223 (~30 m).",
+   "source": "https://www.openstreetmap.org/node/12901379807",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "364fad36af"
+   },
+   "set": {
+    "lat": -25.839589,
+    "lng": 133.299985,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/93973653",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "OSM way 93973653 'Kulgera Roadhouse' (the pub named in the notes), Kulgera NT; ExplorOz gives -25.839924,133.299164 (~90 m). Venue point, not the can itself.",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 107.6 km (medium confidence). OSM way 93973653 'Kulgera Roadhouse' (the pub named in the notes), Kulgera NT; ExplorOz gives -25.839924,133.299164 (~90 m). Venue point, not the can itself.",
+   "source": "https://www.openstreetmap.org/way/93973653",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "b69612d0a4"
+   },
+   "set": {
+    "lat": -36.526903,
+    "lng": 145.349121,
+    "precision": "exact-verified",
+    "coordSource": "https://nominatim.openstreetmap.org/search?q=200+Ross+Road,+Arcadia,+Victoria&format=jsonv2",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Nominatim geocode of the hatchery address 200 Ross Road, Arcadia VIC 3631 (address confirmed by Victorian Fisheries Authority visitor centre page).",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 88.0 km (medium confidence). Nominatim geocode of the hatchery address 200 Ross Road, Arcadia VIC 3631 (address confirmed by Victorian Fisheries Authority visitor centre page).",
+   "source": "https://nominatim.openstreetmap.org/search?q=200+Ross+Road,+Arcadia,+Victoria&format=jsonv2",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "d2de73671c"
+   },
+   "set": {
+    "lat": -34.720209,
+    "lng": 150.085745,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/13852862421",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "OSM node 13852862421 historic=memorial 'The Big Apple' on Caoura Road, Tallong; matches catalog note (Jim Watling Park, Caoura Rd).",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 59.6 km (medium confidence). OSM node 13852862421 historic=memorial 'The Big Apple' on Caoura Road, Tallong; matches catalog note (Jim Watling Park, Caoura Rd).",
+   "source": "https://www.openstreetmap.org/node/13852862421",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "ac494a622e"
+   },
+   "set": {
+    "lat": -35.810896,
+    "lng": 145.562035,
+    "precision": "exact-verified",
+    "coordSource": "https://atlasobscura.com/places/big-murray-cod",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "high",
+     "why": "NSW Government attraction page map marker (-35.81099,145.56220) and Atlas Obscura (-35.810896,145.562035) agree: Tocumwal Foreshore Park, Deniliquin Rd.",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 59.0 km (high confidence). NSW Government attraction page map marker (-35.81099,145.56220) and Atlas Obscura (-35.810896,145.562035) agree: Tocumwal Foreshore Park, Deniliquin Rd.",
+   "source": "https://atlasobscura.com/places/big-murray-cod",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "9539c9a04f"
+   },
+   "set": {
+    "lat": -41.23034,
+    "lng": 146.40177,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/101692418",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Burnie Council NW Tas Big Things page places it at Bells Parade, Latrobe; OSM way 101692418 Bells Parade (short ~100 m service road) centroid",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 29.1 km (medium confidence). Burnie Council NW Tas Big Things page places it at Bells Parade, Latrobe; OSM way 101692418 Bells Parade (short ~100 m service road) centroid",
+   "source": "https://www.openstreetmap.org/way/101692418",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "876a9da8c5"
+   },
+   "set": {
+    "lat": -31.4958,
+    "lng": 131.81257,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/14295378101",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "South Australia tourism page puts the Mighty Mulloway sculpture at the Y-Stop Yalata Roadhouse on the Eyre Hwy; point is OSM node 14295378101 Yalata Takeaway and Convenience Store on Eyre Hwy, beside Yalata Caravan Park (way 1118269095) at the community turn-off, taken as the roadhouse. Sculpture itself not mapped. Old pin ~23 km off (near Yalata West rest area).",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 22.0 km (medium confidence). South Australia tourism page puts the Mighty Mulloway sculpture at the Y-Stop Yalata Roadhouse on the Eyre Hwy; point is OSM node 14295378101 Yalata Takeaway and Convenience Store on Eyre Hwy, beside Yalata Caravan Park (way 1118269095) at the community turn-off, taken as the roadhouse. Sculpture itself not mapped. Old pin ~23 km off (near Yalata West rest area).",
+   "source": "https://www.openstreetmap.org/node/14295378101",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "555bc65d95"
+   },
+   "set": {
+    "lat": -38.395471,
+    "lng": 142.628306,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/3802996194",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "OSM node 3802996194 'Allansford Cheese World', Great Ocean Rd, Allansford; MelbournePlaygrounds puts the Big Milkshake at the car-park entrance of Cheese World",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 12.9 km (medium confidence). OSM node 3802996194 'Allansford Cheese World', Great Ocean Rd, Allansford; MelbournePlaygrounds puts the Big Milkshake at the car-park entrance of Cheese World",
+   "source": "https://www.openstreetmap.org/node/3802996194",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "e5dfe972d5"
+   },
+   "set": {
+    "lat": -41.94344,
+    "lng": 148.21447,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/3224595387",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "OSM node 3224595387 amenity=cafe The Pondering Frog, Tasman Hwy (Llandaff, ~8 km south of Bicheno town pin); matches catalog venue",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 10.3 km (medium confidence). OSM node 3224595387 amenity=cafe The Pondering Frog, Tasman Hwy (Llandaff, ~8 km south of Bicheno town pin); matches catalog venue",
+   "source": "https://www.openstreetmap.org/node/3224595387",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "1863ccbfdb"
+   },
+   "set": {
+    "lat": -32.52865,
+    "lng": 149.62525,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/12958862525",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Catalog note says it now stands at Rosby Wines, 122 Strikes Lane Eurunderee; point is OSM node 12958862525 Rosby Wines (craft=winery); hammer itself not mapped",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 8.6 km (medium confidence). Catalog note says it now stands at Rosby Wines, 122 Strikes Lane Eurunderee; point is OSM node 12958862525 Rosby Wines (craft=winery); hammer itself not mapped",
+   "source": "https://www.openstreetmap.org/node/12958862525",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "1fada7b582"
+   },
+   "set": {
+    "lat": -31.45785,
+    "lng": 152.82017,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/152015504",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Venue: OSM way 152015504 Billabong Zoo Koala & Wildlife Park, 61 Billabong Dr Sancrox, where catalog says the Big Dog remains; dog position inside grounds not mapped",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 8.0 km (medium confidence). Venue: OSM way 152015504 Billabong Zoo Koala & Wildlife Park, 61 Billabong Dr Sancrox, where catalog says the Big Dog remains; dog position inside grounds not mapped",
+   "source": "https://www.openstreetmap.org/way/152015504",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "4b18ff08bc"
+   },
+   "set": {
+    "lat": -31.96427,
+    "lng": 115.83622,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/1274392791",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "high",
+     "why": "OSM way 1274392791 man_made=tower DNA Tower, Broadwalk, Kings Park; Wikipedia and BGPA confirm it is the DNA Tower in Kings Park on Mount Eliza",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 7.2 km (high confidence). OSM way 1274392791 man_made=tower DNA Tower, Broadwalk, Kings Park; Wikipedia and BGPA confirm it is the DNA Tower in Kings Park on Mount Eliza",
+   "source": "https://www.openstreetmap.org/way/1274392791",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "5702d79d8d"
+   },
+   "set": {
+    "lat": -36.43571,
+    "lng": 145.388385,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/12420608988",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Nominatim geocode of 7723 Goulburn Valley Hwy, Kialla (MOVE museum address in catalog notes); OSM address node 12420608988",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 5.9 km (medium confidence). Nominatim geocode of 7723 Goulburn Valley Hwy, Kialla (MOVE museum address in catalog notes); OSM address node 12420608988",
+   "source": "https://www.openstreetmap.org/node/12420608988",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "9b27fe0b91"
+   },
+   "set": {
+    "lat": -38.057523,
+    "lng": 147.026158,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/12418073039",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Nominatim geocode of 1030 Maffra-Sale Rd, Myrtlebank (address in catalog notes); OSM address node 12418073039",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 5.9 km (medium confidence). Nominatim geocode of 1030 Maffra-Sale Rd, Myrtlebank (address in catalog notes); OSM address node 12418073039",
+   "source": "https://www.openstreetmap.org/node/12418073039",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "277b1068f8"
+   },
+   "set": {
+    "lat": -28.16116,
+    "lng": 153.49621,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/4261980264",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "OSM node 4261980264 tourism=artwork Border Crossing marker (sculpture, artist Daniel Templeman) on the Pacific Motorway at the QLD/NSW border; Wikipedia Tugun Bypass describes the tall bent-metal Hyphen border marker in the median there",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 5.8 km (medium confidence). OSM node 4261980264 tourism=artwork Border Crossing marker (sculpture, artist Daniel Templeman) on the Pacific Motorway at the QLD/NSW border; Wikipedia Tugun Bypass describes the tall bent-metal Hyphen border marker in the median there",
+   "source": "https://www.openstreetmap.org/node/4261980264",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "2fe3fb5ad2"
+   },
+   "set": {
+    "lat": -33.03005,
+    "lng": 116.87837,
+    "precision": "exact-verified",
+    "coordSource": "https://www.exploroz.com/places/434208/wa+williams-lions-park",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "ExplorOz place 434208 Williams Lions Park (26-24 Albany Hwy) coordinates; ExplorOz, Narrogin Observer and Aussie Big Things all put the numbat in Lions Park",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 5.6 km (medium confidence). ExplorOz place 434208 Williams Lions Park (26-24 Albany Hwy) coordinates; ExplorOz, Narrogin Observer and Aussie Big Things all put the numbat in Lions Park",
+   "source": "https://www.exploroz.com/places/434208/wa+williams-lions-park",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "c9566c8fd7"
+   },
+   "set": {
+    "lat": -32.0356,
+    "lng": 150.83278,
+    "precision": "exact-verified",
+    "coordSource": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/big-blue",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Hunter Warbirds Museum, Walter Pye Ave Scone: NSW Gov attraction map marker; matches OSM Walter Pye Avenue (way 86867313) and Reflections Holidays page address",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 5.5 km (medium confidence). Hunter Warbirds Museum, Walter Pye Ave Scone: NSW Gov attraction map marker; matches OSM Walter Pye Avenue (way 86867313) and Reflections Holidays page address",
+   "source": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/big-blue",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "0e4cbb809f"
+   },
+   "set": {
+    "lat": -38.487544,
+    "lng": 145.261985,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/1118548708",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "high",
+     "why": "OSM way 1118548708 tourism=theme_park 'A Maze'N Things', Cowes (tap is above its entrance); address 1805 Phillip Island Rd per WeekendNotes and MelbournePlaygrounds",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 4.4 km (high confidence). OSM way 1118548708 tourism=theme_park 'A Maze'N Things', Cowes (tap is above its entrance); address 1805 Phillip Island Rd per WeekendNotes and MelbournePlaygrounds",
+   "source": "https://www.openstreetmap.org/way/1118548708",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "14cca5615e"
+   },
+   "set": {
+    "lat": -33.50963,
+    "lng": 150.55906,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/761712009",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Venue: OSM way 761712009 The Bilpin Fruit Bowl (2093 Bells Line of Rd); ExplorOz-network place point -33.509309,150.559031 agrees within ~40 m; sculpture itself not mapped",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 3.7 km (medium confidence). Venue: OSM way 761712009 The Bilpin Fruit Bowl (2093 Bells Line of Rd); ExplorOz-network place point -33.509309,150.559031 agrees within ~40 m; sculpture itself not mapped",
+   "source": "https://www.openstreetmap.org/way/761712009",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "7c3b51c996"
+   },
+   "set": {
+    "lat": -43.00256,
+    "lng": 147.06969,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/7147589785",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "OSM node 7147589785 shop=gift The Honey Pot, 2273 Huon Hwy, Huonville (matches catalog address 2273B); bee not mapped separately",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 3.6 km (medium confidence). OSM node 7147589785 shop=gift The Honey Pot, 2273 Huon Hwy, Huonville (matches catalog address 2273B); bee not mapped separately",
+   "source": "https://www.openstreetmap.org/node/7147589785",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "7c16c94097"
+   },
+   "set": {
+    "lat": -32.61532,
+    "lng": 152.08004,
+    "precision": "exact-verified",
+    "coordSource": "https://en.wikipedia.org/wiki/Leyland_Brothers_World",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "high",
+     "why": "Wikipedia coordinates for Leyland Brothers World / The Rock; Waymarking point (S32 36.920 E152 04.810) agrees within ~15 m",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 3.5 km (high confidence). Wikipedia coordinates for Leyland Brothers World / The Rock; Waymarking point (S32 36.920 E152 04.810) agrees within ~15 m",
+   "source": "https://en.wikipedia.org/wiki/Leyland_Brothers_World",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "cab99ef9b1"
+   },
+   "set": {
+    "lat": -36.389404,
+    "lng": 145.437049,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/12415436045",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Nominatim geocode of 355 Midland Highway, Shepparton East (Konigs address in catalog notes); OSM address node 12415436045",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 3.4 km (medium confidence). Nominatim geocode of 355 Midland Highway, Shepparton East (Konigs address in catalog notes); OSM address node 12415436045",
+   "source": "https://www.openstreetmap.org/node/12415436045",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "fd1db8fcd9"
+   },
+   "set": {
+    "lat": -12.46675,
+    "lng": 130.84398,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/241739670",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Photon/OSM venue: Supreme Court of the NT (way 241739670), State Square; owl stands outside the court per catalog",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 3.2 km (medium confidence). Photon/OSM venue: Supreme Court of the NT (way 241739670), State Square; owl stands outside the court per catalog",
+   "source": "https://www.openstreetmap.org/way/241739670",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "2500dcb97e"
+   },
+   "set": {
+    "lat": -41.54806,
+    "lng": 146.90693,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/470421821",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "OSM way 470421821 (service road named Hazelbrae Hazelnut Farm, Hagley) centroid; farm address 127 (Hagley) Station Lane per Great Western Tiers tourism page",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 3.1 km (medium confidence). OSM way 470421821 (service road named Hazelbrae Hazelnut Farm, Hagley) centroid; farm address 127 (Hagley) Station Lane per Great Western Tiers tourism page",
+   "source": "https://www.openstreetmap.org/way/470421821",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "6434ebc9b2"
+   },
+   "set": {
+    "lat": -37.891702,
+    "lng": 144.259846,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/48947007",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Centroid of OSM way 48947007 tourism=theme_park 'Fairy Park', Ballan Rd, Anakie; elf's spot inside the park not pinned",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 2.9 km (medium confidence). Centroid of OSM way 48947007 tourism=theme_park 'Fairy Park', Ballan Rd, Anakie; elf's spot inside the park not pinned",
+   "source": "https://www.openstreetmap.org/way/48947007",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "3b05401397"
+   },
+   "set": {
+    "lat": -12.45991,
+    "lng": 130.84641,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/372318981",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Photon/OSM venue: Ramada Suites Zen Quarter Darwin building (way 372318981), Carey St; frogs stand outside per catalog",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 2.5 km (medium confidence). Photon/OSM venue: Ramada Suites Zen Quarter Darwin building (way 372318981), Carey St; frogs stand outside per catalog",
+   "source": "https://www.openstreetmap.org/way/372318981",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "dd942e7a0d"
+   },
+   "set": {
+    "lat": -37.712751,
+    "lng": 145.387079,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/4564648847",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "high",
+     "why": "OSM building node 4564648847 at 681 Maroondah Hwy, Coldstream (Adams Farm); address in catalog notes and MelbournePlaygrounds",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 2.4 km (high confidence). OSM building node 4564648847 at 681 Maroondah Hwy, Coldstream (Adams Farm); address in catalog notes and MelbournePlaygrounds",
+   "source": "https://www.openstreetmap.org/node/4564648847",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "9a0290135f"
+   },
+   "set": {
+    "lat": -35.33636,
+    "lng": 146.27101,
+    "precision": "exact-verified",
+    "coordSource": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/not-so-itsy-spider-sculpture",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "NSW Gov attraction page Not So Itsy Spider Sculpture map marker; Land of the Bigs map pin -35.3364,146.2688 puts it at end of main street beside a small lake",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 2.2 km (medium confidence). NSW Gov attraction page Not So Itsy Spider Sculpture map marker; Land of the Bigs map pin -35.3364,146.2688 puts it at end of main street beside a small lake",
+   "source": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/not-so-itsy-spider-sculpture",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "b1c27a3b6b"
+   },
+   "set": {
+    "lat": -38.187657,
+    "lng": 144.326119,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/31148850",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "OSM way 31148850 'Belmont Bowls Club' (Arbour Grove, Belmont) centroid; ball position within club grounds not pinned",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 2.1 km (medium confidence). OSM way 31148850 'Belmont Bowls Club' (Arbour Grove, Belmont) centroid; ball position within club grounds not pinned",
+   "source": "https://www.openstreetmap.org/way/31148850",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "ea91446d6b"
+   },
+   "set": {
+    "lat": -34.34769,
+    "lng": 146.04566,
+    "precision": "exact-verified",
+    "coordSource": "https://www.visitnsw.com/destinations/country-nsw/riverina/griffith/food-and-drink/mcwilliams-wines-hanwood-estate",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Visit NSW McWilliams Wines Hanwood Estate directions point, Jack McWilliam Rd Hanwood; McWilliams own site confirms the cellar door is the barrel at that road",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 2.0 km (medium confidence). Visit NSW McWilliams Wines Hanwood Estate directions point, Jack McWilliam Rd Hanwood; McWilliams own site confirms the cellar door is the barrel at that road",
+   "source": "https://www.visitnsw.com/destinations/country-nsw/riverina/griffith/food-and-drink/mcwilliams-wines-hanwood-estate",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "ec88e7a900"
+   },
+   "set": {
+    "lat": -36.466445,
+    "lng": 147.012823,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/564917912",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Input note: Dederang Hotel, 4326 Kiewa Valley Hwy; OSM pub way 564917912 Dederang Hotel via Photon",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 1.9 km (medium confidence). Input note: Dederang Hotel, 4326 Kiewa Valley Hwy; OSM pub way 564917912 Dederang Hotel via Photon",
+   "source": "https://www.openstreetmap.org/way/564917912",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "d3027df357"
+   },
+   "set": {
+    "lat": -37.510158,
+    "lng": 145.748761,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/729878604",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "OSM way 729878604 leisure=playground in Gallipolli Park, Marysville; MelbournePlaygrounds says the lizard is at the Gallipoli Park playground",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 1.8 km (medium confidence). OSM way 729878604 leisure=playground in Gallipolli Park, Marysville; MelbournePlaygrounds says the lizard is at the Gallipoli Park playground",
+   "source": "https://www.openstreetmap.org/way/729878604",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "caa43cce36"
+   },
+   "set": {
+    "lat": -28.7496,
+    "lng": 153.5349,
+    "precision": "exact-verified",
+    "coordSource": "https://www.brownsigns.net.au/place/big-things/the-big-knight/",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Brown Signs point for The Big Knight at Macadamia Castle entrance on Hinterland Way; sits on east edge of OSM way 992138929 (Byron Bay Wildlife Sanctuary, 419 Hinterland Way)",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 1.7 km (medium confidence). Brown Signs point for The Big Knight at Macadamia Castle entrance on Hinterland Way; sits on east edge of OSM way 992138929 (Byron Bay Wildlife Sanctuary, 419 Hinterland Way)",
+   "source": "https://www.brownsigns.net.au/place/big-things/the-big-knight/",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "ad715bd34e"
+   },
+   "set": {
+    "lat": -36.51316,
+    "lng": 149.28367,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/960998194",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "high",
+     "why": "Elephant statue George stands beside Nimmitabel Bakery (Wikipedia photo caption; WeekendNotes: 40 Bombala St, full-size elephant beside the bakery); point is OSM node 960998194 Nimmitabel Bakery and Cafe",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 1.5 km (high confidence). Elephant statue George stands beside Nimmitabel Bakery (Wikipedia photo caption; WeekendNotes: 40 Bombala St, full-size elephant beside the bakery); point is OSM node 960998194 Nimmitabel Bakery and Cafe",
+   "source": "https://www.openstreetmap.org/node/960998194",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "8163c28aef"
+   },
+   "set": {
+    "lat": -22.57785,
+    "lng": 148.3623,
+    "precision": "exact-verified",
+    "coordSource": "https://monumentaustralia.org.au/themes/technology/industry/display/91327-belly-dump-truck-and-coal-wagon",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Monument Australia GPS for the belly dump truck and coal wagon monument on Dysart Connection Rd at the northern town entry; Wikipedia Dysart article also puts it at the northern entrance. Old pin ~1.4 km off.",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 1.5 km (medium confidence). Monument Australia GPS for the belly dump truck and coal wagon monument on Dysart Connection Rd at the northern town entry; Wikipedia Dysart article also puts it at the northern entrance. Old pin ~1.4 km off.",
+   "source": "https://monumentaustralia.org.au/themes/technology/industry/display/91327-belly-dump-truck-and-coal-wagon",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "8789060291"
+   },
+   "set": {
+    "lat": -35.982116,
+    "lng": 142.917622,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/6263370091",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "high",
+     "why": "OSM node 6263370091 tourism=attraction 'Birchip Bull', Cumming Avenue; matches WeekendNotes address 26 Cumming Avenue",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 1.4 km (high confidence). OSM node 6263370091 tourism=attraction 'Birchip Bull', Cumming Avenue; matches WeekendNotes address 26 Cumming Avenue",
+   "source": "https://www.openstreetmap.org/node/6263370091",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "57dd06f477"
+   },
+   "set": {
+    "lat": -16.25373,
+    "lng": 133.36963,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/729055630",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Photon/OSM venue: The Daly Waters Pub (way 729055630), Stuart St",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 1.4 km (medium confidence). Photon/OSM venue: The Daly Waters Pub (way 729055630), Stuart St",
+   "source": "https://www.openstreetmap.org/way/729055630",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "853476028b"
+   },
+   "set": {
+    "lat": -23.45763,
+    "lng": 147.72434,
+    "precision": "exact-verified",
+    "coordSource": "https://www.bushtrackerownersgroup.asn.au/places/501936/qld+pats-gems-tourist-fossicking-park",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Ring stands in front of Pat's Gems (catalog note); Pat's Gems Tourist Fossicking Park is 1056 Rubyvale Rd per Queensland.com, with GPS -23.45763,147.724335 from Bushtracker/ExplorOz place listing. Sculpture itself not mapped. Old pin ~1 km off.",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 1.3 km (medium confidence). Ring stands in front of Pat's Gems (catalog note); Pat's Gems Tourist Fossicking Park is 1056 Rubyvale Rd per Queensland.com, with GPS -23.45763,147.724335 from Bushtracker/ExplorOz place listing. Sculpture itself not mapped. Old pin ~1 km off.",
+   "source": "https://www.bushtrackerownersgroup.asn.au/places/501936/qld+pats-gems-tourist-fossicking-park",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "081326f8cd"
+   },
+   "set": {
+    "lat": -41.43218,
+    "lng": 147.13849,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/188162802",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "OSM way 188162802 building=brewery Boags Brewery (block between William St and Shields St); exact spot of the can on the site not found",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 1.2 km (medium confidence). OSM way 188162802 building=brewery Boags Brewery (block between William St and Shields St); exact spot of the can on the site not found",
+   "source": "https://www.openstreetmap.org/way/188162802",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "1f30698d4c"
+   },
+   "set": {
+    "lat": -32.28391,
+    "lng": 150.89214,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/435948022",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Muswellbrook Council parks page puts Larry the Lizard at Highbrook Park Playground, Ironbark Rd; point is OSM way 435948022 Highbrook Park centroid (sculpture not mapped)",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 1.2 km (medium confidence). Muswellbrook Council parks page puts Larry the Lizard at Highbrook Park Playground, Ironbark Rd; point is OSM way 435948022 Highbrook Park centroid (sculpture not mapped)",
+   "source": "https://www.openstreetmap.org/way/435948022",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "fe74d1e262"
+   },
+   "set": {
+    "lat": -42.67408,
+    "lng": 146.79099,
+    "precision": "exact-verified",
+    "coordSource": "https://www.exploroz.com/places/434297/tas+westerway-raspberry-farm",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "ExplorOz place 434297 coordinates for Westerway Raspberry Farm, 1488 Gordon River Rd (sits at the end of OSM Gordon River Rd way 317727573); Land of the Bigs says the raspberry is out the front of the farm",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 1.2 km (medium confidence). ExplorOz place 434297 coordinates for Westerway Raspberry Farm, 1488 Gordon River Rd (sits at the end of OSM Gordon River Rd way 317727573); Land of the Bigs says the raspberry is out the front of the farm",
+   "source": "https://www.exploroz.com/places/434297/tas+westerway-raspberry-farm",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "e1f8c9d0a3"
+   },
+   "set": {
+    "lat": -38.514992,
+    "lng": 145.344963,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/434361659",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "high",
+     "why": "OSM node 434361659 shop=chocolate 'Phillip Island Chocolate Factory', 930 Phillip Island Rd; matches WeekendNotes address",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 1.2 km (high confidence). OSM node 434361659 shop=chocolate 'Phillip Island Chocolate Factory', 930 Phillip Island Rd; matches WeekendNotes address",
+   "source": "https://www.openstreetmap.org/node/434361659",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "447aae1a7e"
+   },
+   "set": {
+    "lat": -35.42217,
+    "lng": 149.09021,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/241379729",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Venue only: OSM way 241379729 Canberra Islamic Centre (Clive Steele Ave, Monash) centroid; sculpture itself not mapped, catalog note says it is at the CIC entrance courtyard",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 1.1 km (medium confidence). Venue only: OSM way 241379729 Canberra Islamic Centre (Clive Steele Ave, Monash) centroid; sculpture itself not mapped, catalog note says it is at the CIC entrance courtyard",
+   "source": "https://www.openstreetmap.org/way/241379729",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "b6e2ca74c3"
+   },
+   "set": {
+    "lat": -35.925132,
+    "lng": 145.478275,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/11464396580",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Input note: at the post office and Mail Box Cafe, 1 Maguire St; OSM node 11464396580 Strathmerton Post Office, Maguire Street",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 1.0 km (medium confidence). Input note: at the post office and Mail Box Cafe, 1 Maguire St; OSM node 11464396580 Strathmerton Post Office, Maguire Street",
+   "source": "https://www.openstreetmap.org/node/11464396580",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "6859d89e8a"
+   },
+   "set": {
+    "lat": -37.82719,
+    "lng": 145.352823,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/44486616",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Input note: SkyHigh Mount Dandenong, downstairs from restaurant in grassed area; OSM restaurant way 44486616 SkyHigh via Photon",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 1.0 km (medium confidence). Input note: SkyHigh Mount Dandenong, downstairs from restaurant in grassed area; OSM restaurant way 44486616 SkyHigh via Photon",
+   "source": "https://www.openstreetmap.org/way/44486616",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "bb95a7c566"
+   },
+   "set": {
+    "lat": -27.46918,
+    "lng": 153.00004,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/relation/16794693",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Racquet stands in front of Frew Park, 315 Milton Rd (Big Things of Oz blog; Aussie Big Things says Frew Park); point is OSM Frew Park relation 16794693 centroid, so may be up to ~150 m off the sculpture on the Milton Rd frontage. Old pin ~1 km off.",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 1.0 km (medium confidence). Racquet stands in front of Frew Park, 315 Milton Rd (Big Things of Oz blog; Aussie Big Things says Frew Park); point is OSM Frew Park relation 16794693 centroid, so may be up to ~150 m off the sculpture on the Milton Rd frontage. Old pin ~1 km off.",
+   "source": "https://www.openstreetmap.org/relation/16794693",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "874f86566b"
+   },
+   "set": {
+    "lat": -35.24574,
+    "lng": 149.06574,
+    "precision": "exact-verified",
+    "coordSource": "https://exploroz.com/places/102931/act+the-giant-mushroom-belconnen",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "ExplorOz place point for The Giant Mushroom at 10 Lathlain St (Belconnen Markets); OSM nodes addressed 10 Lathlain St lie within ~70 m",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 1.0 km (medium confidence). ExplorOz place point for The Giant Mushroom at 10 Lathlain St (Belconnen Markets); OSM nodes addressed 10 Lathlain St lie within ~70 m",
+   "source": "https://exploroz.com/places/102931/act+the-giant-mushroom-belconnen",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "4ffdf2e242"
+   },
+   "set": {
+    "lat": -33.83728,
+    "lng": 117.15979,
+    "precision": "exact-verified",
+    "coordSource": "https://monumentaustralia.org.au/themes/government/federal/display/98977-centenary-of-federation",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "high",
+     "why": "Monument Australia gives -33.83726,117.159789 for the Centenary of Federation wool wagon replica at Albany Hwy and Gordon St; Atlas Obscura Giant Wool Wagon gives -33.837289,117.159788 (132 Albany Hwy)",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 1.0 km (high confidence). Monument Australia gives -33.83726,117.159789 for the Centenary of Federation wool wagon replica at Albany Hwy and Gordon St; Atlas Obscura Giant Wool Wagon gives -33.837289,117.159788 (132 Albany Hwy)",
+   "source": "https://monumentaustralia.org.au/themes/government/federal/display/98977-centenary-of-federation",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "ee8c9b38c3"
+   },
+   "set": {
+    "lat": -37.929423,
+    "lng": 145.233196,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/1076712594",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "OSM way 1076712594 'Quick Stop' shop at 1215 Stud Road, Rowville (fuel station address given in catalog notes)",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.9 km (medium confidence). OSM way 1076712594 'Quick Stop' shop at 1215 Stud Road, Rowville (fuel station address given in catalog notes)",
+   "source": "https://www.openstreetmap.org/way/1076712594",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "a54a70575d"
+   },
+   "set": {
+    "lat": -36.049724,
+    "lng": 146.468727,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/12420753948",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Nominatim geocode of 45 Campbell Street, Rutherglen (catalog address, confirmed by Explore Rutherglen listing); OSM address node 12420753948",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.9 km (medium confidence). Nominatim geocode of 45 Campbell Street, Rutherglen (catalog address, confirmed by Explore Rutherglen listing); OSM address node 12420753948",
+   "source": "https://www.openstreetmap.org/node/12420753948",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "69eb59065b"
+   },
+   "set": {
+    "lat": -26.58063,
+    "lng": 148.78445,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/13086349005",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "OSM node 13086349005 shop=trade \"Banks Bolts\" near Feather St/Raglan St corner; bolt stands in front of this business per Freeway Fasteners blog. Sculpture itself not mapped.",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.9 km (medium confidence). OSM node 13086349005 shop=trade \"Banks Bolts\" near Feather St/Raglan St corner; bolt stands in front of this business per Freeway Fasteners blog. Sculpture itself not mapped.",
+   "source": "https://www.openstreetmap.org/node/13086349005",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "88dfeb572f"
+   },
+   "set": {
+    "lat": -42.97225,
+    "lng": 147.1945,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/669074939",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "OSM way 669074939 amenity=pub Longley International Hotel, 1678 Huon Rd (matches catalog address); axe not mapped separately",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.7 km (medium confidence). OSM way 669074939 amenity=pub Longley International Hotel, 1678 Huon Rd (matches catalog address); axe not mapped separately",
+   "source": "https://www.openstreetmap.org/way/669074939",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "9c2d1b3481"
+   },
+   "set": {
+    "lat": -40.76674,
+    "lng": 145.29863,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/8332920217",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "OSM node 8332920217 Hursey Seafoods, 2 Alexander Tce, Stanley; lobster is on its roof per catalog, and Burnie Council lists a Big Rock Lobster in Stanley",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.7 km (medium confidence). OSM node 8332920217 Hursey Seafoods, 2 Alexander Tce, Stanley; lobster is on its roof per catalog, and Burnie Council lists a Big Rock Lobster in Stanley",
+   "source": "https://www.openstreetmap.org/node/8332920217",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "d643271bc5"
+   },
+   "set": {
+    "lat": -23.46641,
+    "lng": 147.72296,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/1346452404",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Sculpture is in front of the Blue Gem store/van park (catalog note); point is OSM node 1346452404 Blue Gem General Store on Anakie-Sapphire Rd (Blue Gem Tourist Park way 1085232944 adjoins). Sculpture itself not mapped and no second source found. Old pin ~600 m off.",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.6 km (medium confidence). Sculpture is in front of the Blue Gem store/van park (catalog note); point is OSM node 1346452404 Blue Gem General Store on Anakie-Sapphire Rd (Blue Gem Tourist Park way 1085232944 adjoins). Sculpture itself not mapped and no second source found. Old pin ~600 m off.",
+   "source": "https://www.openstreetmap.org/node/1346452404",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "04a4b61bac"
+   },
+   "set": {
+    "lat": -28.0433,
+    "lng": 153.43375,
+    "precision": "exact-verified",
+    "coordSource": "https://www.waymarking.com/waymarks/WM18DGA_Golf_Ball_Mermaid_Beach_Queensland_Australia",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "high",
+     "why": "Waymarking WM18DGA gives the golf ball itself at 2492 Gold Coast Hwy; same address on Queensland.com for Putt Putt Mermaid Beach. Old pin ~560 m off.",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.6 km (high confidence). Waymarking WM18DGA gives the golf ball itself at 2492 Gold Coast Hwy; same address on Queensland.com for Putt Putt Mermaid Beach. Old pin ~560 m off.",
+   "source": "https://www.waymarking.com/waymarks/WM18DGA_Golf_Ball_Mermaid_Beach_Queensland_Australia",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "d8d57e6157"
+   },
+   "set": {
+    "lat": -41.5558,
+    "lng": 146.4006,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/295975559",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "high",
+     "why": "OSM way 295975559 amenity=pub Mole Creek Hotel, 90 Pioneer Dr (matches catalog address); Burnie Council Big Things page also places the tiger at the Mole Creek Hotel",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.6 km (high confidence). OSM way 295975559 amenity=pub Mole Creek Hotel, 90 Pioneer Dr (matches catalog address); Burnie Council Big Things page also places the tiger at the Mole Creek Hotel",
+   "source": "https://www.openstreetmap.org/way/295975559",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "048eca5d03"
+   },
+   "set": {
+    "lat": -34.73649,
+    "lng": 135.86262,
+    "precision": "exact-verified",
+    "coordSource": "https://maps.roadtrippers.com/au/sa/shopping/kuju-aboriginal-arts",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Lizard is outside Kuju Aboriginal Arts, 30 Ravendale Rd (catalog note); Roadtrippers listing for Kuju at that address gives -34.736491,135.862623, which sits beside OSM Ravendale Rd (way 172347552). Kuju itself not in OSM. Old pin ~600 m off.",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.6 km (medium confidence). Lizard is outside Kuju Aboriginal Arts, 30 Ravendale Rd (catalog note); Roadtrippers listing for Kuju at that address gives -34.736491,135.862623, which sits beside OSM Ravendale Rd (way 172347552). Kuju itself not in OSM. Old pin ~600 m off.",
+   "source": "https://maps.roadtrippers.com/au/sa/shopping/kuju-aboriginal-arts",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "0412e6047c"
+   },
+   "set": {
+    "lat": -34.1354,
+    "lng": 142.15757,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/544637168",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Venue only: OSM way 544637168 craft=winery Stanley Wines, Silver City Hwy Mourquong (via Photon); AGFG gives Stanley Winery at Silver City Hwy Buronga; Pedestrian says the cask was at the BRL Stanley Winery",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.6 km (medium confidence). Venue only: OSM way 544637168 craft=winery Stanley Wines, Silver City Hwy Mourquong (via Photon); AGFG gives Stanley Winery at Silver City Hwy Buronga; Pedestrian says the cask was at the BRL Stanley Winery",
+   "source": "https://www.openstreetmap.org/way/544637168",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "1167c79c45"
+   },
+   "set": {
+    "lat": -37.947806,
+    "lng": 145.129518,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/12419405688",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "high",
+     "why": "Nominatim geocode of 619 Heatherton Rd, Clayton South (Spring Valley Golf Club); address given by WeekendNotes and MelbournePlaygrounds; OSM address node 12419405688",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.6 km (high confidence). Nominatim geocode of 619 Heatherton Rd, Clayton South (Spring Valley Golf Club); address given by WeekendNotes and MelbournePlaygrounds; OSM address node 12419405688",
+   "source": "https://www.openstreetmap.org/node/12419405688",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "7e3f818e74"
+   },
+   "set": {
+    "lat": -42.98882,
+    "lng": 147.28998,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/245426605",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "OSM way 245426605 shop=doityourself Clennetts Mitre 10, 10 Huntingfield Ave (matches catalog address); pitchfork not mapped separately",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.6 km (medium confidence). OSM way 245426605 shop=doityourself Clennetts Mitre 10, 10 Huntingfield Ave (matches catalog address); pitchfork not mapped separately",
+   "source": "https://www.openstreetmap.org/way/245426605",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "691dc12f10"
+   },
+   "set": {
+    "lat": -36.25475,
+    "lng": 144.94817,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/144060779",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Listed at corner of Henderson and Finlay Streets; point = intersection of OSM Henderson Road (way 144060779, lng 144.94817) and Finlay Road (ways 144060778/144060780, lat -36.25475)",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.6 km (medium confidence). Listed at corner of Henderson and Finlay Streets; point = intersection of OSM Henderson Road (way 144060779, lng 144.94817) and Finlay Road (ways 144060778/144060780, lat -36.25475)",
+   "source": "https://www.openstreetmap.org/way/144060779",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "5f6dc8dc80"
+   },
+   "set": {
+    "lat": -33.78859,
+    "lng": 115.97637,
+    "precision": "exact-verified",
+    "coordSource": "https://southernforestsandvalleys.com/operator/the-old-cheese-factory/",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Coordinate from the catalog location field; Nominatim reverse puts it at the start of Blackwood River Dr (OSM way 31706367), matching The Old Cheese Factory address 2 Blackwood River Dr per Southern Forests and Valleys tourism",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.5 km (medium confidence). Coordinate from the catalog location field; Nominatim reverse puts it at the start of Blackwood River Dr (OSM way 31706367), matching The Old Cheese Factory address 2 Blackwood River Dr per Southern Forests and Valleys tourism",
+   "source": "https://southernforestsandvalleys.com/operator/the-old-cheese-factory/",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "4dc957108c"
+   },
+   "set": {
+    "lat": -43.01856,
+    "lng": 147.91963,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/4606989589",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "OSM node 4606989589 amenity=cafe Blue Seal Cafe on Arthur Hwy, Eaglehawk Neck; seal is on its awning per catalog",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.5 km (medium confidence). OSM node 4606989589 amenity=cafe Blue Seal Cafe on Arthur Hwy, Eaglehawk Neck; seal is on its awning per catalog",
+   "source": "https://www.openstreetmap.org/node/4606989589",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "b19d026f0e"
+   },
+   "set": {
+    "lat": -27.33315,
+    "lng": 153.05957,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/6213069360",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "high",
+     "why": "Boot is at The Car Mine car yard (Brown Signs); its address 166 Braun St, Deagon (Birdeye) geocodes to OSM address node 6213069360, ~15 m from the Brown Signs point -27.3332,153.0594. Old pin ~550 m off.",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.5 km (high confidence). Boot is at The Car Mine car yard (Brown Signs); its address 166 Braun St, Deagon (Birdeye) geocodes to OSM address node 6213069360, ~15 m from the Brown Signs point -27.3332,153.0594. Old pin ~550 m off.",
+   "source": "https://www.openstreetmap.org/node/6213069360",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "071adf8cd9"
+   },
+   "set": {
+    "lat": -34.77069,
+    "lng": 117.70617,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/252425398",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "high",
+     "why": "OSM way 252425398 \"Narrikup Cricket Club\" (small building, Hannan Way); Brown Signs gives -34.7706,117.7062 for the bat at the cricket ground; Albany Advertiser confirms bat is at Narrikup Cricket Club",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.5 km (high confidence). OSM way 252425398 \"Narrikup Cricket Club\" (small building, Hannan Way); Brown Signs gives -34.7706,117.7062 for the bat at the cricket ground; Albany Advertiser confirms bat is at Narrikup Cricket Club",
+   "source": "https://www.openstreetmap.org/way/252425398",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "1e8630c4c4"
+   },
+   "set": {
+    "lat": -41.22002,
+    "lng": 146.3462,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/929947392",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "high",
+     "why": "OSM way 929947392 shop=bakery Spreyton Bakery (73-77 Mersey Main Rd); apple is on the bakery roof per Land of the Bigs",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.5 km (high confidence). OSM way 929947392 shop=bakery Spreyton Bakery (73-77 Mersey Main Rd); apple is on the bakery roof per Land of the Bigs",
+   "source": "https://www.openstreetmap.org/way/929947392",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "2b8dac9e3f"
+   },
+   "set": {
+    "lat": -29.68888,
+    "lng": 115.8848,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/29378826",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "australianpublictart.com (The Grain Man / BIG Farmer) puts it at the corner of Midlands Rd and Macpherson St; corner taken from OSM where Macpherson St way 29378826 meets the primary road (Yarra St way 28824405)",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.5 km (medium confidence). australianpublictart.com (The Grain Man / BIG Farmer) puts it at the corner of Midlands Rd and Macpherson St; corner taken from OSM where Macpherson St way 29378826 meets the primary road (Yarra St way 28824405)",
+   "source": "https://www.openstreetmap.org/way/29378826",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "7ab62374c0"
+   },
+   "set": {
+    "lat": -27.97029,
+    "lng": 153.41757,
+    "precision": "exact-verified",
+    "coordSource": "https://landofthebigs.com/maddie-and-mike-southport-qld/",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Land of the Bigs post embeds a map pin labelled Maddie and Mike at this point, on a knoll in Broadwater Parklands (matches catalog note). Not in OSM by name.",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.5 km (medium confidence). Land of the Bigs post embeds a map pin labelled Maddie and Mike at this point, on a knoll in Broadwater Parklands (matches catalog note). Not in OSM by name.",
+   "source": "https://landofthebigs.com/maddie-and-mike-southport-qld/",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "da8606936a"
+   },
+   "set": {
+    "lat": -36.198907,
+    "lng": 145.06574,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/12415474422",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Nominatim geocode of 6448 Murray Valley Hwy, Wyuna (address from Land of the Bigs); OSM address node 12415474422",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.5 km (medium confidence). Nominatim geocode of 6448 Murray Valley Hwy, Wyuna (address from Land of the Bigs); OSM address node 12415474422",
+   "source": "https://www.openstreetmap.org/node/12415474422",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "c8fb8ef574"
+   },
+   "set": {
+    "lat": -38.313344,
+    "lng": 146.419851,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/489385568",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "high",
+     "why": "OSM node 489385568 historic=monument 'Giant Cigar', Monash Way, Churchill; Land of the Bigs map pin ~190 m away at the shops",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.5 km (high confidence). OSM node 489385568 historic=monument 'Giant Cigar', Monash Way, Churchill; Land of the Bigs map pin ~190 m away at the shops",
+   "source": "https://www.openstreetmap.org/node/489385568",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "6ecb0fd3f3"
+   },
+   "set": {
+    "lat": -37.810301,
+    "lng": 144.962947,
+    "precision": "exact-verified",
+    "coordSource": "https://en.wikipedia.org/wiki/Coop%27s_Shot_Tower",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Wikipedia coordinates of Coop's Shot Tower; the watch hangs in the Melbourne Central atrium beside the tower (catalog note; MelbournePlaygrounds: Melbourne Central, 211 La Trobe St)",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.4 km (medium confidence). Wikipedia coordinates of Coop's Shot Tower; the watch hangs in the Melbourne Central atrium beside the tower (catalog note; MelbournePlaygrounds: Melbourne Central, 211 La Trobe St)",
+   "source": "https://en.wikipedia.org/wiki/Coop%27s_Shot_Tower",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "5f1b90cd92"
+   },
+   "set": {
+    "lat": -31.92602,
+    "lng": 133.00947,
+    "precision": "exact-verified",
+    "coordSource": "https://atlasobscura.com/places/penong-windmill-museum",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "high",
+     "why": "Big Comet windmill stands at the Penong Windmill Museum, West Terrace; Atlas Obscura gives -31.926022,133.009466 and ExplorOz -31.92614,133.009293 (~20 m apart). Old pin ~420 m off.",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.4 km (high confidence). Big Comet windmill stands at the Penong Windmill Museum, West Terrace; Atlas Obscura gives -31.926022,133.009466 and ExplorOz -31.92614,133.009293 (~20 m apart). Old pin ~420 m off.",
+   "source": "https://atlasobscura.com/places/penong-windmill-museum",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "d0177e4e0f"
+   },
+   "set": {
+    "lat": -34.873545,
+    "lng": 138.512194,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/2504450294",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Both catalog clues agree: Hahndorf Gourmet is at 100 Tapleys Hill Rd, Royal Park (Cylex: -34.873843,138.512327); point is OSM butcher node 2504450294 on Tapleys Hill Rd, Royal Park, ~35 m away.",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.4 km (medium confidence). Both catalog clues agree: Hahndorf Gourmet is at 100 Tapleys Hill Rd, Royal Park (Cylex: -34.873843,138.512327); point is OSM butcher node 2504450294 on Tapleys Hill Rd, Royal Park, ~35 m away.",
+   "source": "https://www.openstreetmap.org/node/2504450294",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "8c0c452ade"
+   },
+   "set": {
+    "lat": -35.68517,
+    "lng": 139.33916,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/1811186650",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "OSM venue node (Meningie Lions Jubilee Park, Pelican Path) found via Photon; sculpture itself not mapped",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.4 km (medium confidence). OSM venue node (Meningie Lions Jubilee Park, Pelican Path) found via Photon; sculpture itself not mapped",
+   "source": "https://www.openstreetmap.org/node/1811186650",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "0c1d9378f5"
+   },
+   "set": {
+    "lat": -34.13795,
+    "lng": 142.15927,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/687873517",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "high",
+     "why": "OSM way 687873517 building Orange World, 93 Link Rd Mourquong (via Photon); matches catalog address 93 Link Rd; Wikipedia Mourquong confirms Orange World is in Mourquong",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.3 km (high confidence). OSM way 687873517 building Orange World, 93 Link Rd Mourquong (via Photon); matches catalog address 93 Link Rd; Wikipedia Mourquong confirms Orange World is in Mourquong",
+   "source": "https://www.openstreetmap.org/way/687873517",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "2219a4d693"
+   },
+   "set": {
+    "lat": -37.03621,
+    "lng": 141.293778,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/503902214",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Centroid of OSM way 503902214 leisure=park 'Lions Park', Edenhope (catalog notes: located at Lions Park)",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.3 km (medium confidence). Centroid of OSM way 503902214 leisure=park 'Lions Park', Edenhope (catalog notes: located at Lions Park)",
+   "source": "https://www.openstreetmap.org/way/503902214",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "037f508fdc"
+   },
+   "set": {
+    "lat": -33.58123,
+    "lng": 120.04976,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/1527745431",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "OSM way 1527745431 shop=confectionery Yummylicious Candy Shack, Morgans St, Ravensthorpe (matches catalog venue); lollipop not mapped separately",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.3 km (medium confidence). OSM way 1527745431 shop=confectionery Yummylicious Candy Shack, Morgans St, Ravensthorpe (matches catalog venue); lollipop not mapped separately",
+   "source": "https://www.openstreetmap.org/way/1527745431",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "e5cd2fcd88"
+   },
+   "set": {
+    "lat": -14.46354,
+    "lng": 132.26511,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/3737820461",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Photon/OSM venue: Tackle World (node 3737820461) on Giles St, catalog says barramundi sits atop Rod and Rifle Tackleworld",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.3 km (medium confidence). Photon/OSM venue: Tackle World (node 3737820461) on Giles St, catalog says barramundi sits atop Rod and Rifle Tackleworld",
+   "source": "https://www.openstreetmap.org/node/3737820461",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "87d925399e"
+   },
+   "set": {
+    "lat": -38.212474,
+    "lng": 145.377795,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/12420372601",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Nominatim geocode of 80-88 South Gippsland Hwy, Tooradin (address in catalog notes); fish is by the footbridge over Sawtells Inlet nearby",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.2 km (medium confidence). Nominatim geocode of 80-88 South Gippsland Hwy, Tooradin (address in catalog notes); fish is by the footbridge over Sawtells Inlet nearby",
+   "source": "https://www.openstreetmap.org/node/12420372601",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "95cc955ffa"
+   },
+   "set": {
+    "lat": -15.574199,
+    "lng": 133.214692,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/2584030146",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "high",
+     "why": "OSM node 2584030146 'Larrimah Hotel', 8 Mahony St, Larrimah; Brown Signs places the Big Stubby outside the hotel at -15.5743,133.2151 (~45 m).",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.2 km (high confidence). OSM node 2584030146 'Larrimah Hotel', 8 Mahony St, Larrimah; Brown Signs places the Big Stubby outside the hotel at -15.5743,133.2151 (~45 m).",
+   "source": "https://www.openstreetmap.org/node/2584030146",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "dc8d692f7b"
+   },
+   "set": {
+    "lat": -37.565267,
+    "lng": 149.153083,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/221689365",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Input note: Cann River Community and Information Centre, 13 Princes Hwy; OSM building way 221689365 (Information Centre, Princes Hwy) via Photon",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.2 km (medium confidence). Input note: Cann River Community and Information Centre, 13 Princes Hwy; OSM building way 221689365 (Information Centre, Princes Hwy) via Photon",
+   "source": "https://www.openstreetmap.org/way/221689365",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "7e1a69d074"
+   },
+   "set": {
+    "lat": -23.22627,
+    "lng": 150.79264,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/10572004691",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Wikipedia (Kinka Beach article) places the Big Whale at 1059 Scenic Hwy (former Coral Life Marine Park); geocoded via Nominatim to OSM address node 10572004691 (1059 Yeppoon-Emu Park Rd). Old pin ~140 m off.",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.1 km (medium confidence). Wikipedia (Kinka Beach article) places the Big Whale at 1059 Scenic Hwy (former Coral Life Marine Park); geocoded via Nominatim to OSM address node 10572004691 (1059 Yeppoon-Emu Park Rd). Old pin ~140 m off.",
+   "source": "https://www.openstreetmap.org/node/10572004691",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "1bbb928a58"
+   },
+   "set": {
+    "lat": -24.47118,
+    "lng": 150.1286,
+    "precision": "exact-verified",
+    "coordSource": "https://monumentaustralia.org.au/themes/culture/animals/display/90471-banana",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "high",
+     "why": "Monument Australia GPS for the Banana memorial statue at Leichhardt/Dawson Hwy junction; Atlas Obscura gives -24.471448,150.128306 (~40 m away). Current pin confirmed within 100 m.",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.1 km (high confidence). Monument Australia GPS for the Banana memorial statue at Leichhardt/Dawson Hwy junction; Atlas Obscura gives -24.471448,150.128306 (~40 m away). Current pin confirmed within 100 m.",
+   "source": "https://monumentaustralia.org.au/themes/culture/animals/display/90471-banana",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "a7eb0411d1"
+   },
+   "set": {
+    "lat": -32.26646,
+    "lng": 150.88908,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/way/396508572",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "medium",
+     "why": "Land of the Bigs puts the Big Magpie in Simpson Park; point is OSM way 396508572 Simpson Park centroid (statue not mapped); old pin ~110 m away",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.1 km (medium confidence). Land of the Bigs puts the Big Magpie in Simpson Park; point is OSM way 396508572 Simpson Park centroid (statue not mapped); old pin ~110 m away",
+   "source": "https://www.openstreetmap.org/way/396508572",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "fd5deb85c6"
+   },
+   "set": {
+    "lat": -17.2032,
+    "lng": 145.4759,
+    "precision": "exact-verified",
+    "coordSource": "https://www.brownsigns.net.au/big-things/the-big-peanut-tolga/",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "low",
+     "why": "Brown Signs pin for the Big Peanut (former Peanut Place) at -17.2032,145.4759 (4-decimal precision), which falls on the Kennedy Hwy in Tolga per Nominatim reverse geocode.",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 1228.3 km (low confidence). Brown Signs pin for the Big Peanut (former Peanut Place) at -17.2032,145.4759 (4-decimal precision), which falls on the Kennedy Hwy in Tolga per Nominatim reverse geocode.",
+   "source": "https://www.brownsigns.net.au/big-things/the-big-peanut-tolga/",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "b1a286e38f"
+   },
+   "set": {
+    "lat": -27.573977,
+    "lng": 153.025463,
+    "precision": "exact-verified",
+    "coordSource": "https://nominatim.openstreetmap.org/search?q=1102+Beaudesert+Road,+Acacia+Ridge&format=jsonv2",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "low",
+     "why": "Nominatim geocode of 1102 Beaudesert Road, Acacia Ridge (commercial building OSM way 1154885245), the address in the catalog notes / Wikipedia row.",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 151.4 km (low confidence). Nominatim geocode of 1102 Beaudesert Road, Acacia Ridge (commercial building OSM way 1154885245), the address in the catalog notes / Wikipedia row.",
+   "source": "https://nominatim.openstreetmap.org/search?q=1102+Beaudesert+Road,+Acacia+Ridge&format=jsonv2",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "00516d2bab"
+   },
+   "set": {
+    "lat": -37.895474,
+    "lng": 145.300658,
+    "coordSource": "https://www.openstreetmap.org/way/28118855"
+   },
+   "why": "Pin moved 49.8 km (low confidence). Centroid of OSM way 28118855 'Kings Park', Upper Ferntree Gully (the reserve named in the catalog); chess piece is said to be next to the main oval but no source pins it.",
+   "source": "https://www.openstreetmap.org/way/28118855",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "4075c50ebe"
+   },
+   "set": {
+    "lat": -35.316884,
+    "lng": 138.566924,
+    "coordSource": "https://www.brownsigns.net.au/place/big-things/the-big-cherries/"
+   },
+   "why": "Pin moved 43.4 km (low confidence). Brown Signs map pin -35.317,138.567 (3-decimal) snapped to Pages Flat Road via Nominatim reverse geocode; Fleurieu Cherries is at 159 Pages Flat Rd (Play and Go) with the giant cherries at the entrance, but the house number does not geocode.",
+   "source": "https://www.brownsigns.net.au/place/big-things/the-big-cherries/",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "9e0507169a"
+   },
+   "set": {
+    "lat": -41.23604,
+    "lng": 146.41488,
+    "coordSource": "https://www.openstreetmap.org/way/37660418"
+   },
+   "why": "Pin moved 28.0 km (low confidence). Former Cherry Shed site is 243 Gilbert St, Latrobe (realcommercial sale listing); Nominatim only resolves the Gilbert St segment near the Bass Hwy, used as approximate spot",
+   "source": "https://www.openstreetmap.org/way/37660418",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "cbcc30c0e4"
+   },
+   "set": {
+    "lat": -31.83557,
+    "lng": 132.80136,
+    "coordSource": "https://maps.roadtrippers.com/au/sa/attractions/scotdesco-aboriginal-community"
+   },
+   "why": "Pin moved 11.9 km (low confidence). Roadtrippers listing for Scotdesco Aboriginal Community (mentions the big wombat sculpture) gives -31.835566,132.801361 on the Eyre Hwy; OSM place node 2748980246 for the community is at -31.832,132.77092. Exact sculpture spot not found. Old pin (Bookabie locality centre) ~12 km off.",
+   "source": "https://maps.roadtrippers.com/au/sa/attractions/scotdesco-aboriginal-community",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "762f0159b1"
+   },
+   "set": {
+    "lat": -21.16798,
+    "lng": 148.50628,
+    "coordSource": "https://www.komoot.com/highlight/6734221"
+   },
+   "why": "Pin moved 2.9 km (low confidence). Atlas Obscura says the Big Platypus (Pindi, built 2021) is at Broken River in Eungella NP, linked to the Broken River Information Centre; exact spot not found, so point is the Broken River platypus viewing platform (Komoot) as the approximate area. Old pin ~2.5 km off.",
+   "source": "https://www.komoot.com/highlight/6734221",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "5bf5827fae"
+   },
+   "set": {
+    "lat": -37.817805,
+    "lng": 144.812091,
+    "coordSource": "https://www.openstreetmap.org/way/933797596"
+   },
+   "why": "Pin moved 2.7 km (low confidence). Address 18-20 Plummer Road, Laverton North (from WeekendNotes, found earlier) geocoded with Photon to OSM landuse parcel way 933797596 (addr 18 Plummer Rd); parcel centroid",
+   "source": "https://www.openstreetmap.org/way/933797596",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "f34e5a2285"
+   },
+   "set": {
+    "lat": -27.5663,
+    "lng": 152.4499,
+    "coordSource": "https://www.brownsigns.net.au/place/big-things/the-big-red-elephant/"
+   },
+   "why": "Pin moved 2.6 km (low confidence). Brown Signs page for The Big Red Elephant gives -27.5663,152.4499, which falls on the Warrego Hwy (OSM way 94709165, Plainland/Hatton Vale); 4138 Warrego Hwy could not be geocoded to a house in Nominatim. Single source, 4-decimal precision. Old pin ~2.6 km off.",
+   "source": "https://www.brownsigns.net.au/place/big-things/the-big-red-elephant/",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "f425ad129e"
+   },
+   "set": {
+    "lat": -34.41212,
+    "lng": 119.3798,
+    "coordSource": "https://www.openstreetmap.org/way/977568238"
+   },
+   "why": "Pin moved 2.0 km (low confidence). OSM way 977568238 highway=path Snail Trail centroid; GS Weekender says the 2.6 m concrete snail is about halfway along the 3.5 km trail between town and the caravan park, on a high point",
+   "source": "https://www.openstreetmap.org/way/977568238",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "10b894f90a"
+   },
+   "set": {
+    "lat": -41.52835,
+    "lng": 146.83591,
+    "coordSource": "https://www.openstreetmap.org/way/106615895"
+   },
+   "why": "Pin moved 1.8 km (low confidence). Catalog says the wickets stand at the front of the local cricket ground; OSM way 106615895 Westbury Recreation Ground centroid used (wickets themselves not mapped, exact gate unknown)",
+   "source": "https://www.openstreetmap.org/way/106615895",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "c755dae57d"
+   },
+   "set": {
+    "lat": -33.779,
+    "lng": 138.216,
+    "coordSource": "https://www.weekendnotes.com/the-big-blade-snowtown/"
+   },
+   "why": "Pin moved 1.6 km (low confidence). WeekendNotes puts the Big Blade at the northern end of Railway Tce East (main street) by a picnic area/toilets, opposite the Soldiers Memorial Hall; point is the north-east end of OSM way 24800599 Railway Tce East (from its extent), so approximate. Old pin ~1.6 km off.",
+   "source": "https://www.weekendnotes.com/the-big-blade-snowtown/",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "79e668a484"
+   },
+   "set": {
+    "lat": -41.20129,
+    "lng": 146.81545,
+    "coordSource": "https://www.openstreetmap.org/way/28949919"
+   },
+   "why": "Pin moved 1.3 km (low confidence). Catalog says West St; OSM way 28949919 West Street (240 m long, beside Beaconsfield Mine & Heritage Centre) midpoint used; flywheel itself not mapped",
+   "source": "https://www.openstreetmap.org/way/28949919",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "14c85f4617"
+   },
+   "set": {
+    "lat": -28.75031,
+    "lng": 153.53317,
+    "coordSource": "https://www.openstreetmap.org/way/992138929"
+   },
+   "why": "Pin moved 1.3 km (low confidence). Best venue only: Macadamia Castle site, now OSM way 992138929 Byron Bay Wildlife Sanctuary, 419 Hinterland Way Knockrow; no source found describing a big macadamia sculpture here",
+   "source": "https://www.openstreetmap.org/way/992138929",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "2b958f507b"
+   },
+   "set": {
+    "lat": -35.65451,
+    "lng": 137.6224,
+    "coordSource": "https://www.openstreetmap.org/way/1092405527"
+   },
+   "why": "Pin moved 1.1 km (low confidence). No source tying the Big Bee to a spot was found (web search budget ran out); point is OSM way 1092405527 \"Kangaroo Island Ligurian Bee Co\" on Playford Hwy, Kingscote, the likeliest host venue (bee business on the edge of Kingscote). Unconfirmed. Old pin ~1 km off.",
+   "source": "https://www.openstreetmap.org/way/1092405527",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "8740aa76a2"
+   },
+   "set": {
+    "lat": -35.073111,
+    "lng": 142.321756,
+    "coordSource": "https://www.openstreetmap.org/way/560009463"
+   },
+   "why": "Pin moved 0.9 km (low confidence). Centroid of OSM way 560009463 'Blackburn Park', Ouyen (MelbournePlaygrounds and WeekendNotes: Blackburn Park, 6 Calder Hwy); exact spot of root in park not found",
+   "source": "https://www.openstreetmap.org/way/560009463",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "aa6c65da37"
+   },
+   "set": {
+    "lat": -36.80653,
+    "lng": 144.363485,
+    "coordSource": "https://www.openstreetmap.org/way/415706962"
+   },
+   "why": "Pin moved 0.8 km (low confidence). Centroid of OSM way 415706962 Kiwarra Court, Imagine Estate, Strathfieldsaye; sculpture is at its corner with Swanson Blvd (catalog notes), exact corner not confirmed",
+   "source": "https://www.openstreetmap.org/way/415706962",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "5609af6b17"
+   },
+   "set": {
+    "lat": -36.752638,
+    "lng": 145.573978,
+    "coordSource": "https://www.strathbogie.vic.gov.au/?p=12875"
+   },
+   "why": "Pin moved 0.7 km (low confidence). Strathbogie council: Seven Creeks Park, Kirkland Ave end; point = OSM Seven Creeks Park BBQ node 2902922923 at the west (Kirkland Ave) end of park way 286613238",
+   "source": "https://www.strathbogie.vic.gov.au/?p=12875",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "422a1c9648"
+   },
+   "set": {
+    "lat": -32.77329,
+    "lng": 151.28848,
+    "precision": "exact-verified",
+    "coordSource": "https://landofthebigs.com/?p=1484",
+    "coordMatch": {
+     "kind": "researched",
+     "confidence": "low",
+     "why": "Land of the Bigs Google Maps embed for the Big Wine Bottle at Hunter Valley Gardens (-32.77329,151.28848), in the Gardens' village/shops area off Broke Rd, ~650 m W of the park centroid.",
+     "osmName": null
+    }
+   },
+   "why": "Pin moved 0.6 km (low confidence). Land of the Bigs Google Maps embed for the Big Wine Bottle at Hunter Valley Gardens (-32.77329,151.28848), in the Gardens' village/shops area off Broke Rd, ~650 m W of the park centroid.",
+   "source": "https://landofthebigs.com/?p=1484",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "6280866825"
+   },
+   "set": {
+    "lat": -31.43499,
+    "lng": 152.90512,
+    "coordSource": "https://landofthebigs.com/?p=3704"
+   },
+   "why": "Pin moved 0.5 km (low confidence). Park-level only: Land of the Bigs places the Big Water Dragon in Kooloonbung Creek Nature Park near the mangrove boardwalk; point is that page map centre for the park",
+   "source": "https://landofthebigs.com/?p=3704",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "d6279402ce"
+   },
+   "set": {
+    "lat": -28.86401,
+    "lng": 153.53587,
+    "coordSource": "https://landofthebigs.com/big-pineapple-ballina-nsw/"
+   },
+   "why": "Pin moved 0.3 km (low confidence). Land of the Bigs: pineapple sits in a corner of a BP service station in West Ballina near the Big Prawn; catalog says across the road from the Prawn; the only servo across River St from the Prawn in OSM is way 1553578186 Shell, 484 River St",
+   "source": "https://landofthebigs.com/big-pineapple-ballina-nsw/",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "32f31223db"
+   },
+   "set": {
+    "lat": -29.25097,
+    "lng": 114.93709,
+    "coordSource": "https://www.openstreetmap.org/way/5135997"
+   },
+   "why": "Pin moved 0.3 km (low confidence). australianpublictart.com gives Crn Brand Hwy & Moreton Tce; point is the east end of OSM Moreton Terrace way 5135997 where it meets the Brand Hwy (way 972793694 ends ~100 m north); which corner the crayfish stands on is unknown",
+   "source": "https://www.openstreetmap.org/way/5135997",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "28ba7f23e4"
+   },
+   "set": {
+    "lat": -41.44021,
+    "lng": 147.14242,
+    "coordSource": "https://www.openstreetmap.org/way/184704509"
+   },
+   "why": "Pin moved 0.3 km (low confidence). Business address 60 Frederick St, Launceston confirmed by Yellow Pages; house number not in OSM, so Nominatim returned a Frederick St segment (way 184704509) centroid",
+   "source": "https://www.openstreetmap.org/way/184704509",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "a3f4e05101"
+   },
+   "set": {
+    "lat": -32.17994,
+    "lng": 152.50912,
+    "coordSource": "https://www.midcoast.nsw.gov.au/Services/Facilities-and-venues/Find-a-Facility/Outdoor-Facilities/Gregory-Reserve-and-Pelican-Boardwalk"
+   },
+   "why": "Pin moved 0.2 km (low confidence). MidCoast Council: turtle sculpture is at Gregory Reserve and Pelican Boardwalk, behind the Wharf St shops (Lot 441 Memorial Dr); point is OSM Wharf Street way 44350367 via Photon, as reserve not named in OSM",
+   "source": "https://www.midcoast.nsw.gov.au/Services/Facilities-and-venues/Find-a-Facility/Outdoor-Facilities/Gregory-Reserve-and-Pelican-Boardwalk",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "0a7332142a"
+   },
+   "set": {
+    "lat": -25.42088,
+    "lng": 142.65301,
+    "coordSource": "https://www.openstreetmap.org/way/62789576"
+   },
+   "why": "Pin moved 0.1 km (low confidence). Catalog says unveiled on Albert St (main street) in Windorah; exact spot not found, so point is the centroid of OSM way 62789576 Albert St (main-street segment). Mirage News confirms a Big Yabby at Windorah (Barcoo Shire). Old pin ~140 m away on the same street.",
+   "source": "https://www.openstreetmap.org/way/62789576",
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "6bea0e11ee"
+   },
+   "set": {
+    "lat": -12.3714,
+    "lng": 130.88715,
+    "coordSource": "https://www.openstreetmap.org/way/980835447"
+   },
+   "why": "Pin moved 0.1 km (low confidence). Photon/OSM: Wanguri Primary school grounds (way 980835447); preschool itself not mapped, assumed on or beside this campus",
+   "source": "https://www.openstreetmap.org/way/980835447",
+   "silent": true
+  },
+  {
+   "match": {
     "id": "126cfe6966"
    },
    "set": {
