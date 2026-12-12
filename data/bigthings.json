@@ -26,11 +26,11 @@
    }
   ],
   "stats": {
-   "total": 481,
-   "mapped": 481,
-   "exact": 322,
+   "total": 482,
+   "mapped": 482,
+   "exact": 323,
    "byPrecision": {
-    "exact-verified": 190,
+    "exact-verified": 191,
     "town": 159,
     "exact-osm": 80,
     "exact-article": 21,
@@ -39,7 +39,7 @@
    },
    "byState": {
     "ACT": 12,
-    "NSW": 140,
+    "NSW": 141,
     "NT": 24,
     "QLD": 116,
     "SA": 43,
@@ -52,7 +52,7 @@
     "food-and-drink": 35,
     "people-and-culture": 51,
     "fauna": 152,
-    "sport-and-leisure": 22,
+    "sport-and-leisure": 23,
     "sculpture": 7,
     "oddity": 66,
     "seafood": 39,
@@ -60,7 +60,7 @@
     "machinery-and-transport": 20
    },
    "byStatus": {
-    "standing": 439,
+    "standing": 440,
     "demolished": 11,
     "relocated": 13,
     "unverified": 1,
@@ -71,13 +71,13 @@
     "revival (2000s–2014)": 45,
     "late century (1985–1999)": 46,
     "unknown": 299,
-    "modern (2015+)": 42,
+    "modern (2015+)": 43,
     "pioneer (pre-1970)": 10,
     "boom (1970s–early 80s)": 39
    },
-   "withYear": 182,
-   "withHeight": 47,
-   "withAnySize": 145,
+   "withYear": 183,
+   "withHeight": 48,
+   "withAnySize": 146,
    "withImage": 300,
    "withEvCharger": 93
   }
@@ -2611,6 +2611,51 @@
     "why": null,
     "osmName": "OpenStreetMap node 6696209024 — Evonne Goolagong Big Tennis Racquet, Yapunyah Street, Barellan NSW 2665"
    }
+  },
+  {
+   "id": "3245efdd60",
+   "name": "Big Tulips",
+   "state": "NSW",
+   "stateName": "New South Wales",
+   "location": "Sutton",
+   "town": "Sutton",
+   "lat": -35.177284,
+   "lng": 149.270528,
+   "precision": "exact-verified",
+   "coordSource": "https://maps.app.goo.gl/tBT4QmXq1iAN9BcPA",
+   "builtYear": 2025,
+   "builtCirca": false,
+   "builtRaw": null,
+   "era": "modern (2015+)",
+   "heightM": 1.8,
+   "lengthM": null,
+   "sizeMaxM": 1.8,
+   "sizeKind": "height",
+   "dimsM": [
+    1.8
+   ],
+   "sizeRaw": null,
+   "category": "sport-and-leisure",
+   "status": "standing",
+   "statusEvidence": null,
+   "notes": null,
+   "blurb": null,
+   "image": null,
+   "wikipediaArticle": null,
+   "wikidata": null,
+   "osmId": null,
+   "addedManually": true,
+   "correction": {
+    "why": "Noticed while driving by",
+    "source": "https://www.tuliptopgardens.com.au"
+   },
+   "sources": [
+    {
+     "source": "independent reporting",
+     "page": "https://www.tuliptopgardens.com.au",
+     "url": "https://www.tuliptopgardens.com.au"
+    }
+   ]
   },
   {
    "id": "d847c4ec0c",
