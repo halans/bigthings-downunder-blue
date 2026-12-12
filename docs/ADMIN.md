@@ -81,6 +81,10 @@ makes it public again, quoting whatever `why` that save carried.
 good coordinate being accidentally downgraded. It does **not** block replacing one exact
 coordinate with a better one: to correct an already-exact pin, keep `precision` as
 `exact-verified` (the standard tag for "a human checked this"), not `town`.
+If a specific sculpture has moved and only an approximate arrival point is
+known, use `"allowApproximatePin": true` on a correction with an ID-only
+`match`. Keep `precision: "town"`, cite the arrival point, and explain why the
+old exact pin is stale. This does not bypass the guard for name-based matches.
 
 ### Flagging an EV charger nearby
 
