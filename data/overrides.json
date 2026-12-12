@@ -254,10 +254,13 @@
    },
    "set": {
     "image": "custom:yininmadyemi-88f5c1.jpeg",
-    "category": "sculpture"
+    "category": "sculpture",
+    "builtYear": 2015,
+    "builtRaw": "2015",
+    "era": "modern (2015+)"
    },
-   "why": "Tony Albert's commissioned war memorial in Hyde Park, Sydney, honouring Aboriginal and Torres Strait Islander service personnel: fine/commemorative art, not roadside novelty advertising.",
-   "source": null
+   "why": "Tony Albert's commissioned war memorial in Hyde Park, Sydney, honouring Aboriginal and Torres Strait Islander service personnel: fine/commemorative art, not roadside novelty advertising. Built year corrected from 2014 to 2015. City of Sydney says installed 2015; SBS reported the unveiling 31 Mar 2015. Artist Tony Albert.",
+   "source": "https://www.cityofsydney.nsw.gov.au/monuments-and-memorials/yininmadyemi-thou-didst-let-fall"
   },
   {
    "match": {
@@ -276,11 +279,12 @@
     "status": "standing",
     "blurb": "It takes one tree to make a 1000 matches, it takes 1 match to burn a 1000 trees.",
     "stateName": "New South Wales",
-    "builtYear": 1968,
-    "builtRaw": " 1968, 1991",
-    "image": "custom:almost-once-c2e6b6.jpeg"
+    "builtYear": 1991,
+    "builtRaw": "1991",
+    "image": "custom:almost-once-c2e6b6.jpeg",
+    "era": "late century (1985–1999)"
    },
-   "why": "Brett Whiteley's sculpture (two giant matches, one burnt) at the Art Gallery of NSW forecourt: commissioned fine art, not roadside novelty advertising.",
+   "why": "Brett Whiteley's sculpture (two giant matches, one burnt) at the Art Gallery of NSW forecourt: commissioned fine art, not roadside novelty advertising. Built year corrected from 1968 to 1991. AGNSW dates work '1968, 1991'. 1968 is the concept; the giant matches were gifted and craned into place in 1991.",
    "source": "https://www.artgallery.nsw.gov.au/art/watch-listen-read/read/once-again/"
   },
   {
@@ -510,6 +514,162 @@
    },
    "why": "Central Coast",
    "source": null
+  },
+  {
+   "match": {
+    "id": "b3c476eb1c"
+   },
+   "set": {
+    "builtYear": 1994,
+    "builtRaw": "1994",
+    "era": "late century (1985–1999)"
+   },
+   "why": "Built year corrected from 1993 to 1994. 'Ossie the Mossie' was built in 1994 for $17,200 and unveiled 10 March 1994 by the Newcastle Lord Mayor. Moved about 4 m in 2010.",
+   "source": "https://hunterheadline.com.au/blog-post/ossie-the-mossie-comes-of-age"
+  },
+  {
+   "match": {
+    "id": "ac494a622e"
+   },
+   "set": {
+    "builtYear": 1968,
+    "builtRaw": "1968",
+    "era": "pioneer (pre-1970)"
+   },
+   "why": "Built year corrected from 1967 to 1968. NSW Government page: first put up at the old swimming pool in 1968, later moved to the foreshore. Only one strong source.",
+   "source": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/big-murray-cod"
+  },
+  {
+   "match": {
+    "id": "871f00ca13"
+   },
+   "set": {
+    "builtYear": 1988,
+    "builtRaw": "1988",
+    "era": "late century (1985–1999)"
+   },
+   "why": "Built year corrected from 1991 to 1988. Council: created 1988 by Robert Palmer (plywood) to promote country music club.",
+   "source": "https://www.narrandera.nsw.gov.au/see-and-do/big-playable-guitar"
+  },
+  {
+   "match": {
+    "id": "37df310752"
+   },
+   "set": {
+    "builtYear": 2007,
+    "builtRaw": "2007",
+    "era": "revival (2000s–2014)"
+   },
+   "why": "Built year corrected from 2018 to 2007. Council art map: Nevil Shute Giant Books at library entrance installed 2007 (Nevil Shute Foundation design, Chris Scott).",
+   "source": "https://www.alicesprings.nt.gov.au/art-map/nevil-shute-giant-books"
+  },
+  {
+   "match": {
+    "id": "2108eea378"
+   },
+   "set": {
+    "builtYear": 1999,
+    "builtRaw": "1999",
+    "era": "late century (1985–1999)"
+   },
+   "why": "Built year corrected from 1989 to 1999. Council listing: built for 1999 film Paperback Hero (Boomerang Cafe set); restored 2019. Possibly made 1998 during filming.",
+   "source": "https://www.stgeorgeregion.com.au/?p=2267"
+  },
+  {
+   "match": {
+    "id": "fea416510c"
+   },
+   "set": {
+    "builtYear": 2009,
+    "builtRaw": "2009",
+    "era": "revival (2000s–2014)"
+   },
+   "why": "Built year corrected from 2008 to 2009. Dedicated 17 Apr 2009; Marijan Bekic carved it over about two years starting 2007. 2008 matches neither date.",
+   "source": "https://monumentaustralia.org/themes/landscape/settlement/display/95393-australian-farmer"
+  },
+  {
+   "match": {
+    "id": "96071debd9"
+   },
+   "set": {
+    "builtYear": 2024,
+    "builtRaw": "2024",
+    "era": "modern (2015+)"
+   },
+   "why": "Built year corrected from 2026 to 2024. Artist's agency dates Turtle Guardian (Katie Stackhouse, bronze) 2024; Big Build says installed at Ringwood East Station; exact install date not confirmed.",
+   "source": "https://www.gap.net.au/public-art-projects/katie-stackhouse-(ringwood)"
+  },
+  {
+   "match": {
+    "id": "b71df77bad"
+   },
+   "set": {
+    "builtYear": 1932,
+    "builtRaw": "1932",
+    "era": "pioneer (pre-1970)"
+   },
+   "why": "Wikipedia leaves the Built cell empty. Unveiled 28 Nov 1932 by PM Joseph Lyons; designed by Frank Rusconi.",
+   "source": "https://monumentaustralia.org.au/themes/landscape/settlement/display/21436-dog-on-the-tuckerbox"
+  },
+  {
+   "match": {
+    "id": "816dee4577"
+   },
+   "set": {
+    "builtYear": 1984,
+    "builtRaw": "1984",
+    "era": "boom (1970s–early 80s)"
+   },
+   "why": "Wikipedia leaves the Built cell empty. Council heritage study: Big Cheese building opened 1984 as visitor centre. SIDE: no longer operates as attraction.",
+   "source": "https://www.esc.nsw.gov.au/__data/assets/pdf_file/0017/135341/Eurobodalla-Dairy-Industry-Heritage-Scoping-Study.pdf"
+  },
+  {
+   "match": {
+    "id": "c9566c8fd7"
+   },
+   "set": {
+    "builtYear": 2016,
+    "builtRaw": "2016",
+    "era": "modern (2015+)"
+   },
+   "why": "Wikipedia leaves the Built cell empty. Nick Adams blue-string draught horse, 2.2 m; arrived Scone March 2016, council bought it 2016 (local news).",
+   "source": "https://scone.com.au/?p=21911"
+  },
+  {
+   "match": {
+    "id": "0164657158"
+   },
+   "set": {
+    "builtYear": 1985,
+    "builtRaw": "1985",
+    "era": "late century (1985–1999)"
+   },
+   "why": "Wikipedia leaves the Built cell empty. Local paper: John Matthews created Giant Earthworm Museum 1985; demolished late 2020. Closed c.2012.",
+   "source": "https://www.pisra.com.au/news/the-demise-of-the-giant-worm"
+  },
+  {
+   "match": {
+    "id": "ab3a8fa821"
+   },
+   "set": {
+    "builtYear": 2005,
+    "builtRaw": "2005",
+    "era": "revival (2000s–2014)"
+   },
+   "why": "Wikipedia leaves the Built cell empty. Business's own page: construction began Sept 2004; Big Strawberry erected February 2005.",
+   "source": "https://www.thebigstrawberry.com.au/about-us/big-strawberry-history"
+  },
+  {
+   "match": {
+    "id": "037f508fdc"
+   },
+   "set": {
+    "builtYear": 2019,
+    "builtRaw": "2019",
+    "era": "modern (2015+)"
+   },
+   "why": "Wikipedia leaves the Built cell empty. Unveiled Sept 2019 at Yummylicious Candy Shack, for the shop's third anniversary.",
+   "source": "https://ausleisure.com.au/news/big-lollypop-attraction-unveiled-in-western-australias-golden-outback"
   },
   {
    "match": {
@@ -1139,9 +1299,12 @@
     "lng": 148.869072,
     "precision": "exact-osm",
     "coordSource": "https://www.openstreetmap.org/node/13093169011",
-    "notes": "The wombat depicted is a northern hairy-nosed wombat, which is critically endangered. Officially named William the Hairy-Nosed Wombat, the sculpture stands in Thallon's town park on Pine Street, next to the town's ANZAC memorial."
+    "notes": "The wombat depicted is a northern hairy-nosed wombat, which is critically endangered. Officially named William the Hairy-Nosed Wombat, the sculpture stands in Thallon's town park on Pine Street, next to the town's ANZAC memorial.",
+    "builtYear": 2017,
+    "builtRaw": "2017",
+    "era": "modern (2015+)"
    },
-   "why": "Location cell only read 'Thallon ()', an empty qualifier with no town field set. Confirmed against an OpenStreetMap node explicitly tagged tourism=artwork, description='Wombat', sitting a few metres from a separately tagged historic=memorial/war_memorial node — matching reporting that places William beside Thallon's ANZAC memorial in the town park. The prior inline coordinate was already within about 15 m of this node.",
+   "why": "Location cell only read 'Thallon ()', an empty qualifier with no town field set. Confirmed against an OpenStreetMap node explicitly tagged tourism=artwork, description='Wombat', sitting a few metres from a separately tagged historic=memorial/war_memorial node — matching reporting that places William beside Thallon's ANZAC memorial in the town park. The prior inline coordinate was already within about 15 m of this node. Built year corrected from 2018 to 2017. Statue by Nature Works arrived Thallon October 2017 (Toowoomba Chronicle, 19-20 Oct 2017).",
    "source": "https://www.openstreetmap.org/node/13093169011"
   },
   {
