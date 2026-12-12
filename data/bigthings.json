@@ -195,7 +195,7 @@
    "statusEvidence": null,
    "notes": "The Big Coins are a group of sculptures located in Deakin, Australian Capital Territory next to the Royal Australian Mint.",
    "blurb": null,
-   "image": "Deakin - BIG Coins.jpg",
+   "image": "custom:big-coins-391b75.jpg",
    "wikipediaArticle": null,
    "wikidata": null,
    "osmId": null,
@@ -216,6 +216,10 @@
      "url": "https://nominatim.openstreetmap.org/search?q=Royal+Australian+Mint+Deakin+ACT+Australia&format=json"
     }
    ],
+   "correction": {
+    "why": "Photo updated, replacing whatever (if anything) was there.",
+    "source": null
+   },
    "coordMatch": {
     "kind": "researched",
     "confidence": "high",

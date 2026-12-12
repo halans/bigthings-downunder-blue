@@ -3878,6 +3878,16 @@
    },
    "why": "Photo updated, replacing whatever (if anything) was there.",
    "source": null
+  },
+  {
+   "match": {
+    "id": "079e79e5cc"
+   },
+   "set": {
+    "image": "custom:big-coins-391b75.jpg"
+   },
+   "why": "Photo updated, replacing whatever (if anything) was there.",
+   "source": null
   }
  ],
  "additions": [
