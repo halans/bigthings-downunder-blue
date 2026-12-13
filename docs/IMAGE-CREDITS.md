@@ -1,6 +1,6 @@
 # Photo credits
 
-300 photographs: 277 vendored from Wikimedia Commons at 480px wide on 2026-09-09, and 23 added by hand (`data/custom-photos.json`).
+302 photographs: 275 vendored from Wikimedia Commons at 480px wide on 2026-09-09, and 27 added by hand (`data/custom-photos.json`).
 
 Every one is reproduced under a free licence. Most require attribution, so the
 photographer and licence are named here, on each photo in the app, on the site's
@@ -11,7 +11,7 @@ under the licence its author chose; the dataset itself is CC BY-SA 4.0.
 
 ## Licences used
 
-- CC BY-SA 4.0 — 149 photos
+- CC BY-SA 4.0 — 151 photos
 - CC BY-SA 3.0 — 66 photos
 - Public domain — 31 photos
 - CC BY 3.0 — 16 photos
@@ -72,7 +72,7 @@ under the licence its author chose; the dataset itself is CC BY-SA 4.0.
 | Big Cigar (VIC) | No machine-readable author provided. Brionnach assumed (base | Public domain | [Cigar.jpg](https://commons.wikimedia.org/wiki/File:Cigar.jpg) |
 | Big Coffee Cup (VIC) | SteveEBear | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Big Coffee Cup Rowville.jpg](https://commons.wikimedia.org/wiki/File:Big_Coffee_Cup_Rowville.jpg) |
 | Big Coffee Maker (VIC) | Markmj au | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Big Coffee Maker.jpg](https://commons.wikimedia.org/wiki/File:Big_Coffee_Maker.jpg) |
-| Big Coins (ACT) | MEGutsell | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Deakin - BIG Coins.jpg](https://commons.wikimedia.org/wiki/File:Deakin_-_BIG_Coins.jpg) |
+| Big Coins (ACT) | Halans Photography | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en) | [big-coins-391b75.jpg](https://halansphotography.com) |
 | Big Cows (VIC) | Bilby | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Big Cows.jpg](https://commons.wikimedia.org/wiki/File:Big_Cows.jpg) |
 | Big Crab (QLD) | Fishieman15 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Big Crab of Miriam Vale.jpg](https://commons.wikimedia.org/wiki/File:Big_Crab_of_Miriam_Vale.jpg) |
 | Big Crocodile (QLD) | Fishieman15 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [BigCroc Hartleys.jpg](https://commons.wikimedia.org/wiki/File:BigCroc_Hartleys.jpg) |
@@ -84,6 +84,7 @@ under the licence its author chose; the dataset itself is CC BY-SA 4.0.
 | Big Fish (NT) | MEGutsell | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Wanguri - BIG Fish.jpg](https://commons.wikimedia.org/wiki/File:Wanguri_-_BIG_Fish.jpg) |
 | Big Forks and Potatoes (VIC) | SteveEBear | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Big Forks and Spuds.jpg](https://commons.wikimedia.org/wiki/File:Big_Forks_and_Spuds.jpg) |
 | Big Frogs (NT) | MEGutsell | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Darwin City - BIG Frogs.jpg](https://commons.wikimedia.org/wiki/File:Darwin_City_-_BIG_Frogs.jpg) |
+| Big Galahs (ACT) | Halans Photography | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en) | [big-galahs-71d0db.jpg](https://halansphotography.com) |
 | Big Gold Nugget (NT) | MEGutsell | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Douglas Daly - Gold Nugget.jpg](https://commons.wikimedia.org/wiki/File:Douglas_Daly_-_Gold_Nugget.jpg) |
 | Big Golf Ball (QLD) | WikiWookie | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5) | [Big golfball Gold Coast.jpg](https://commons.wikimedia.org/wiki/File:Big_golfball_Gold_Coast.jpg) |
 | Big Golf Ball (VIC) | SteveEBear | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Spring Valley Golf Ball.jpg](https://commons.wikimedia.org/wiki/File:Spring_Valley_Golf_Ball.jpg) |
@@ -163,7 +164,7 @@ under the licence its author chose; the dataset itself is CC BY-SA 4.0.
 | The Big Brake Shoes (VIC) | Ric323 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Giant PBR brake shoes and MGA roadster.jpg](https://commons.wikimedia.org/wiki/File:Giant_PBR_brake_shoes_and_MGA_roadster.jpg) |
 | The Big Brussels Sprout (VIC) | SteveEBear | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Big sprout.jpg](https://commons.wikimedia.org/wiki/File:Big_sprout.jpg) |
 | The Big Bull (SA) | Mariojaspers | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Big Bull Royal Park.jpg](https://commons.wikimedia.org/wiki/File:Big_Bull_Royal_Park.jpg) |
-| The Big Bunyip (ACT) | Doug butler | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Alexander Bunyip, Gungahlin.jpg](https://commons.wikimedia.org/wiki/File:Alexander_Bunyip,_Gungahlin.jpg) |
+| The Big Bunyip (ACT) | Halans Photography | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en) | [the-big-bunyip-75a3ff.jpg](https://halansphotography.com) |
 | The Big Bush Turkey (NSW) | Aliceinthealice | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [The Big Bush Turkey in Kyogle, NSW.jpg](https://commons.wikimedia.org/wiki/File:The_Big_Bush_Turkey_in_Kyogle,_NSW.jpg) |
 | The Big Camera (WA) | Orderinchaos | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Meckering Big Camera 2022.jpg](https://commons.wikimedia.org/wiki/File:Meckering_Big_Camera_2022.jpg) |
 | The Big Cane Toad (QLD) | BrisbanePom | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Big CaneToad.jpg](https://commons.wikimedia.org/wiki/File:Big_CaneToad.jpg) |
@@ -243,6 +244,7 @@ under the licence its author chose; the dataset itself is CC BY-SA 4.0.
 | The Big Oyster (NSW) | WikiWookie | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Big Oyster Taree 2007.jpg](https://commons.wikimedia.org/wiki/File:Big_Oyster_Taree_2007.jpg) |
 | The Big Oyster (SA) | CurtainBowl | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Big Oyster, Ceduna, South Australia.jpg](https://commons.wikimedia.org/wiki/File:Big_Oyster,_Ceduna,_South_Australia.jpg) |
 | The Big Peanut (QLD) | Adnilb | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [The Big Peanut, Tolga.JPG](https://commons.wikimedia.org/wiki/File:The_Big_Peanut,_Tolga.JPG) |
+| The Big Pears (ACT) | Halans Photography | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en) | [the-big-pears-bcc60a.jpg](https://halansphotography.com) |
 | The Big Peg (NSW) | JesterNoir | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [The Big Peg.jpg](https://commons.wikimedia.org/wiki/File:The_Big_Peg.jpg) |
 | The Big Pelican (QLD) | Celcom at English Wikipedia | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [BigPelicanNoosaville.JPG](https://commons.wikimedia.org/wiki/File:BigPelicanNoosaville.JPG) |
 | The Big Pelican (SA) | Bilby | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Big Pelican at Loxton.jpg](https://commons.wikimedia.org/wiki/File:Big_Pelican_at_Loxton.jpg) |

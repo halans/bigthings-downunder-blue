@@ -185,3 +185,20 @@ test('curated corrections and additions all carry a reason', () => {
   const bad = things.filter((t) => t.correction && !t.correction.why);
   eq(bad.map((t) => t.name), []);
 });
+
+test('a correction keyed by an id that a later correction assigns still applies', () => {
+  // Regression: a correction that sets `state` re-keys its row mid-pass, so
+  // an earlier correction keyed by the row's final id (which is what the
+  // admin UI writes) used to "match nothing" and never apply.
+  const { applyCorrections, stableId } = require('../src/build');
+  const rows = [{ id: stableId('NSW', 'Big Thing', 'Old Town'), name: 'Big Thing', state: 'NSW', location: 'Old Town', precision: 'town' }];
+  const finalId = stableId('NSW', 'Big Thing', 'New Town');
+  const unmatched = applyCorrections(rows, [
+    { match: { id: finalId }, set: { image: 'custom:x.jpg' }, why: 'photo', silent: true },
+    { match: { id: rows[0].id }, set: { state: 'NSW', location: 'New Town' }, why: 'moved', silent: true },
+    { match: { id: 'nonexistent' }, set: { image: 'y' }, why: 'stale' },
+  ]);
+  eq(rows[0].id, finalId);
+  eq(rows[0].image, 'custom:x.jpg');
+  eq(unmatched.map((c) => c.match.id), ['nonexistent']);
+});

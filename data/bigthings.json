@@ -28,13 +28,13 @@
   "stats": {
    "total": 464,
    "mapped": 464,
-   "exact": 397,
+   "exact": 398,
    "byPrecision": {
-    "exact-verified": 285,
+    "exact-verified": 286,
     "exact-osm": 67,
     "exact-article": 21,
     "exact-wikivoyage": 19,
-    "town": 67,
+    "town": 66,
     "exact-inline": 5
    },
    "byState": {
@@ -79,7 +79,7 @@
    "withHeight": 48,
    "withAnySize": 146,
    "withImage": 302,
-   "withEvCharger": 96
+   "withEvCharger": 97
   }
  },
  "things": [
@@ -2084,9 +2084,9 @@
    "lng": 151.6891,
    "precision": "exact-verified",
    "coordSource": "https://nominatim.openstreetmap.org/search?q=Hexham+Bowling+Club+NSW+Australia&format=json",
-   "builtYear": 1993,
+   "builtYear": 1994,
    "builtCirca": false,
-   "builtRaw": "1993",
+   "builtRaw": "1994",
    "era": "late century (1985–1999)",
    "heightM": null,
    "lengthM": null,
@@ -2114,7 +2114,11 @@
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
     }
-   ]
+   ],
+   "correction": {
+    "why": "Built year corrected from 1993 to 1994. 'Ossie the Mossie' was built in 1994 for $17,200 and unveiled 10 March 1994 by the Newcastle Lord Mayor. Moved about 4 m in 2010.",
+    "source": "https://hunterheadline.com.au/blog-post/ossie-the-mossie-comes-of-age"
+   }
   },
   {
    "id": "ac494a622e",
@@ -4884,12 +4888,12 @@
    "name": "The Big Miner's Lamp",
    "state": "NSW",
    "stateName": "New South Wales",
-   "location": "Blue Mountains",
-   "town": "Bowenfels",
-   "lat": -33.516667,
-   "lng": 150.116667,
-   "precision": "town",
-   "coordSource": "https://en.wikipedia.org/wiki/Bowenfels",
+   "location": "Bowenfels, Lithgow",
+   "town": "Lithgow",
+   "lat": -33.47803,
+   "lng": 150.13567,
+   "precision": "exact-verified",
+   "coordSource": "https://atlasobscura.com/places/big-miners-lamp",
    "builtYear": null,
    "builtCirca": false,
    "builtRaw": null,
@@ -4915,7 +4919,18 @@
      "page": "Big things (Australia)",
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
-   ]
+   ],
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "high",
+    "why": "Lithgow Visitor Information Centre, Bowenfels; Atlas Obscura and Land of the Bigs agree within about 100 m.",
+    "osmName": null
+   },
+   "correction": {
+    "why": "The Big Miner's Lamp is the Lithgow Visitor Information Centre at Bowenfels on the Great Western Highway, in the City of Lithgow rather than the Blue Mountains. The pin now sits on the lamp, not a Blue Mountains town point.",
+    "source": "https://landofthebigs.com/big-miners-lamp-lithgow-nsw/"
+   },
+   "evChargerNearby": true
   },
   {
    "id": "b8ab37a34f",
@@ -6252,10 +6267,10 @@
    "stateName": "New South Wales",
    "location": "Hunter Valley",
    "town": "Pokolbin",
-   "lat": -32.775256,
-   "lng": 151.294686,
+   "lat": -32.77329,
+   "lng": 151.28848,
    "precision": "exact-verified",
-   "coordSource": "https://nominatim.openstreetmap.org/search?q=Hunter+Valley+Gardens",
+   "coordSource": "https://landofthebigs.com/?p=1484",
    "builtYear": 1998,
    "builtCirca": false,
    "builtRaw": "1998",
@@ -6285,7 +6300,13 @@
      "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
     }
    ],
-   "evChargerNearby": true
+   "evChargerNearby": true,
+   "coordMatch": {
+    "kind": "researched",
+    "confidence": "low",
+    "why": "Land of the Bigs Google Maps embed for the Big Wine Bottle at Hunter Valley Gardens (-32.77329,151.28848), in the Gardens' village/shops area off Broke Rd, ~650 m W of the park centroid.",
+    "osmName": null
+   }
   },
   {
    "id": "0412e6047c",

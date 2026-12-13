@@ -505,34 +505,56 @@ function applyOverrides(rows) {
   const p = path.join(DATA, 'overrides.json');
   if (!fs.existsSync(p)) return;
   const { corrections } = readJSON(p);
-  for (const c of corrections || []) {
-    const matches = rows.filter((r) => Object.entries(c.match).every(([k, v]) => r[k] === v));
-    if (!matches.length) { process.stderr.write(`  override matched nothing: ${JSON.stringify(c.match)}\n`); continue; }
-    for (const row of matches) {
-      // Protect exact pins by default. An ID-scoped correction can explicitly
-      // downgrade a stale pin after a move when only an arrival point is known.
-      const set = { ...c.set };
-      const allowApproximatePin = c.allowApproximatePin === true
-        && Object.keys(c.match).length === 1 && c.match.id === row.id;
-      if (row.precision.startsWith('exact') && set.precision === 'town' && !allowApproximatePin) {
-        delete set.lat; delete set.lng; delete set.precision; delete set.coordSource;
-      }
-      Object.assign(row, set);
-      // A "silent" correction (see docs/ADMIN.md) fixes a field without
-      // telling the reader anything happened — for a minor edit like a
-      // category or built-year tweak that doesn't warrant a "we corrected
-      // the source" banner on the card. Its `why` is for this file's own
-      // audit trail only.
-      if (!c.silent) row.correction = { why: c.why, source: c.source || null };
-      if (set.state) row.id = stableId(row.state, row.name, row.location);
-      // era is derived from builtYear, not stored independently — a
-      // correction that sets one without the other left `era` stuck at
-      // whatever it was computed as originally (often "unknown", for a
-      // discovered/added record with no year at harvest time), which is
-      // invisible in the data but silently breaks the era filter on the map.
-      if (set.builtYear !== undefined && set.era === undefined) row.era = N.era(row.builtYear);
-    }
+  for (const c of applyCorrections(rows, corrections || [])) {
+    process.stderr.write(`  override matched nothing: ${JSON.stringify(c.match)}\n`);
   }
+}
+
+/**
+ * Apply corrections in file order and return the ones that matched nothing.
+ *
+ * A correction whose `set` includes `state` re-keys its row (see below), so
+ * a row's id can change partway through the pass. The admin UI keys every
+ * correction by the id it sees in the *built* dataset, i.e. the final id, and
+ * a correction written that way can sit earlier in the file than the one
+ * that re-keys the row. It found nothing on the first pass. So anything
+ * unmatched gets one more try once the pass is done and every row has its
+ * final id; only what still matches nothing is reported.
+ */
+function applyCorrections(rows, corrections) {
+  const deferred = [];
+  for (const c of corrections) if (!applyCorrection(rows, c)) deferred.push(c);
+  return deferred.filter((c) => !applyCorrection(rows, c));
+}
+
+function applyCorrection(rows, c) {
+  const matches = rows.filter((r) => Object.entries(c.match).every(([k, v]) => r[k] === v));
+  if (!matches.length) return false;
+  for (const row of matches) {
+    // Protect exact pins by default. An ID-scoped correction can explicitly
+    // downgrade a stale pin after a move when only an arrival point is known.
+    const set = { ...c.set };
+    const allowApproximatePin = c.allowApproximatePin === true
+      && Object.keys(c.match).length === 1 && c.match.id === row.id;
+    if (row.precision.startsWith('exact') && set.precision === 'town' && !allowApproximatePin) {
+      delete set.lat; delete set.lng; delete set.precision; delete set.coordSource;
+    }
+    Object.assign(row, set);
+    // A "silent" correction (see docs/ADMIN.md) fixes a field without
+    // telling the reader anything happened — for a minor edit like a
+    // category or built-year tweak that doesn't warrant a "we corrected
+    // the source" banner on the card. Its `why` is for this file's own
+    // audit trail only.
+    if (!c.silent) row.correction = { why: c.why, source: c.source || null };
+    if (set.state) row.id = stableId(row.state, row.name, row.location);
+    // era is derived from builtYear, not stored independently — a
+    // correction that sets one without the other left `era` stuck at
+    // whatever it was computed as originally (often "unknown", for a
+    // discovered/added record with no year at harvest time), which is
+    // invisible in the data but silently breaks the era filter on the map.
+    if (set.builtYear !== undefined && set.era === undefined) row.era = N.era(row.builtYear);
+  }
+  return true;
 }
 
 function stats(rows) {
@@ -576,4 +598,4 @@ if (require.main === module) {
   console.log(JSON.stringify(s, null, 2));
 }
 
-module.exports = { build, stats, STATE_BBOX, AU_BBOX, STATE_NAMES, inState, buildOsmIndex, stableId, nearOwnTown, NEAR_TOWN_KM };
+module.exports = { build, stats, applyCorrections, STATE_BBOX, AU_BBOX, STATE_NAMES, inState, buildOsmIndex, stableId, nearOwnTown, NEAR_TOWN_KM };
