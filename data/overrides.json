@@ -3898,6 +3898,27 @@
    },
    "why": "Photo updated, replacing whatever (if anything) was there.",
    "source": null
+  },
+  {
+   "match": {
+    "id": "4149d124b8"
+   },
+   "set": {
+    "name": "The Big Bogong Moths",
+    "state": "ACT",
+    "location": "Acton",
+    "town": "Acton",
+    "lat": -35.2929628,
+    "lng": 149.118254,
+    "precision": "exact-verified",
+    "coordSource": "https://maps.app.goo.gl/FUgJF6XvWqUoFYgx7",
+    "category": "fauna",
+    "status": "standing",
+    "stateName": "Australian Capital Territory"
+   },
+   "why": null,
+   "source": null,
+   "silent": true
   }
  ],
  "additions": [
