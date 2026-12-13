@@ -1,6 +1,6 @@
 # Photo credits
 
-302 photographs: 275 vendored from Wikimedia Commons at 480px wide on 2026-09-09, and 27 added by hand (`data/custom-photos.json`).
+303 photographs: 275 vendored from Wikimedia Commons at 480px wide on 2026-09-09, and 28 added by hand (`data/custom-photos.json`).
 
 Every one is reproduced under a free licence. Most require attribution, so the
 photographer and licence are named here, on each photo in the app, on the site's
@@ -11,7 +11,7 @@ under the licence its author chose; the dataset itself is CC BY-SA 4.0.
 
 ## Licences used
 
-- CC BY-SA 4.0 — 151 photos
+- CC BY-SA 4.0 — 152 photos
 - CC BY-SA 3.0 — 66 photos
 - Public domain — 31 photos
 - CC BY 3.0 — 16 photos
@@ -72,6 +72,7 @@ under the licence its author chose; the dataset itself is CC BY-SA 4.0.
 | Big Cigar (VIC) | No machine-readable author provided. Brionnach assumed (base | Public domain | [Cigar.jpg](https://commons.wikimedia.org/wiki/File:Cigar.jpg) |
 | Big Coffee Cup (VIC) | SteveEBear | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Big Coffee Cup Rowville.jpg](https://commons.wikimedia.org/wiki/File:Big_Coffee_Cup_Rowville.jpg) |
 | Big Coffee Maker (VIC) | Markmj au | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Big Coffee Maker.jpg](https://commons.wikimedia.org/wiki/File:Big_Coffee_Maker.jpg) |
+| Big Coffee Pot and Cup (ACT) | Halans Photography | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en) | [big-coffee-pot-and-cup-58cca7.jpg](https://halansphotography.com) |
 | Big Coins (ACT) | Halans Photography | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en) | [big-coins-391b75.jpg](https://halansphotography.com) |
 | Big Cows (VIC) | Bilby | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Big Cows.jpg](https://commons.wikimedia.org/wiki/File:Big_Cows.jpg) |
 | Big Crab (QLD) | Fishieman15 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Big Crab of Miriam Vale.jpg](https://commons.wikimedia.org/wiki/File:Big_Crab_of_Miriam_Vale.jpg) |

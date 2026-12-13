@@ -2184,11 +2184,11 @@
      "confidence": "medium",
      "why": "Venue only: OSM way 241379729 Canberra Islamic Centre (Clive Steele Ave, Monash) centroid; sculpture itself not mapped, catalog note says it is at the CIC entrance courtyard",
      "osmName": null
-    }
+    },
+    "image": "custom:big-coffee-pot-and-cup-58cca7.jpg"
    },
-   "why": "Pin moved 1.1 km (medium confidence). Venue only: OSM way 241379729 Canberra Islamic Centre (Clive Steele Ave, Monash) centroid; sculpture itself not mapped, catalog note says it is at the CIC entrance courtyard",
-   "source": "https://www.openstreetmap.org/way/241379729",
-   "silent": true
+   "why": "Photo updated, replacing whatever (if anything) was there.",
+   "source": "https://www.openstreetmap.org/way/241379729"
   },
   {
    "match": {

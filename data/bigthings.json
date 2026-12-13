@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "claimedNationalTotal": 1075,
   "claimedTotalSource": "Clarke, A. (2023). Making a Mark… Journal of Australian Studies 47(2), cited by Wikipedia",
   "sources": [
@@ -78,7 +78,7 @@
    "withYear": 189,
    "withHeight": 48,
    "withAnySize": 146,
-   "withImage": 302,
+   "withImage": 303,
    "withEvCharger": 97
   }
  },
@@ -151,7 +151,7 @@
    "statusEvidence": null,
    "notes": "Located at the main entrance/courtyard of the CIC (Canberra Islamic Centre).",
    "blurb": null,
-   "image": null,
+   "image": "custom:big-coffee-pot-and-cup-58cca7.jpg",
    "wikipediaArticle": null,
    "wikidata": null,
    "osmId": null,
@@ -167,6 +167,10 @@
     "confidence": "medium",
     "why": "Venue only: OSM way 241379729 Canberra Islamic Centre (Clive Steele Ave, Monash) centroid; sculpture itself not mapped, catalog note says it is at the CIC entrance courtyard",
     "osmName": null
+   },
+   "correction": {
+    "why": "Photo updated, replacing whatever (if anything) was there.",
+    "source": "https://www.openstreetmap.org/way/241379729"
    }
   },
   {
