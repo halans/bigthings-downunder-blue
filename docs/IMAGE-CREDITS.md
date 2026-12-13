@@ -1,6 +1,6 @@
 # Photo credits
 
-303 photographs: 275 vendored from Wikimedia Commons at 480px wide on 2026-09-09, and 28 added by hand (`data/custom-photos.json`).
+304 photographs: 275 vendored from Wikimedia Commons at 480px wide on 2026-09-09, and 29 added by hand (`data/custom-photos.json`).
 
 Every one is reproduced under a free licence. Most require attribution, so the
 photographer and licence are named here, on each photo in the app, on the site's
@@ -11,7 +11,7 @@ under the licence its author chose; the dataset itself is CC BY-SA 4.0.
 
 ## Licences used
 
-- CC BY-SA 4.0 — 152 photos
+- CC BY-SA 4.0 — 153 photos
 - CC BY-SA 3.0 — 66 photos
 - Public domain — 31 photos
 - CC BY 3.0 — 16 photos
@@ -303,6 +303,7 @@ under the licence its author chose; the dataset itself is CC BY-SA 4.0.
 | The Big Swan (NSW) | Mattinbgn | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [DunedooSwanMotel (cropped).JPG](https://commons.wikimedia.org/wiki/File:DunedooSwanMotel_(cropped).JPG) |
 | The Big Tasmanian Devil (TAS) | BrisbanePom | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Big Tassie Devil.jpg](https://commons.wikimedia.org/wiki/File:Big_Tassie_Devil.jpg) |
 | The Big Tasmanian Tiger (TAS) | SteveEBear | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Big tassie tiger.jpg](https://commons.wikimedia.org/wiki/File:Big_tassie_tiger.jpg) |
+| The Big Thorny Devil (ACT) | Halans Photography | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en) | [the-big-thorny-devil-7fdd35.jpg](https://halansphotography.com) |
 | The Big Thumbs Up (TAS) | SteveEBear | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Big thumb Scottsdale Tasmania.jpg](https://commons.wikimedia.org/wiki/File:Big_thumb_Scottsdale_Tasmania.jpg) |
 | The Big Trout (NSW) | SaidSwans | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Adaminaby Big Trout.jpg](https://commons.wikimedia.org/wiki/File:Adaminaby_Big_Trout.jpg) |
 | The Big Trout (NSW) | Mattinbgn ( talk · contribs ) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Oberon Big Trout 002.JPG](https://commons.wikimedia.org/wiki/File:Oberon_Big_Trout_002.JPG) |

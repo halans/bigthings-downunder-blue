@@ -78,7 +78,7 @@
    "withYear": 189,
    "withHeight": 48,
    "withAnySize": 146,
-   "withImage": 303,
+   "withImage": 304,
    "withEvCharger": 97
   }
  },
@@ -645,14 +645,14 @@
    "statusEvidence": null,
    "notes": null,
    "blurb": null,
-   "image": null,
+   "image": "custom:the-big-thorny-devil-7fdd35.jpg",
    "wikipediaArticle": null,
    "wikidata": null,
    "osmId": null,
    "addedManually": true,
    "correction": {
-    "why": "Catalogued by Land of the Bigs under big-animals, which publishes a mapped position for it.",
-    "source": "https://landofthebigs.com/big-thorny-devil-acton-act/"
+    "why": "Photo updated, replacing whatever (if anything) was there.",
+    "source": null
    },
    "sources": [
     {
