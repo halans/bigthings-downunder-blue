@@ -4152,6 +4152,43 @@
    "heightM": 1.8,
    "category": "sport-and-leisure",
    "status": "standing"
+  },
+  {
+   "name": "The Big Sultana",
+   "state": "VIC",
+   "why": "Published article (ABC News, 27 Oct 2026) on its unveiling; also reported by Mumbrella and Secret Melbourne. Not on Wikipedia or Wikivoyage and not in the dataset. Found by the weekly lookup; it was unveiled outside the usual 10-day window but was missing. The articles name Nowingi Place near Ornamental Lakes Park but give no coordinates, and Wikipedia and OpenStreetMap could not be reached from the run, so it is left unpinned (precision none) rather than guessed. Set a pin or the Mildura town point when the build is run locally.",
+   "source": "https://www.abc.net.au/news/2026-10-27/mildura-big-sultana-australias-latest-big-thing/107309216",
+   "location": "Nowingi Place, Ornamental Lakes Park, Mildura",
+   "town": "Mildura",
+   "lat": null,
+   "lng": null,
+   "precision": "none",
+   "builtYear": 2026,
+   "builtRaw": "2026",
+   "heightM": 5.25,
+   "sizeRaw": "5.25 m tall, about 1,250 kg",
+   "category": "fruit-and-veg",
+   "status": "standing",
+   "notes": "A smiling fibreglass sultana on a steel frame, 5.25 metres tall, put up beside Mildura's riverfront near Ornamental Lakes Park in late October 2026. Commissioned by the Sunbeam sultana brand to mark its 100th year, and reported as staying on display for at least 12 months."
+  },
+  {
+   "name": "Euroa Platypus",
+   "state": "VIC",
+   "why": "Published trade report (Australasian Leisure Management, 9 Dec 2026) headlined as a 'big thing', on the official unveiling; the commission was announced by Strathbogie Shire on 16 Jun 2025. Not on Wikipedia or Wikivoyage and not in the dataset. The report names Rotary Park, Kirkland Avenue (the 2025 release said Seven Creeks Park) but gives no coordinates, so the pin is the Euroa town point already used by The Big Magpie, not the sculpture. Wikipedia could not be reached from the run to re-check it.",
+   "source": "https://www.ausleisure.com.au/news/platypus-big-thing-sculpture-unveiled-euroa",
+   "location": "Rotary Park, Kirkland Avenue, Euroa",
+   "town": "Euroa",
+   "lat": -36.752638,
+   "lng": 145.573978,
+   "precision": "town",
+   "coordSource": "https://www.strathbogie.vic.gov.au/?p=12875",
+   "builtYear": 2026,
+   "builtRaw": "2026",
+   "heightM": 3.5,
+   "sizeRaw": "3.5 m tall",
+   "category": "fauna",
+   "status": "standing",
+   "notes": "A 3.5-metre corten steel platypus by Kilmore artist Chris Anderson, added to the Euroa public art trail in December 2026 with $50,000 from the council's Pitch My Project fund. A smaller second platypus is planned for Binney Street."
   }
  ],
  "removals": [
