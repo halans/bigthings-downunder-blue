@@ -4190,6 +4190,23 @@
    "category": "fauna",
    "status": "standing",
    "notes": "A 3.5-metre corten steel platypus by Kilmore artist Dr Chris Anderson, unveiled in Euroa Rotary Park by December 2026 as the latest piece on the Euroa Public Art Trail, with $50,000 from the council's 2024-25 Pitch My Project fund. A smaller second platypus by the same artist is planned for Binney Street."
+  },
+  {
+   "name": "Pooncarie Big Yabbie",
+   "state": "NSW",
+   "why": "Published article (Sunraysia Daily, 28 Feb 2025, 'Pooncarie's Big Yabbie finds its home') and a Visit NSW attraction listing ('Kathunya Sculpture', Bibarka Park, Tarcoola Street, Pooncarie; launched May 2025). Flagged by the weekly lookup of 19 Dec 2026 as missing from the dataset; added at the owner's request. Visit NSW's 'Bibarka Park' is Bilbarka Park in OSM (way 1421115489), the riverside park on Tarcoola Street by the war memorial. The sculpture itself is not mapped in OSM, so the pin is the park's centroid (every corner of the park is within about 90 m). Visit NSW's own map marker sits at the Tarcoola and McKinlay Street corner, about 200 m north, and was not used.",
+   "source": "https://sunraysiadaily.com.au/travel/2025/02/28/pooncaries-big-yabbie-finds-its-home/",
+   "location": "Bilbarka Park, Tarcoola Street, Pooncarie",
+   "town": "Pooncarie",
+   "lat": -33.386679,
+   "lng": 142.569682,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/1421115489",
+   "builtYear": 2024,
+   "builtRaw": "installed Dec 2024, launched May 2025",
+   "category": "fauna",
+   "status": "standing",
+   "notes": "Kathunya, a large yabby sculpture by local artist Lindsay Butcher, installed in Pooncarie's riverside Bilbarka Park just before Christmas 2024 and officially launched in May 2025. The project began in 2021 with regional arts funding through West Darling Arts and the Pooncarie and District Development Association, and gives travellers on the newly sealed Menindee road a reason to stop."
   }
  ],
  "removals": [
