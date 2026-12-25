@@ -3919,6 +3919,29 @@
    "why": null,
    "source": null,
    "silent": true
+  },
+  {
+   "match": {
+    "id": "eed8f30b40"
+   },
+   "set": {
+    "name": "The Big Yabby",
+    "state": "NSW",
+    "location": "Bibarka Park",
+    "town": "Pooncarie",
+    "lat": -33.386678,
+    "lng": 142.56974,
+    "precision": "exact-article",
+    "coordSource": "https://maps.app.goo.gl/rkA6LNLUePRSK1tC8",
+    "builtYear": 2025,
+    "category": "oddity",
+    "status": "standing",
+    "notes": "Kathunya is a significant public sculpture by local Australian artist Lindsay Butcher, located in Bibarka Park in Pooncarie NSW. It features a large sculpture of a yabby ,the sculpture celebrates the regions' river icon and local culture and was launched in May 2025 with community involvement from groups like West Darling Arts and the Pooncarie Development Association. This contemporary artwork serves as a cultural landmark, reflecting local heritage and creativity along the Darling River, attracting visitors to the area.",
+    "stateName": "New South Wales"
+   },
+   "why": null,
+   "source": null,
+   "silent": true
   }
  ],
  "additions": [
@@ -4152,6 +4175,23 @@
    "heightM": 1.8,
    "category": "sport-and-leisure",
    "status": "standing"
+  },
+  {
+   "name": "Big Yabby",
+   "state": "NSW",
+   "why": "A large sculpture of a yabby celebrating the regions' river icon",
+   "source": "https://www.visitnsw.com/destinations/country-nsw/the-murray/wentworth/attractions/kathunya-sculpture",
+   "location": "Bibarka Park",
+   "town": "Pooncarie",
+   "lat": -33.3866779,
+   "lng": 142.5697396,
+   "precision": "exact-article",
+   "coordSource": "https://maps.app.goo.gl/rkA6LNLUePRSK1tC8",
+   "builtYear": 2025,
+   "heightM": 4,
+   "category": "oddity",
+   "status": "standing",
+   "notes": "Kathunya is a significant public sculpture by local Australian artist Lindsay Butcher, located in Bibarka Park in Pooncarie NSW. It features a large sculpture of a yabby ,the sculpture celebrates the regions' river icon and local culture and was launched in May 2025 with community involvement from groups like West Darling Arts and the Pooncarie Development Association. This contemporary artwork serves as a cultural landmark, reflecting local heritage and creativity along the Darling River, attracting visitors to the area."
   }
  ],
  "removals": [

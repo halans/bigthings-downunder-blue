@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-13",
+  "generated": "2026-12-25",
   "claimedNationalTotal": 1075,
   "claimedTotalSource": "Clarke, A. (2023). Making a Mark… Journal of Australian Studies 47(2), cited by Wikipedia",
   "sources": [
@@ -26,20 +26,20 @@
    }
   ],
   "stats": {
-   "total": 464,
-   "mapped": 464,
-   "exact": 398,
+   "total": 465,
+   "mapped": 465,
+   "exact": 399,
    "byPrecision": {
     "exact-verified": 286,
     "exact-osm": 67,
-    "exact-article": 21,
+    "exact-article": 22,
     "exact-wikivoyage": 19,
     "town": 66,
     "exact-inline": 5
    },
    "byState": {
     "ACT": 12,
-    "NSW": 136,
+    "NSW": 137,
     "NT": 21,
     "QLD": 113,
     "SA": 43,
@@ -54,13 +54,13 @@
     "fauna": 147,
     "sport-and-leisure": 22,
     "sculpture": 7,
-    "oddity": 63,
+    "oddity": 64,
     "seafood": 39,
     "tools-and-industry": 25,
     "machinery-and-transport": 18
    },
    "byStatus": {
-    "standing": 420,
+    "standing": 421,
     "demolished": 8,
     "relocated": 12,
     "unverified": 1,
@@ -71,13 +71,13 @@
     "revival (2000s–2014)": 46,
     "late century (1985–1999)": 48,
     "unknown": 275,
-    "modern (2015+)": 45,
+    "modern (2015+)": 46,
     "boom (1970s–early 80s)": 40,
     "pioneer (pre-1970)": 10
    },
-   "withYear": 189,
-   "withHeight": 48,
-   "withAnySize": 146,
+   "withYear": 190,
+   "withHeight": 49,
+   "withAnySize": 147,
    "withImage": 304,
    "withEvCharger": 97
   }
@@ -6363,6 +6363,51 @@
     "why": "Venue only: OSM way 544637168 craft=winery Stanley Wines, Silver City Hwy Mourquong (via Photon); AGFG gives Stanley Winery at Silver City Hwy Buronga; Pedestrian says the cask was at the BRL Stanley Winery",
     "osmName": null
    }
+  },
+  {
+   "id": "eed8f30b40",
+   "name": "The Big Yabby",
+   "state": "NSW",
+   "stateName": "New South Wales",
+   "location": "Bibarka Park",
+   "town": "Pooncarie",
+   "lat": -33.386678,
+   "lng": 142.56974,
+   "precision": "exact-article",
+   "coordSource": "https://maps.app.goo.gl/rkA6LNLUePRSK1tC8",
+   "builtYear": 2025,
+   "builtCirca": false,
+   "builtRaw": null,
+   "era": "modern (2015+)",
+   "heightM": 4,
+   "lengthM": null,
+   "sizeMaxM": 4,
+   "sizeKind": "height",
+   "dimsM": [
+    4
+   ],
+   "sizeRaw": null,
+   "category": "oddity",
+   "status": "standing",
+   "statusEvidence": null,
+   "notes": "Kathunya is a significant public sculpture by local Australian artist Lindsay Butcher, located in Bibarka Park in Pooncarie NSW. It features a large sculpture of a yabby ,the sculpture celebrates the regions' river icon and local culture and was launched in May 2025 with community involvement from groups like West Darling Arts and the Pooncarie Development Association. This contemporary artwork serves as a cultural landmark, reflecting local heritage and creativity along the Darling River, attracting visitors to the area.",
+   "blurb": null,
+   "image": null,
+   "wikipediaArticle": null,
+   "wikidata": null,
+   "osmId": null,
+   "addedManually": true,
+   "correction": {
+    "why": "A large sculpture of a yabby celebrating the regions' river icon",
+    "source": "https://www.visitnsw.com/destinations/country-nsw/the-murray/wentworth/attractions/kathunya-sculpture"
+   },
+   "sources": [
+    {
+     "source": "independent reporting",
+     "page": "https://www.visitnsw.com/destinations/country-nsw/the-murray/wentworth/attractions/kathunya-sculpture",
+     "url": "https://www.visitnsw.com/destinations/country-nsw/the-murray/wentworth/attractions/kathunya-sculpture"
+    }
+   ]
   },
   {
    "id": "5ff16586cd",
