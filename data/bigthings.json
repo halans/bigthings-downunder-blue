@@ -26,13 +26,13 @@
    }
   ],
   "stats": {
-   "total": 465,
-   "mapped": 465,
-   "exact": 399,
+   "total": 467,
+   "mapped": 467,
+   "exact": 401,
    "byPrecision": {
-    "exact-verified": 286,
+    "exact-verified": 289,
     "exact-osm": 67,
-    "exact-article": 22,
+    "exact-article": 21,
     "exact-wikivoyage": 19,
     "town": 66,
     "exact-inline": 5
@@ -44,23 +44,23 @@
     "QLD": 113,
     "SA": 43,
     "TAS": 27,
-    "VIC": 81,
+    "VIC": 83,
     "WA": 31
    },
    "byCategory": {
-    "fruit-and-veg": 61,
+    "fruit-and-veg": 62,
     "food-and-drink": 32,
     "people-and-culture": 50,
-    "fauna": 147,
+    "fauna": 149,
     "sport-and-leisure": 22,
     "sculpture": 7,
-    "oddity": 64,
+    "oddity": 63,
     "seafood": 39,
     "tools-and-industry": 25,
     "machinery-and-transport": 18
    },
    "byStatus": {
-    "standing": 421,
+    "standing": 423,
     "demolished": 8,
     "relocated": 12,
     "unverified": 1,
@@ -71,15 +71,15 @@
     "revival (2000s–2014)": 46,
     "late century (1985–1999)": 48,
     "unknown": 275,
-    "modern (2015+)": 46,
+    "modern (2015+)": 48,
     "boom (1970s–early 80s)": 40,
     "pioneer (pre-1970)": 10
    },
-   "withYear": 190,
-   "withHeight": 49,
-   "withAnySize": 147,
+   "withYear": 192,
+   "withHeight": 50,
+   "withAnySize": 148,
    "withImage": 304,
-   "withEvCharger": 97
+   "withEvCharger": 98
   }
  },
  "things": [
@@ -3247,6 +3247,49 @@
    }
   },
   {
+   "id": "d402ed48be",
+   "name": "Pooncarie Big Yabbie",
+   "state": "NSW",
+   "stateName": "New South Wales",
+   "location": "Bilbarka Park, Tarcoola Street, Pooncarie",
+   "town": "Pooncarie",
+   "lat": -33.386679,
+   "lng": 142.569682,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/1421115489",
+   "builtYear": 2024,
+   "builtCirca": false,
+   "builtRaw": "installed Dec 2024, launched May 2025",
+   "era": "modern (2015+)",
+   "heightM": null,
+   "lengthM": null,
+   "sizeMaxM": null,
+   "sizeKind": "unknown",
+   "dimsM": [],
+   "sizeRaw": null,
+   "category": "fauna",
+   "status": "standing",
+   "statusEvidence": null,
+   "notes": "Kathunya, a large yabby sculpture by local artist Lindsay Butcher, installed in Pooncarie's riverside Bilbarka Park just before Christmas 2024 and officially launched in May 2025. The project began in 2021 with regional arts funding through West Darling Arts and the Pooncarie and District Development Association, and gives travellers on the newly sealed Menindee road a reason to stop.",
+   "blurb": null,
+   "image": null,
+   "wikipediaArticle": null,
+   "wikidata": null,
+   "osmId": null,
+   "addedManually": true,
+   "correction": {
+    "why": "Published article (Sunraysia Daily, 28 Feb 2025, 'Pooncarie's Big Yabbie finds its home') and a Visit NSW attraction listing ('Kathunya Sculpture', Bibarka Park, Tarcoola Street, Pooncarie; launched May 2025). Flagged by the weekly lookup of 19 Dec 2026 as missing from the dataset; added at the owner's request. Visit NSW's 'Bibarka Park' is Bilbarka Park in OSM (way 1421115489), the riverside park on Tarcoola Street by the war memorial. The sculpture itself is not mapped in OSM, so the pin is the park's centroid (every corner of the park is within about 90 m). Visit NSW's own map marker sits at the Tarcoola and McKinlay Street corner, about 200 m north, and was not used.",
+    "source": "https://sunraysiadaily.com.au/travel/2025/02/28/pooncaries-big-yabbie-finds-its-home/"
+   },
+   "sources": [
+    {
+     "source": "independent reporting",
+     "page": "https://sunraysiadaily.com.au/travel/2025/02/28/pooncaries-big-yabbie-finds-its-home/",
+     "url": "https://sunraysiadaily.com.au/travel/2025/02/28/pooncaries-big-yabbie-finds-its-home/"
+    }
+   ]
+  },
+  {
    "id": "67bc270883",
    "name": "Queany the Platypus",
    "state": "NSW",
@@ -6363,51 +6406,6 @@
     "why": "Venue only: OSM way 544637168 craft=winery Stanley Wines, Silver City Hwy Mourquong (via Photon); AGFG gives Stanley Winery at Silver City Hwy Buronga; Pedestrian says the cask was at the BRL Stanley Winery",
     "osmName": null
    }
-  },
-  {
-   "id": "eed8f30b40",
-   "name": "The Big Yabby",
-   "state": "NSW",
-   "stateName": "New South Wales",
-   "location": "Bibarka Park",
-   "town": "Pooncarie",
-   "lat": -33.386678,
-   "lng": 142.56974,
-   "precision": "exact-article",
-   "coordSource": "https://maps.app.goo.gl/rkA6LNLUePRSK1tC8",
-   "builtYear": 2025,
-   "builtCirca": false,
-   "builtRaw": null,
-   "era": "modern (2015+)",
-   "heightM": 4,
-   "lengthM": null,
-   "sizeMaxM": 4,
-   "sizeKind": "height",
-   "dimsM": [
-    4
-   ],
-   "sizeRaw": null,
-   "category": "oddity",
-   "status": "standing",
-   "statusEvidence": null,
-   "notes": "Kathunya is a significant public sculpture by local Australian artist Lindsay Butcher, located in Bibarka Park in Pooncarie NSW. It features a large sculpture of a yabby ,the sculpture celebrates the regions' river icon and local culture and was launched in May 2025 with community involvement from groups like West Darling Arts and the Pooncarie Development Association. This contemporary artwork serves as a cultural landmark, reflecting local heritage and creativity along the Darling River, attracting visitors to the area.",
-   "blurb": null,
-   "image": null,
-   "wikipediaArticle": null,
-   "wikidata": null,
-   "osmId": null,
-   "addedManually": true,
-   "correction": {
-    "why": "A large sculpture of a yabby celebrating the regions' river icon",
-    "source": "https://www.visitnsw.com/destinations/country-nsw/the-murray/wentworth/attractions/kathunya-sculpture"
-   },
-   "sources": [
-    {
-     "source": "independent reporting",
-     "page": "https://www.visitnsw.com/destinations/country-nsw/the-murray/wentworth/attractions/kathunya-sculpture",
-     "url": "https://www.visitnsw.com/destinations/country-nsw/the-murray/wentworth/attractions/kathunya-sculpture"
-    }
-   ]
   },
   {
    "id": "5ff16586cd",
@@ -18215,6 +18213,52 @@
    ]
   },
   {
+   "id": "7af196e4b1",
+   "name": "Euroa Platypus",
+   "state": "VIC",
+   "stateName": "Victoria",
+   "location": "Euroa Rotary Park, Kirkland Avenue, Euroa",
+   "town": "Euroa",
+   "lat": -36.751,
+   "lng": 145.572998,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/way/286613236",
+   "builtYear": 2026,
+   "builtCirca": false,
+   "builtRaw": "2026",
+   "era": "modern (2015+)",
+   "heightM": 3.5,
+   "lengthM": null,
+   "sizeMaxM": 3.5,
+   "sizeKind": "height",
+   "dimsM": [
+    3.5
+   ],
+   "sizeRaw": "3.5 m tall",
+   "category": "fauna",
+   "status": "standing",
+   "statusEvidence": null,
+   "notes": "A 3.5-metre corten steel platypus by Kilmore artist Dr Chris Anderson, unveiled in Euroa Rotary Park by December 2026 as the latest piece on the Euroa Public Art Trail, with $50,000 from the council's 2024-25 Pitch My Project fund. A smaller second platypus by the same artist is planned for Binney Street.",
+   "blurb": null,
+   "image": null,
+   "wikipediaArticle": null,
+   "wikidata": null,
+   "osmId": null,
+   "addedManually": true,
+   "correction": {
+    "why": "Published trade report (Australasian Leisure Management, 9 Dec 2026) headlined as a 'big thing', on the official unveiling; the commission was announced by Strathbogie Shire on 16 Jun 2025. Not on Wikipedia or Wikivoyage and not in the dataset. Location: the June 2025 council release planned it for Seven Creeks Park, but the Dec 2026 unveiling report says it stands at Rotary Park, Kirkland Avenue; the later report is used. Euroa Rotary Park (OSM way 286613236) is a small park on Kirkland Avenue beside the Seven Creeks reserve, north of the skate park. The sculpture itself is not mapped in OSM, so the pin is the park's centroid (every corner of the park is within about 50 m); it replaces the shared Euroa town point used by The Big Magpie, about 200 m away.",
+    "source": "https://www.ausleisure.com.au/news/platypus-big-thing-sculpture-unveiled-euroa"
+   },
+   "sources": [
+    {
+     "source": "independent reporting",
+     "page": "https://www.ausleisure.com.au/news/platypus-big-thing-sculpture-unveiled-euroa",
+     "url": "https://www.ausleisure.com.au/news/platypus-big-thing-sculpture-unveiled-euroa"
+    }
+   ],
+   "evChargerNearby": true
+  },
+  {
    "id": "ee1a037fe6",
    "name": "Fairfield Industrial Dog Object (FIDO)",
    "state": "VIC",
@@ -19816,6 +19860,51 @@
     "why": "Input note: Dederang Hotel, 4326 Kiewa Valley Hwy; OSM pub way 564917912 Dederang Hotel via Photon",
     "osmName": null
    }
+  },
+  {
+   "id": "ef418191e7",
+   "name": "The Big Sultana",
+   "state": "VIC",
+   "stateName": "Victoria",
+   "location": "Ornamental Lakes Park, near Nowingi Place, Hugh King Drive, Mildura",
+   "town": "Mildura",
+   "lat": -34.185018,
+   "lng": 142.169146,
+   "precision": "exact-verified",
+   "coordSource": "https://www.openstreetmap.org/node/14322302975",
+   "builtYear": 2026,
+   "builtCirca": false,
+   "builtRaw": "2026",
+   "era": "modern (2015+)",
+   "heightM": 5.25,
+   "lengthM": null,
+   "sizeMaxM": 5.25,
+   "sizeKind": "height",
+   "dimsM": [
+    5.25
+   ],
+   "sizeRaw": "5.25 m tall, about 1,250 kg",
+   "category": "fruit-and-veg",
+   "status": "standing",
+   "statusEvidence": null,
+   "notes": "A smiling fibreglass sultana on a steel frame, 5.25 metres tall, put up beside Mildura's riverfront near Ornamental Lakes Park in late October 2026. Made by Sunbeam for its centenary and the region's 100 years of dried fruit. ABC said it would stay at least 12 months before talks on its long-term future; Sunbeam's own page calls Mildura its permanent home.",
+   "blurb": null,
+   "image": null,
+   "wikipediaArticle": null,
+   "wikidata": null,
+   "osmId": null,
+   "addedManually": true,
+   "correction": {
+    "why": "Published article (ABC News, 27 Oct 2026) on its unveiling; also reported by Mumbrella and Secret Melbourne. Not on Wikipedia or Wikivoyage and not in the dataset. Found by the weekly lookup; it was unveiled outside the usual 10-day window but was missing. Pin is OSM node 14322302975 'The Big Sultana' (tourism=artwork, sculpture_type=giant_thing, mapped 27 Oct 2026) in Ornamental Lakes Park off Hugh King Drive, between the park playground and Nowingi Place; this matches ABC ('at Nowingi Place near Ornamental Lakes Park'), Sunbeam ('Ornamental Lakes Park') and Out and About Sunraysia ('near Hugh King Drive and the Murray River', close to the playground and Nowingi Place).",
+    "source": "https://www.abc.net.au/news/2026-10-27/mildura-big-sultana-australias-latest-big-thing/107309216"
+   },
+   "sources": [
+    {
+     "source": "independent reporting",
+     "page": "https://www.abc.net.au/news/2026-10-27/mildura-big-sultana-australias-latest-big-thing/107309216",
+     "url": "https://www.abc.net.au/news/2026-10-27/mildura-big-sultana-australias-latest-big-thing/107309216"
+    }
+   ]
   },
   {
    "id": "96071debd9",
