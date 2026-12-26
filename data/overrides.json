@@ -4295,6 +4295,23 @@
    "category": "fauna",
    "status": "standing",
    "notes": "Mina (Wild Mother Eastern Lowland Gorilla) is a 3.5-metre-tall, 1.2-tonne bronze statue by Gillie and Marc at Corrigans Beach Reserve in Batehaven"
+  },
+  {
+   "name": "Fred the Cockatoo",
+   "state": "NSW",
+   "why": "The sculpture aims to promote awareness of native wildlife, habitat conservation and sustainable art practices.",
+   "source": "https://timesnewsgroup.com.au/byroncoasttimes/news/cockatoo-sculpture-becomes-a-new-tourist-attraction-at-wildlife-sanctuary/",
+   "location": "Byron Bay Wildlife Sanctuary",
+   "town": "Knockrow",
+   "lat": -28.7498123,
+   "lng": 153.5328018,
+   "precision": "exact-article",
+   "coordSource": "https://maps.app.goo.gl/YsLN8qtqMtoFJrqt8",
+   "builtYear": 2025,
+   "heightM": 8,
+   "category": "fauna",
+   "status": "standing",
+   "notes": "Named Fred in honour of the sanctuary’s much-loved talking cockatoo who passed away earlier in 2025."
   }
  ],
  "removals": [

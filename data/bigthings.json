@@ -26,20 +26,20 @@
    }
   ],
   "stats": {
-   "total": 468,
-   "mapped": 468,
-   "exact": 402,
+   "total": 469,
+   "mapped": 469,
+   "exact": 403,
    "byPrecision": {
     "exact-verified": 289,
     "exact-osm": 67,
-    "exact-article": 22,
+    "exact-article": 23,
     "exact-wikivoyage": 19,
     "town": 66,
     "exact-inline": 5
    },
    "byState": {
     "ACT": 12,
-    "NSW": 138,
+    "NSW": 139,
     "NT": 21,
     "QLD": 113,
     "SA": 43,
@@ -51,7 +51,7 @@
     "fruit-and-veg": 62,
     "food-and-drink": 32,
     "people-and-culture": 50,
-    "fauna": 150,
+    "fauna": 151,
     "sport-and-leisure": 22,
     "sculpture": 7,
     "oddity": 63,
@@ -60,7 +60,7 @@
     "machinery-and-transport": 18
    },
    "byStatus": {
-    "standing": 424,
+    "standing": 425,
     "demolished": 8,
     "relocated": 12,
     "unverified": 1,
@@ -71,15 +71,15 @@
     "revival (2000s–2014)": 46,
     "late century (1985–1999)": 48,
     "unknown": 275,
-    "modern (2015+)": 49,
+    "modern (2015+)": 50,
     "boom (1970s–early 80s)": 40,
     "pioneer (pre-1970)": 10
    },
-   "withYear": 193,
-   "withHeight": 51,
-   "withAnySize": 149,
+   "withYear": 194,
+   "withHeight": 52,
+   "withAnySize": 150,
    "withImage": 304,
-   "withEvCharger": 99
+   "withEvCharger": 100
   }
  },
  "things": [
@@ -2981,6 +2981,52 @@
    }
   },
   {
+   "id": "e423e592c6",
+   "name": "Fred the Cockatoo",
+   "state": "NSW",
+   "stateName": "New South Wales",
+   "location": "Byron Bay Wildlife Sanctuary",
+   "town": "Knockrow",
+   "lat": -28.749812,
+   "lng": 153.532802,
+   "precision": "exact-article",
+   "coordSource": "https://maps.app.goo.gl/YsLN8qtqMtoFJrqt8",
+   "builtYear": 2025,
+   "builtCirca": false,
+   "builtRaw": null,
+   "era": "modern (2015+)",
+   "heightM": 8,
+   "lengthM": null,
+   "sizeMaxM": 8,
+   "sizeKind": "height",
+   "dimsM": [
+    8
+   ],
+   "sizeRaw": null,
+   "category": "fauna",
+   "status": "standing",
+   "statusEvidence": null,
+   "notes": "Named Fred in honour of the sanctuary’s much-loved talking cockatoo who passed away earlier in 2025.",
+   "blurb": null,
+   "image": null,
+   "wikipediaArticle": null,
+   "wikidata": null,
+   "osmId": null,
+   "addedManually": true,
+   "correction": {
+    "why": "The sculpture aims to promote awareness of native wildlife, habitat conservation and sustainable art practices.",
+    "source": "https://timesnewsgroup.com.au/byroncoasttimes/news/cockatoo-sculpture-becomes-a-new-tourist-attraction-at-wildlife-sanctuary/"
+   },
+   "sources": [
+    {
+     "source": "independent reporting",
+     "page": "https://timesnewsgroup.com.au/byroncoasttimes/news/cockatoo-sculpture-becomes-a-new-tourist-attraction-at-wildlife-sanctuary/",
+     "url": "https://timesnewsgroup.com.au/byroncoasttimes/news/cockatoo-sculpture-becomes-a-new-tourist-attraction-at-wildlife-sanctuary/"
+    }
+   ],
+   "evChargerNearby": true
+  },
+  {
    "id": "1ebd59b9dd",
    "name": "Joanna the Goanna",
    "state": "NSW",
@@ -3202,7 +3248,7 @@
      "url": "https://gillieandmarc.com/blogs/news/large-gorilla-sculpture-installed-in-batemans-bay-park-divides-opinion-1"
     }
    ],
-   "evChargerNearby": false
+   "evChargerNearby": true
   },
   {
    "id": "3b33ef895b",
