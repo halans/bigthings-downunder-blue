@@ -30,9 +30,9 @@
    "mapped": 469,
    "exact": 403,
    "byPrecision": {
-    "exact-verified": 289,
+    "exact-verified": 288,
     "exact-osm": 67,
-    "exact-article": 23,
+    "exact-article": 24,
     "exact-wikivoyage": 19,
     "town": 66,
     "exact-inline": 5
@@ -51,11 +51,11 @@
     "fruit-and-veg": 62,
     "food-and-drink": 32,
     "people-and-culture": 50,
-    "fauna": 151,
+    "fauna": 150,
     "sport-and-leisure": 22,
     "sculpture": 7,
     "oddity": 63,
-    "seafood": 39,
+    "seafood": 40,
     "tools-and-industry": 25,
     "machinery-and-transport": 18
    },
@@ -3339,49 +3339,6 @@
    }
   },
   {
-   "id": "d402ed48be",
-   "name": "Pooncarie Big Yabbie",
-   "state": "NSW",
-   "stateName": "New South Wales",
-   "location": "Bilbarka Park, Tarcoola Street, Pooncarie",
-   "town": "Pooncarie",
-   "lat": -33.386679,
-   "lng": 142.569682,
-   "precision": "exact-verified",
-   "coordSource": "https://www.openstreetmap.org/way/1421115489",
-   "builtYear": 2024,
-   "builtCirca": false,
-   "builtRaw": "installed Dec 2024, launched May 2025",
-   "era": "modern (2015+)",
-   "heightM": null,
-   "lengthM": null,
-   "sizeMaxM": null,
-   "sizeKind": "unknown",
-   "dimsM": [],
-   "sizeRaw": null,
-   "category": "fauna",
-   "status": "standing",
-   "statusEvidence": null,
-   "notes": "Kathunya, a large yabby sculpture by local artist Lindsay Butcher, installed in Pooncarie's riverside Bilbarka Park just before Christmas 2024 and officially launched in May 2025. The project began in 2021 with regional arts funding through West Darling Arts and the Pooncarie and District Development Association, and gives travellers on the newly sealed Menindee road a reason to stop.",
-   "blurb": null,
-   "image": null,
-   "wikipediaArticle": null,
-   "wikidata": null,
-   "osmId": null,
-   "addedManually": true,
-   "correction": {
-    "why": "Published article (Sunraysia Daily, 28 Feb 2025, 'Pooncarie's Big Yabbie finds its home') and a Visit NSW attraction listing ('Kathunya Sculpture', Bibarka Park, Tarcoola Street, Pooncarie; launched May 2025). Flagged by the weekly lookup of 19 Dec 2026 as missing from the dataset; added at the owner's request. Visit NSW's 'Bibarka Park' is Bilbarka Park in OSM (way 1421115489), the riverside park on Tarcoola Street by the war memorial. The sculpture itself is not mapped in OSM, so the pin is the park's centroid (every corner of the park is within about 90 m). Visit NSW's own map marker sits at the Tarcoola and McKinlay Street corner, about 200 m north, and was not used.",
-    "source": "https://sunraysiadaily.com.au/travel/2025/02/28/pooncaries-big-yabbie-finds-its-home/"
-   },
-   "sources": [
-    {
-     "source": "independent reporting",
-     "page": "https://sunraysiadaily.com.au/travel/2025/02/28/pooncaries-big-yabbie-finds-its-home/",
-     "url": "https://sunraysiadaily.com.au/travel/2025/02/28/pooncaries-big-yabbie-finds-its-home/"
-    }
-   ]
-  },
-  {
    "id": "67bc270883",
    "name": "Queany the Platypus",
    "state": "NSW",
@@ -6498,6 +6455,49 @@
     "why": "Venue only: OSM way 544637168 craft=winery Stanley Wines, Silver City Hwy Mourquong (via Photon); AGFG gives Stanley Winery at Silver City Hwy Buronga; Pedestrian says the cask was at the BRL Stanley Winery",
     "osmName": null
    }
+  },
+  {
+   "id": "d402ed48be",
+   "name": "The Big Yabby",
+   "state": "NSW",
+   "stateName": "New South Wales",
+   "location": "Bibarka Park",
+   "town": "Pooncarie",
+   "lat": -33.386678,
+   "lng": 142.56974,
+   "precision": "exact-article",
+   "coordSource": "https://maps.app.goo.gl/rkA6LNLUePRSK1tC8",
+   "builtYear": 2025,
+   "builtCirca": false,
+   "builtRaw": "installed Dec 2024, launched May 2025",
+   "era": "modern (2015+)",
+   "heightM": null,
+   "lengthM": null,
+   "sizeMaxM": null,
+   "sizeKind": "unknown",
+   "dimsM": [],
+   "sizeRaw": null,
+   "category": "seafood",
+   "status": "standing",
+   "statusEvidence": null,
+   "notes": "Kathunya is a significant public sculpture by local Australian artist Lindsay Butcher, located in Bibarka Park in Pooncarie NSW. It features a large sculpture of a yabby ,the sculpture celebrates the regions' river icon and local culture and was launched in May 2025 with community involvement from groups like West Darling Arts and the Pooncarie Development Association. This contemporary artwork serves as a cultural landmark, reflecting local heritage and creativity along the Darling River, attracting visitors to the area.",
+   "blurb": null,
+   "image": null,
+   "wikipediaArticle": null,
+   "wikidata": null,
+   "osmId": null,
+   "addedManually": true,
+   "correction": {
+    "why": "Published article (Sunraysia Daily, 28 Feb 2025, 'Pooncarie's Big Yabbie finds its home') and a Visit NSW attraction listing ('Kathunya Sculpture', Bibarka Park, Tarcoola Street, Pooncarie; launched May 2025). Flagged by the weekly lookup of 19 Dec 2026 as missing from the dataset; added at the owner's request. Visit NSW's 'Bibarka Park' is Bilbarka Park in OSM (way 1421115489), the riverside park on Tarcoola Street by the war memorial. The sculpture itself is not mapped in OSM, so the pin is the park's centroid (every corner of the park is within about 90 m). Visit NSW's own map marker sits at the Tarcoola and McKinlay Street corner, about 200 m north, and was not used.",
+    "source": "https://sunraysiadaily.com.au/travel/2025/02/28/pooncaries-big-yabbie-finds-its-home/"
+   },
+   "sources": [
+    {
+     "source": "independent reporting",
+     "page": "https://sunraysiadaily.com.au/travel/2025/02/28/pooncaries-big-yabbie-finds-its-home/",
+     "url": "https://sunraysiadaily.com.au/travel/2025/02/28/pooncaries-big-yabbie-finds-its-home/"
+    }
+   ]
   },
   {
    "id": "5ff16586cd",
