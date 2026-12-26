@@ -3942,6 +3942,54 @@
    "why": null,
    "source": null,
    "silent": true
+  },
+  {
+   "match": {
+    "id": "533ef6e456"
+   },
+   "set": {
+    "name": "Big Crocodile",
+    "state": "QLD",
+    "location": "Normanton",
+    "town": "Normanton",
+    "lat": -17.668664,
+    "lng": 141.080467,
+    "precision": "exact-verified",
+    "coordSource": "https://www.openstreetmap.org/node/5716099332",
+    "builtYear": 1996,
+    "builtRaw": "1996",
+    "category": "fauna",
+    "status": "standing",
+    "notes": "An accurate artist's impression of the largest recorded saltwater crocodile ever killed. \"Krys the Savannah King\" was shot in 1957 by Krystina Pawlowski on the banks of the Norman River.",
+    "blurb": "It was built to honour Polish refugee Krystyna Pawlowski, who settled in far north Queensland and became an expert markswoman to protect her young family from crocs.\nShe was known for holding a gun with perfectly manicured nails, a cigarette hanging from her ruby-red lips.",
+    "stateName": "Queensland"
+   },
+   "why": null,
+   "source": null,
+   "silent": true
+  },
+  {
+   "match": {
+    "id": "085fa5eeb3"
+   },
+   "set": {
+    "name": "Mina the Gorilla",
+    "state": "NSW",
+    "location": "Corrigans Beach Reserve",
+    "town": "Batehaven",
+    "lat": -35.730475,
+    "lng": 150.195524,
+    "precision": "exact-article",
+    "coordSource": "https://maps.app.goo.gl/n4XVWHCFgRsUVt898",
+    "builtYear": 2025,
+    "category": "fauna",
+    "status": "standing",
+    "notes": "Mina (Wild Mother Eastern Lowland Gorilla) is a 3.5-metre-tall, 1.2-tonne bronze statue by Gillie and Marc at Corrigans Beach Reserve in Batehaven",
+    "stateName": "New South Wales"
+   },
+   "why": null,
+   "source": null,
+   "silent": true
   }
  ],
  "additions": [
@@ -4230,6 +4278,23 @@
    "category": "fauna",
    "status": "standing",
    "notes": "Kathunya, a large yabby sculpture by local artist Lindsay Butcher, installed in Pooncarie's riverside Bilbarka Park just before Christmas 2024 and officially launched in May 2025. The project began in 2021 with regional arts funding through West Darling Arts and the Pooncarie and District Development Association, and gives travellers on the newly sealed Menindee road a reason to stop."
+  },
+  {
+   "name": "Mina the Gorilla",
+   "state": "NSW",
+   "why": "The second of 22 Gillie and Marc bronze sculptures donated to Eurobodalla Shire Council via the Australian Government's Cultural Gifts Program.",
+   "source": "https://gillieandmarc.com/blogs/news/large-gorilla-sculpture-installed-in-batemans-bay-park-divides-opinion-1",
+   "location": "Corrigans Beach Reserve",
+   "town": "Batehaven",
+   "lat": -35.7304746,
+   "lng": 150.1955237,
+   "precision": "exact-article",
+   "coordSource": "https://maps.app.goo.gl/n4XVWHCFgRsUVt898",
+   "builtYear": 2025,
+   "heightM": 3.5,
+   "category": "fauna",
+   "status": "standing",
+   "notes": "Mina (Wild Mother Eastern Lowland Gorilla) is a 3.5-metre-tall, 1.2-tonne bronze statue by Gillie and Marc at Corrigans Beach Reserve in Batehaven"
   }
  ],
  "removals": [

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "claimedNationalTotal": 1075,
   "claimedTotalSource": "Clarke, A. (2023). Making a Mark… Journal of Australian Studies 47(2), cited by Wikipedia",
   "sources": [
@@ -26,20 +26,20 @@
    }
   ],
   "stats": {
-   "total": 467,
-   "mapped": 467,
-   "exact": 401,
+   "total": 468,
+   "mapped": 468,
+   "exact": 402,
    "byPrecision": {
     "exact-verified": 289,
     "exact-osm": 67,
-    "exact-article": 21,
+    "exact-article": 22,
     "exact-wikivoyage": 19,
     "town": 66,
     "exact-inline": 5
    },
    "byState": {
     "ACT": 12,
-    "NSW": 137,
+    "NSW": 138,
     "NT": 21,
     "QLD": 113,
     "SA": 43,
@@ -51,7 +51,7 @@
     "fruit-and-veg": 62,
     "food-and-drink": 32,
     "people-and-culture": 50,
-    "fauna": 149,
+    "fauna": 150,
     "sport-and-leisure": 22,
     "sculpture": 7,
     "oddity": 63,
@@ -60,7 +60,7 @@
     "machinery-and-transport": 18
    },
    "byStatus": {
-    "standing": 423,
+    "standing": 424,
     "demolished": 8,
     "relocated": 12,
     "unverified": 1,
@@ -71,15 +71,15 @@
     "revival (2000s–2014)": 46,
     "late century (1985–1999)": 48,
     "unknown": 275,
-    "modern (2015+)": 48,
+    "modern (2015+)": 49,
     "boom (1970s–early 80s)": 40,
     "pioneer (pre-1970)": 10
    },
-   "withYear": 192,
-   "withHeight": 50,
-   "withAnySize": 148,
+   "withYear": 193,
+   "withHeight": 51,
+   "withAnySize": 149,
    "withImage": 304,
-   "withEvCharger": 98
+   "withEvCharger": 99
   }
  },
  "things": [
@@ -3157,6 +3157,52 @@
      "url": "https://landofthebigs.com/lizzo-the-lizard-somersby-nsw/"
     }
    ]
+  },
+  {
+   "id": "085fa5eeb3",
+   "name": "Mina the Gorilla",
+   "state": "NSW",
+   "stateName": "New South Wales",
+   "location": "Corrigans Beach Reserve",
+   "town": "Batehaven",
+   "lat": -35.730475,
+   "lng": 150.195524,
+   "precision": "exact-article",
+   "coordSource": "https://maps.app.goo.gl/n4XVWHCFgRsUVt898",
+   "builtYear": 2025,
+   "builtCirca": false,
+   "builtRaw": null,
+   "era": "modern (2015+)",
+   "heightM": 3.5,
+   "lengthM": null,
+   "sizeMaxM": 3.5,
+   "sizeKind": "height",
+   "dimsM": [
+    3.5
+   ],
+   "sizeRaw": null,
+   "category": "fauna",
+   "status": "standing",
+   "statusEvidence": null,
+   "notes": "Mina (Wild Mother Eastern Lowland Gorilla) is a 3.5-metre-tall, 1.2-tonne bronze statue by Gillie and Marc at Corrigans Beach Reserve in Batehaven",
+   "blurb": null,
+   "image": null,
+   "wikipediaArticle": null,
+   "wikidata": null,
+   "osmId": null,
+   "addedManually": true,
+   "correction": {
+    "why": "The second of 22 Gillie and Marc bronze sculptures donated to Eurobodalla Shire Council via the Australian Government's Cultural Gifts Program.",
+    "source": "https://gillieandmarc.com/blogs/news/large-gorilla-sculpture-installed-in-batemans-bay-park-divides-opinion-1"
+   },
+   "sources": [
+    {
+     "source": "independent reporting",
+     "page": "https://gillieandmarc.com/blogs/news/large-gorilla-sculpture-installed-in-batemans-bay-park-divides-opinion-1",
+     "url": "https://gillieandmarc.com/blogs/news/large-gorilla-sculpture-installed-in-batemans-bay-park-divides-opinion-1"
+    }
+   ],
+   "evChargerNearby": true
   },
   {
    "id": "3b33ef895b",
@@ -8812,7 +8858,7 @@
    "status": "standing",
    "statusEvidence": null,
    "notes": "An accurate artist's impression of the largest recorded saltwater crocodile ever killed. \"Krys the Savannah King\" was shot in 1957 by Krystina Pawlowski on the banks of the Norman River.",
-   "blurb": null,
+   "blurb": "It was built to honour Polish refugee Krystyna Pawlowski, who settled in far north Queensland and became an expert markswoman to protect her young family from crocs.\nShe was known for holding a gun with perfectly manicured nails, a cigarette hanging from her ruby-red lips.",
    "image": null,
    "wikipediaArticle": null,
    "wikidata": null,
@@ -8827,19 +8873,8 @@
      "source": "wikivoyage",
      "page": "Australia's big things",
      "url": "https://en.wikivoyage.org/wiki/Australia%27s_big_things"
-    },
-    {
-     "source": "verified",
-     "page": "OpenStreetMap node 5716099332 — Krys The King of Savannah, Landsborough Street, Normanton QLD 4890",
-     "url": "https://www.openstreetmap.org/node/5716099332"
     }
-   ],
-   "coordMatch": {
-    "kind": "researched",
-    "confidence": "high",
-    "why": "Known as Krys The Savannah King — a giant crocodile sculpture on Landsborough Street, Normanton. This is the famous 'Big Crocodile' of Normanton (8.63m replica).",
-    "osmName": "OpenStreetMap node 5716099332 — Krys The King of Savannah, Landsborough Street, Normanton QLD 4890"
-   }
+   ]
   },
   {
    "id": "b1b4698f5e",
